@@ -55,15 +55,20 @@ cp backend/.env.example backend/.env
 
 ### 3. 配置微信公众平台（必需）
 
-复制 `backend/wechat_config.json.example` 为 `backend/wechat_config.json`，填入：
+创建 `backend/wechat_config.json`，格式如下：
 
-| 字段 | 说明 |
-|------|------|
-| `token` | 微信公众平台 API token |
-| `cookie` | 登录后的 cookie |
-| `fakeid_map` | 公众号名 → fakeid 映射表 |
+```json
+{
+  "token": "你的微信API token",
+  "cookie": "你的登录cookie",
+  "fakeid_map": {
+    "复旦大学": "ozxxxxxxxxxxx",
+    "复旦学生会": "ozyyyyyyyyyy"
+  }
+}
+```
 
-> ⚠️ **`wechat_config.json` 是核心配置文件，包含全部公众号的 fakeid 映射，绝对不可删除或清空。**
+> ⚠️ **`wechat_config.json` 是核心配置文件，包含全部公众号的 fakeid 映射，绝对不可删除或清空。已通过 `.gitignore` 排除，不会入库。**
 
 ### 4. 运行
 
@@ -169,12 +174,16 @@ fdueverything/
 
 ## 公众号分类
 
-| 分类 | 颜色 | 示例 |
-|------|------|------|
-| 学院 | 🔵 `#2563EB` | 复旦大学计算机学院 |
-| 学校部门单位 | 🟢 `#059669` | 复旦大学教务处 |
-| 学生组织 | 🟠 `#D97706` | 复旦大学学生会 |
-| 书院 | 🔵 `#06B6D4` | 复旦大学腾飞书院 |
+系统根据公众号名称关键词自动推断分类（`db.py._auto_category()`），支持 4 类：
+
+| 分类 | 匹配规则 |
+|------|----------|
+| 书院 | 名称含"书院" |
+| 学院 | 名称含"学院/研究院/研究中心/学系"等 |
+| 学校部门单位 | 名称含"党委/团委/教务处/图书馆/校友"等 |
+| 学生组织 | 名称含"学生/社团/剧社/志愿"等 |
+
+每个账号的颜色独立存储（`accounts.color` 字段），添加时自动分配或手动指定。
 
 ## 技术栈
 
