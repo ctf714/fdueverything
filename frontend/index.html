@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDU Everything - 复旦公众号活动日历</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FullCalendar -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+  <!-- Vue 3 -->
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.4.21/dist/vue.global.prod.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+
+<div id="app">
+  <!-- 事件详情弹窗 -->
+  <div v-if="showEventModal" class="modal-overlay active" @click.self="showEventModal = false">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="modal-title">事件详情</span>
+        <button class="modal-close" @click="showEventModal = false">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div v-if="selectedEvent">
+        <div class="event-type-badge" :class="selectedEvent.extendedProps.event_type"
+             style="margin-bottom: 14px;">
+          {{ eventTypeLabel(selectedEvent.extendedProps.event_type) }}
+        </div>
+        <h2 style="font-size: 20px; font-weight: 700; margin-bottom: 8px; color: var(--text-primary); line-height: 1.3;">
+          {{ selectedEvent.title }}
+        </h2>
+        <div style="display: flex; align-items: center; gap: 6px; color: var(--text-secondary); font-size: 14px; margin-bottom: 18px;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1.5" y="2" width="11" height="10.5" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M1.5 5.5H12.5" stroke="currentColor" stroke-width="1.2"/><path d="M4.5 1V2.5M9.5 1V2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          <span>{{ formatDateRangeFull(selectedEvent.start, selectedEvent.end) }}</span>
+        </div>
+        <div v-if="selectedEvent.extendedProps.event_desc"
+             style="color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; line-height: 1.65;">
+          {{ selectedEvent.extendedProps.event_desc }}
+        </div>
+        <div style="height: 1px; background: var(--separator); margin: 18px 0;"></div>
+        <div style="font-size: 11px; color: var(--text-tertiary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">来源</div>
+        <div class="glass-card">
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+            <span style="font-size: 13px; color: var(--text-secondary); font-weight: 500;">📎 来源：</span>
+            <a class="modal-account-link" :href="getAccountPageUrl(selectedEvent.extendedProps.account_name)"
+               target="_blank" rel="noopener">
+              {{ selectedEvent.extendedProps.account_name }}
+            </a>
+          </div>
+          <div style="font-size: 14px; color: var(--text-primary); margin-bottom: 10px; line-height: 1.5;">
+            {{ selectedEvent.extendedProps.article_title }}
+          </div>
+          <a v-if="selectedEvent.extendedProps.article_url"
+             :href="selectedEvent.extendedProps.article_url" target="_blank"
+             style="color: var(--accent-blue); font-size: 13px; font-weight: 500; text-decoration: none;">
+            查看原文 →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 顶部导航栏 -->
+  <nav class="navbar">
+    <button v-if="isMobile" class="nav-btn" @click="sidebarOpen = !sidebarOpen"
+            style="margin-right: 12px; padding: 6px 10px;">
+      ☰
+    </button>
+    <span class="navbar-brand">FDU Everything</span>
+    <span v-if="lastUpdated" style="color: var(--text-tertiary); font-size: 12px; margin-left: auto; margin-right: 8px;">
+      更新于 {{ lastUpdated }}
+    </span>
+    <div class="navbar-actions">
+      <button class="nav-btn" @click="refreshData" :disabled="loading" title="刷新数据">
+        <span v-if="loading" class="loading-spinner" style="width: 14px; height: 14px;"></span>
+        <svg v-else width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M1.5 7.5C1.5 4.18629 4.18629 1.5 7.5 1.5C10.1361 1.5 12.3837 3.15393 13.1692 5.5M13.5 7.5C13.5 10.8137 10.8137 13.5 7.5 13.5C4.86391 13.5 2.61626 11.8461 1.83079 9.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M13.5 2.5V5.5H10.5M1.5 12.5V9.5H4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 侧边栏 -->
+  <aside class="sidebar" :class="{ collapsed: !sidebarOpen, 'mobile-open': sidebarOpen && isMobile }">
+
+    <!-- 事件类型（置顶） -->
+    <div class="sidebar-section">
+      <div class="sidebar-title">事件类型</div>
+      <label class="filter-item select-all-item" @click.prevent="toggleAllEventTypes">
+        <input type="checkbox" :checked="allEventTypesSelected" readonly>
+        <span class="filter-label" style="font-weight:500;">全部类型</span>
+      </label>
+      <label v-for="(cfg, key) in EVENT_TYPES" :key="key" class="filter-item">
+        <input type="checkbox" v-model="selectedEventTypes" :value="key">
+        <span class="filter-label">{{ cfg.icon }} {{ cfg.label }}</span>
+      </label>
+    </div>
+
+    <!-- 公众号 -->
+    <div class="sidebar-section">
+      <div class="sidebar-title">公众号</div>
+      <!-- 全选/全不选 -->
+      <label class="filter-item select-all-item" @click.prevent="toggleAllAccounts">
+        <input type="checkbox" :checked="allAccountsSelected" readonly>
+        <span class="filter-label" style="font-weight:500;">全部（{{ selectedAccounts.length }}/{{ accounts.length }}）</span>
+      </label>
+      <div v-for="(groupAccounts, category) in groupedAccounts" :key="category">
+        <div class="category-header">
+          <label class="category-checkbox" @click.prevent="toggleCategorySelection(groupAccounts)">
+            <input type="checkbox" :checked="categorySelectState(groupAccounts) === 'all'"
+                   :class="{ partial: categorySelectState(groupAccounts) === 'partial' }" readonly>
+          </label>
+          <span class="category-caret" :class="{ expanded: !collapsedCategories[category] }"
+                @click="toggleCategory(category)">▶</span>
+          <span class="category-name" @click="toggleCategory(category)">{{ category }}</span>
+          <span class="category-count" @click="toggleCategory(category)">({{ groupAccounts.length }})</span>
+        </div>
+        <div v-show="!collapsedCategories[category]" class="category-items">
+          <label v-for="acc in groupAccounts" :key="acc.id" class="filter-item">
+            <input type="checkbox" v-model="selectedAccounts" :value="acc.id">
+            <a class="filter-label-link" :href="getArticleUrl(acc)" target="_blank"
+               @click.stop :title="'查看公众号最新文章：' + acc.name" rel="noopener">
+              {{ acc.name }}
+            </a>
+          </label>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-content" :class="{ expanded: !sidebarOpen }">
+    <!-- CalendarKit 风格工具栏 -->
+    <div class="ck-toolbar">
+      <div class="ck-nav-group">
+        <button class="ck-nav-btn" @click="ckPrev" title="上一天/上一周">
+          <svg width="11" height="18" viewBox="0 0 11 18"><path d="M9.5 1L2 9l7.5 8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span class="ck-date-title">{{ ckDateTitle }}</span>
+        <button class="ck-nav-btn" @click="ckNext" title="下一天/下一周">
+          <svg width="11" height="18" viewBox="0 0 11 18"><path d="M2 1l7.5 8L2 17" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="ck-today-btn" @click="ckGoToday">今天</button>
+      </div>
+      <div class="ck-view-toggle">
+        <button :class="{ active: ckView === 'day' }" @click="setCkView('day')">日</button>
+        <button :class="{ active: ckView === 'week' }" @click="setCkView('week')">周</button>
+        <button :class="{ active: ckView === 'month' }" @click="setCkView('month')">月</button>
+      </div>
+    </div>
+
+    <!-- 月视图: FullCalendar -->
+    <div v-show="ckView === 'month'" id="calendar"></div>
+
+    <!-- 日/周视图: CalendarKit 时间轴 -->
+    <div v-show="ckView !== 'month'" class="ck-calendar-card">
+      <!-- 时间轴主体 -->
+      <div class="ck-timeline-wrapper" ref="ckTimeline">
+        <!-- 星期标题行（周视图） -->
+        <div class="ck-day-headers" v-if="ckView === 'week'">
+          <div class="ck-time-gutter"></div>
+          <div class="ck-day-header-cell" v-for="(day, di) in ckDays" :key="'dh-'+di"
+               :class="{ 'ck-today-cell': isCkToday(day) }">
+            <div class="ck-day-name">{{ ckDayNames[day.getDay()] }}</div>
+            <div class="ck-day-num" :class="{ 'ck-today-num': isCkToday(day) }">{{ day.getDate() }}</div>
+          </div>
+        </div>
+
+        <!-- 全天事务栏（独立于时间轴，确保横线对齐） -->
+        <div class="ck-allday-bar" v-if="ckMaxAllDayCount > 0">
+          <div class="ck-allday-label">全天</div>
+          <div class="ck-allday-cells">
+            <div class="ck-allday-day-cell" v-for="(day, di) in ckDays" :key="'ad-'+di">
+              <div class="ck-allday-event" v-for="evt in getCkDayAllDayEvents(day)" :key="'da-'+evt.id"
+                   @click="openCkEvent(evt)"
+                   :style="{ background: evt.color ? hexToRgba(evt.color, 0.12) : undefined, borderLeftColor: evt.color || '#007AFF' }">
+                <span class="ck-allday-title">{{ evt.title }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 固定覆盖层：竖线 + 今天高亮（放在滚动容器外面） -->
+        <div class="ck-fixed-divider" ref="ckDividerEl"></div>
+        <div class="ck-today-overlay" ref="ckTodayOverlayEl"></div>
+
+        <div class="ck-timeline-scroll">
+          <!-- 时间轴网格（纯小时行，无 spacer） -->
+          <div class="ck-time-column">
+            <div class="ck-time-slot" v-for="h in ckHours" :key="'t-'+h">
+              <span class="ck-time-label">{{ String(h).padStart(2,'0') }}:00</span>
+            </div>
+          </div>
+
+          <div class="ck-days-grid" :class="{ 'ck-week-grid': ckView === 'week' }">
+            <div class="ck-day-column" v-for="(day, di) in ckDays" :key="'dc-'+di"
+                 :class="{ 'ck-today-col': isCkToday(day) }"
+                 :ref="el => { if (el) ckDayRefs[di] = el }">
+              <!-- 小时网格线 -->
+              <div class="ck-hour-row" v-for="h in ckHours" :key="'hr-'+di+'-'+h"></div>
+
+              <!-- 事件卡片 -->
+              <div class="ck-event-card" v-for="evt in getCkDayEvents(day)" :key="'evt'+evt.id"
+                   @click="openCkEvent(evt)"
+                   :style="ckEventCardStyle(evt)"
+                   :class="{ 'ck-event-compact': ckView === 'week' }">
+                <div class="ck-event-bar" :style="{ background: evt.color }"></div>
+                <div class="ck-event-body">
+                  <div class="ck-event-time-text">{{ ckEventTimeLabel(evt) }}</div>
+                  <div class="ck-event-title-text">{{ evt.title }}</div>
+                  <div class="ck-event-meta" v-if="ckView === 'day'">
+                    <span class="ck-event-type-tag" :class="'ck-tag-'+evt.event_type">
+                      {{ eventTypeLabel(evt.event_type) }}
+                    </span>
+                    <span class="ck-event-source">{{ evt.account_name }}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 当前时间红线 -->
+          <div class="ck-now-line" v-if="ckShowNowLine" :style="ckNowLineStyle">
+            <div class="ck-now-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

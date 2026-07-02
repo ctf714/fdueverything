@@ -1,0 +1,1567 @@
+/* ============================================================
+   FDU Everything - Apple 风格浅色主题
+   灵感：macOS / iOS 日历应用
+   ============================================================ */
+
+:root {
+  /* Apple 系统颜色 */
+  --bg-system: #F2F2F7;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: rgba(242, 242, 247, 0.72);
+  --text-primary: #1C1C1E;
+  --text-secondary: #6E6E73;
+  --text-tertiary: #AEAEB2;
+  --separator: #E5E5EA;
+  --separator-thin: rgba(60, 60, 67, 0.08);
+  --accent-blue: #007AFF;
+  --accent-red: #FF3B30;
+  --accent-green: #34C759;
+  --accent-orange: #FF9500;
+  --accent-purple: #AF52DE;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 8px 40px rgba(0, 0, 0, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --sidebar-width: 280px;
+  --ck-hour-height: 64px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+               'PingFang SC', 'Helvetica Neue', sans-serif;
+  background: var(--bg-system);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================
+   顶部导航栏 — Apple 风格精致版
+   ============================================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 0.5px solid var(--separator-thin);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  color: var(--text-primary);
+}
+
+.navbar-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-btn {
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  color: var(--text-primary);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+}
+
+.nav-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  transform: scale(1.02);
+}
+
+.nav-btn:active {
+  background: rgba(0, 0, 0, 0.12);
+  transform: scale(0.97);
+  transition: transform 0.1s ease;
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* ============================================================
+   侧边栏 — Apple 风格精致版
+   ============================================================ */
+.sidebar {
+  position: fixed;
+  top: 52px;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-width);
+  background: rgba(250, 250, 252, 0.85);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-right: 0.5px solid var(--separator-thin);
+  overflow-y: auto;
+  padding: 16px 18px 24px;
+  z-index: 900;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar.collapsed {
+  transform: translateX(calc(-1 * var(--sidebar-width)));
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+}
+
+.sidebar-section {
+  margin-bottom: 24px;
+}
+
+.sidebar-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-tertiary);
+  margin-bottom: 4px;
+  padding: 0 4px;
+}
+
+/* 分类分组标题 */
+.sidebar-category {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  padding: 10px 10px 4px;
+  text-transform: none;
+  letter-spacing: 0.3px;
+}
+
+/* 分类折叠标题 */
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px 4px;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.15s ease;
+  margin-top: 2px;
+}
+
+.category-header:hover {
+  opacity: 0.65;
+}
+
+/* 分类级圆点（中号 15px） */
+.category-checkbox input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 1.5px solid #C7C7CC;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  transition: all 0.18s ease;
+  margin-right: 9px;
+}
+
+/* 全选/全不选行（Apple 风格） */
+.select-all-item {
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 10px;
+  margin-bottom: 6px;
+  padding: 7px 10px !important;
+}
+
+/* 全选行圆点更小 */
+.select-all-item input[type="checkbox"] {
+  width: 13px !important;
+  height: 13px !important;
+  margin-right: 8px !important;
+}
+
+.select-all-item .filter-label {
+  font-weight: 500 !important;
+}
+
+.category-caret {
+  font-size: 8px;
+  color: var(--text-tertiary);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.category-caret.expanded {
+  transform: rotate(90deg);
+}
+
+.category-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-transform: none;
+  letter-spacing: 0.3px;
+  flex: 1;
+}
+
+.category-count {
+  font-size: 10px;
+  color: var(--text-tertiary);
+  opacity: 0.6;
+}
+
+.category-items {
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+
+/* 筛选复选框（Apple 风格圆点） */
+.filter-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  margin-bottom: 1px;
+}
+
+.filter-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* 统一圆点基础样式 */
+.filter-item input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 50%;
+  background: transparent;
+  border: 1.5px solid #C7C7CC;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  transition: all 0.18s ease;
+}
+
+/* 事件类型行：小号圆点 */
+.sidebar-section:first-of-type .filter-item input[type="checkbox"] {
+  width: 13px;
+  height: 13px;
+  margin-right: 8px;
+}
+
+/* 公众号行：中号圆点 */
+.sidebar-section:last-of-type .filter-item input[type="checkbox"],
+.category-checkbox input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin-right: 9px;
+}
+
+/* 圆点选中态：填充色 */
+.filter-item input[type="checkbox"]:checked,
+.category-checkbox input[type="checkbox"]:checked {
+  border-color: var(--accent-blue);
+  background: var(--accent-blue);
+  box-shadow: inset 0 0 0 2.5px rgba(255,255,255,0);
+}
+
+/* 圆点 hover 态 */
+.filter-item:hover input[type="checkbox"]:not(:checked) {
+  border-color: #A8A8AD;
+}
+
+/* 分类级圆点选中/半选态 */
+.category-checkbox input[type="checkbox"]:checked {
+  border-color: var(--accent-blue);
+  background: var(--accent-blue);
+}
+
+.category-checkbox input[type="checkbox"].partial {
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+  opacity: 0.55;
+}
+
+.filter-item .filter-label {
+  font-size: 14px;
+  color: var(--text-primary);
+  flex: 1;
+  font-weight: 400;
+}
+
+/* 可点击的公众号名称链接 */
+.filter-label-link {
+  font-size: 13px;
+  color: var(--text-primary);
+  text-decoration: none;
+  flex: 1;
+  font-weight: 400;
+  transition: color 0.15s ease;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.filter-label-link:hover {
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+/* 模态框中的公众号链接（Apple 风格） */
+.modal-account-link {
+  font-size: 13px;
+  color: var(--accent-blue);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  letter-spacing: -0.1px;
+}
+
+.modal-account-link:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+.add-account-box {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  margin-top: 4px;
+}
+
+.add-account-input {
+  flex: 1;
+  min-width: 0;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--separator);
+  border-radius: 10px;
+  padding: 8px 10px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.add-account-input:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.14),
+              0 1px 4px rgba(0, 122, 255, 0.08);
+  background: #fff;
+}
+
+.add-account-input::placeholder {
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.add-account-btn {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background: var(--accent-blue);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 122, 255, 0.25);
+}
+
+.add-account-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.add-account-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.add-account-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.add-error {
+  font-size: 12px;
+  color: var(--accent-red);
+  padding: 4px 10px;
+  margin-bottom: 4px;
+}
+
+.add-success {
+  font-size: 12px;
+  color: var(--accent-green);
+  padding: 4px 10px;
+  margin-bottom: 4px;
+}
+
+/* ============================================================
+   主内容区域（Apple 风格）
+   ============================================================ */
+.main-content {
+  margin-left: var(--sidebar-width);
+  margin-top: 52px;
+  padding: 20px 24px;
+  min-height: calc(100vh - 52px);
+  transition: margin-left 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.main-content.expanded {
+  margin-left: 0;
+}
+
+/* ============================================================
+   FullCalendar — Apple 风格覆盖
+   ============================================================ */
+
+/* 日历容器 - 白色卡片 + 精致阴影 */
+#calendar {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.06),
+    0 0 1px rgba(0, 0, 0, 0.08);
+  padding: 14px;
+}
+
+/* 基础变量覆盖 */
+.fc {
+  --fc-bg-event: transparent;
+  --fc-border-color: var(--separator);
+  --fc-page-bg-color: transparent;
+  --fc-neutral-bg-color: transparent;
+  --fc-neutral-text-color: var(--text-secondary);
+  --fc-today-bg-color: transparent;
+}
+
+/* 表格边框 */
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border-color: var(--separator);
+}
+
+/* 列头/星期标题 */
+.fc-col-header {
+  border-bottom: 1px solid var(--separator) !important;
+}
+
+.fc-col-header-cell {
+  padding: 8px 0 !important;
+  border: none !important;
+}
+
+.fc-col-header-cell-cushion {
+  color: var(--text-tertiary) !important;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  text-transform: none !important;
+  text-decoration: none !important;
+}
+
+/* 日期格子 - 增加内边距 */
+.fc-daygrid-day-frame {
+  min-height: 88px !important;
+  padding: 8px !important;
+}
+
+/* 月视图日期数字样式 */
+.fc-daygrid-day-number {
+  color: var(--text-primary) !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0 !important;
+  margin-bottom: 6px;
+  display: block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+/* 今天 - 月视图红色圆圈，周/日视图红色文字 */
+.fc-day-today {
+  background: transparent !important;
+}
+
+.fc-dayGridMonth-view .fc-day-today .fc-daygrid-day-number {
+  background: var(--accent-red);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(255, 59, 48, 0.25);
+}
+
+.fc-timegrid .fc-day-today .fc-daygrid-day-number {
+  background: transparent !important;
+  color: var(--accent-red) !important;
+  font-weight: 600;
+}
+
+/* 非本月日期 */
+.fc-day-other .fc-daygrid-day-number {
+  color: var(--text-tertiary) !important;
+  opacity: 0.5;
+}
+
+/* 周末列 */
+.fc-day-sun .fc-daygrid-day-number,
+.fc-day-sat .fc-daygrid-day-number {
+  color: var(--text-secondary) !important;
+  opacity: 0.7;
+}
+
+.fc-dayGridMonth-view .fc-day-today.fc-day-sun .fc-daygrid-day-number,
+.fc-dayGridMonth-view .fc-day-today.fc-day-sat .fc-daygrid-day-number {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+/* 事件容器 - 圆点布局 */
+.fc-daygrid-event-harness {
+  margin: 1px 2px !important;
+}
+
+.fc-daygrid-event-harness-abs {
+  position: relative !important;
+}
+
+/* ── 事件 item（auto 模式下的 block 样式）── */
+.fc-event {
+  border: none !important;
+  padding: 0 !important;
+  font-size: 11px !important;
+  cursor: pointer;
+  margin: 0 !important;
+}
+
+.fc-event:hover {
+  opacity: 0.85;
+}
+
+/* ── 月视图事件基础（Apple 风格，覆盖 FC 默认实色背景）── */
+.fc-dayGridMonth-view .fc-v-event,
+.fc-dayGridMonth-view .fc-h-event {
+  border: none !important;
+  padding: 0 !important;
+}
+.fc-dayGridMonth-view .fc-event-main {
+  padding: 2px 4px !important;
+}
+
+/* 月视图事件 — 移除默认的实色背景，由 eventContent 自定义样式控制 */
+.fc-daygrid-event {
+  background: transparent !important;
+}
+.fc-daygrid-event .fc-event-main-frame {
+  padding: 0 !important;
+}
+.fc-daygrid-event {
+  white-space: nowrap;
+  display: flex !important;
+  align-items: center;
+  border-radius: 4px !important;
+  padding: 3px 6px !important;
+  margin: 0 0 1px 0 !important;
+  overflow: hidden;
+}
+
+/* ── 月视图：Apple 风格事件（与日/周视图统一）── */
+.fc-daygrid-event {
+  white-space: nowrap;
+  display: flex !important;
+  align-items: center;
+  border-radius: 6px !important;
+  padding: 2px 6px !important;
+  margin: 1px 2px !important;
+  overflow: hidden;
+}
+
+.fc-event-apple {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border-left: 3px solid #007AFF;
+  border-radius: 4px;
+  padding: 2px 6px;
+  overflow: hidden;
+  transition: filter 0.15s ease, transform 0.12s ease;
+}
+.fc-event-apple:hover {
+  filter: brightness(0.94);
+  transform: scale(1.02);
+}
+.fc-apple-title {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ─- 月视图旧样式已移除，统一为 fc-event-apple ─- */
+
+/* ── 月视图：单日事件 = 彩色圆点 + 文字（保持简洁） ── */
+
+/* ── 周/日视图：时间网格中的事件（Apple 风格 FullCalendar） ── */
+.fc-timegrid-event {
+  border-radius: 8px !important;
+  padding: 3px 6px !important;
+  border: none !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.fc-timegrid-event:hover {
+  transform: scale(1.01);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14) !important;
+}
+
+.fc-timegrid-event .fc-event-main {
+  padding: 0 !important;
+}
+
+/* 周/日视图全天栏事件 — 确保文字可见 */
+.fc-timegrid .fc-daygrid-event {
+  color: #fff !important;
+}
+.fc-timegrid .fc-daygrid-event .fc-event-title-text {
+  color: #fff !important;
+}
+
+.fc-event-time {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-right: 6px;
+}
+
+.fc-event-title-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* 时间网格行高调整 */
+.fc-timegrid-slot {
+  height: 40px !important;
+}
+
+.fc-timegrid-slot-label {
+  font-size: 11px !important;
+  color: var(--text-tertiary) !important;
+}
+
+.fc-timegrid-axis {
+  font-size: 11px !important;
+  color: var(--text-tertiary) !important;
+}
+
+/* 周/日视图：当前时间红线 */
+.fc-timegrid-now-indicator-line {
+  border-color: var(--accent-red) !important;
+}
+
+.fc-timegrid-now-indicator-arrow {
+  border-color: var(--accent-red) !important;
+  background: var(--accent-red) !important;
+}
+
+/* 更多链接 "+N"（Apple 风格） */
+.fc-daygrid-more-link {
+  color: var(--accent-blue) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 3px 6px !important;
+  margin-top: 3px !important;
+  letter-spacing: -0.1px;
+}
+
+.fc-daygrid-more-link:hover {
+  background: rgba(0, 122, 255, 0.1) !important;
+  border-radius: 6px !important;
+}
+
+/* 工具栏按钮 — Apple 风格胶囊按钮精致版 */
+.fc .fc-toolbar {
+  margin-bottom: 12px !important;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* 视图切换按钮组 */
+.fc-button-group {
+  display: flex !important;
+  gap: 0 !important;
+}
+
+.fc-button {
+  background: rgba(0, 0, 0, 0.05) !important;
+  border: none !important;
+  color: var(--text-primary) !important;
+  border-radius: 8px !important;
+  padding: 7px 14px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  letter-spacing: -0.15px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: none !important;
+  height: 32px !important;
+  line-height: 1 !important;
+}
+
+.fc-button:hover {
+  background: rgba(0, 0, 0, 0.08) !important;
+  transform: scale(1.02);
+}
+
+.fc-button:active {
+  background: rgba(0, 0, 0, 0.14) !important;
+  transform: scale(0.97);
+  transition: transform 0.1s ease;
+}
+
+.fc-button-active {
+  background: var(--text-primary) !important;
+  color: #FFFFFF !important;
+}
+
+.fc-button-active:hover {
+  background: var(--text-primary) !important;
+  opacity: 0.9;
+}
+
+/* 视图切换按钮组样式 */
+.fc-button-group .fc-button {
+  border-radius: 0 !important;
+}
+
+.fc-button-group .fc-button:first-child {
+  border-radius: 8px 0 0 8px !important;
+}
+
+.fc-button-group .fc-button:last-child {
+  border-radius: 0 8px 8px 0 !important;
+}
+
+.fc-button-group .fc-button:not(:first-child):not(:last-child) {
+  border-radius: 0 !important;
+}
+
+/* 今天按钮特殊样式 */
+.fc-today-button {
+  font-weight: 500 !important;
+}
+
+.fc-today-button:disabled {
+  opacity: 0.4 !important;
+  cursor: default !important;
+}
+
+/* 导航按钮 */
+.fc-prev-button,
+.fc-next-button {
+  width: 32px !important;
+  padding: 7px 0 !important;
+  text-align: center !important;
+}
+
+/* 工具栏标题 */
+.fc-toolbar-title {
+  color: var(--text-primary) !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.3px !important;
+}
+
+/* ============================================================
+   弹窗（Modal）— Apple 风格精致版
+   ============================================================ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  max-width: 480px;
+  width: 92%;
+  max-height: 82vh;
+  overflow-y: auto;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.15),
+    0 0 1px rgba(0, 0, 0, 0.1);
+  transform: scale(0.9) translateY(20px);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.modal-overlay.active .modal-content {
+  transform: scale(1) translateY(0);
+}
+
+/* 自定义滚动条 */
+.modal-content::-webkit-scrollbar {
+  width: 6px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.modal-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+}
+
+.modal-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.2s ease;
+}
+
+.modal-close:hover {
+  background: rgba(0, 0, 0, 0.1);
+  color: var(--text-primary);
+  transform: scale(1.05);
+}
+
+.modal-close:active {
+  transform: scale(0.95);
+}
+
+/* ============================================================
+   事件类型标签 — Apple 风格精致版
+   ============================================================ */
+.event-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+.event-type-badge.activity_start {
+  background: rgba(52, 199, 89, 0.12);
+  color: #248A3D;
+}
+
+.event-type-badge.signup_deadline {
+  background: rgba(255, 149, 0, 0.12);
+  color: #B07A00;
+}
+
+.event-type-badge.vote_deadline {
+  background: rgba(255, 59, 48, 0.12);
+  color: #C92A2A;
+}
+
+.event-type-badge.lecture {
+  background: rgba(139, 92, 246, 0.12);
+  color: #6D28D9;
+}
+
+/* ============================================================
+   Glass card — 轻量卡片（详情页用）Apple 风格
+   ============================================================ */
+.glass-card {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.04));
+  border: 1px solid var(--separator-thin);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  transition: all 0.2s ease;
+}
+
+.glass-card:hover {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.03), rgba(0, 0, 0, 0.05));
+  border-color: var(--separator);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* ============================================================
+   输入框 — Apple 风格
+   ============================================================ */
+.token-input {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.token-input:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.15),
+              0 1px 4px rgba(0, 122, 255, 0.08);
+  background: #fff;
+}
+
+.token-input::placeholder {
+  color: var(--text-tertiary);
+}
+
+/* ============================================================
+   加载动画 — Apple 风格
+   ============================================================ */
+.loading-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(0, 122, 255, 0.15);
+  border-top-color: var(--accent-blue);
+  border-radius: 50%;
+  animation: apple-spin 0.7s cubic-bezier(0.5, 0, 0.2, 1) infinite;
+}
+
+@keyframes apple-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   响应式布局
+   ============================================================ */
+@media (max-width: 1024px) {
+  .sidebar {
+    transform: translateX(calc(-1 * var(--sidebar-width)));
+  }
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+  .main-content {
+    margin-left: 0;
+  }
+
+  #calendar {
+    padding: 12px;
+    border-radius: var(--radius-lg);
+  }
+
+  .fc-toolbar-title {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 15px;
+  }
+  .navbar-actions {
+    gap: 4px;
+  }
+  .nav-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    height: 28px;
+  }
+
+  .main-content {
+    padding: 12px;
+  }
+
+  #calendar {
+    padding: 8px;
+    border-radius: var(--radius-md);
+  }
+
+  .fc-daygrid-day-frame {
+    min-height: 60px !important;
+    padding: 4px !important;
+  }
+
+  .fc-daygrid-day-number {
+    font-size: 12px;
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+  }
+
+  .fc-button {
+    padding: 5px 10px !important;
+    font-size: 12px !important;
+    height: 28px !important;
+  }
+
+  .fc-toolbar-title {
+    font-size: 16px !important;
+  }
+}
+
+/* ============================================================
+   CalendarKit 风格 — 日视图 / 周视图
+   ============================================================ */
+
+/* ---- 工具栏（Apple 风格精致版） ---- */
+.ck-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding: 2px 4px;
+  gap: 12px;
+}
+
+.ck-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ck-nav-btn {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--separator);
+  border-radius: 10px;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+.ck-nav-btn:hover {
+  background: rgba(0, 0, 0, 0.04);
+  transform: scale(1.03);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.ck-nav-btn:active {
+  transform: scale(0.96);
+}
+
+.ck-date-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+  padding: 0 6px;
+}
+
+.ck-today-btn {
+  height: 34px;
+  padding: 0 14px;
+  background: var(--accent-blue);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 4px;
+  letter-spacing: -0.1px;
+}
+.ck-today-btn:hover {
+  opacity: 0.88;
+  transform: scale(1.02);
+}
+.ck-today-btn:active {
+  transform: scale(0.97);
+}
+
+.ck-view-toggle {
+  display: flex;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 10px;
+  padding: 2px;
+  gap: 1px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+.ck-view-toggle button {
+  padding: 7px 18px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: -0.1px;
+}
+.ck-view-toggle button:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.5);
+}
+.ck-view-toggle button.active {
+  background: #fff;
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* ---- 日历卡片容器（Apple 风格精致阴影） ---- */
+.ck-calendar-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.06),
+    0 0 1px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* ---- 全天事务栏（Apple 风格半透明色块） ---- */
+.ck-allday-bar {
+  display: flex;
+  border-bottom: 1px solid var(--separator);
+  flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.02);
+}
+.ck-allday-label {
+  width: 56px;
+  flex-shrink: 0;
+  padding: 6px 4px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ck-allday-cells {
+  flex: 1;
+  display: flex;
+}
+.ck-allday-day-cell {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 2px;
+}
+/* Apple 风格全天事件：半透明背景 + 左侧色条 */
+.ck-allday-event {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s ease, filter 0.15s ease;
+  max-width: 100%;
+  overflow: hidden;
+  margin-bottom: 2px;
+  /* 默认背景，会被 inline style 覆盖 */
+  background: rgba(0, 122, 255, 0.12);
+  border-left: 3px solid #007AFF;
+}
+.ck-allday-event:hover {
+  opacity: 0.8;
+  filter: brightness(0.96);
+}
+.ck-allday-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- 时间轴主体 ---- */
+.ck-timeline-wrapper {
+  position: relative;
+  height: calc(100vh - 200px);
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- 星期标题行（周视图 Apple 风格） ---- */
+.ck-day-headers {
+  display: flex;
+  border-bottom: 1px solid var(--separator);
+  flex-shrink: 0;
+}
+.ck-day-header-cell {
+  flex: 1;
+  text-align: center;
+  padding: 10px 4px 8px;
+  min-width: 0;
+}
+.ck-day-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 3px;
+}
+.ck-day-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: all 0.18s ease;
+}
+.ck-today-num {
+  background: var(--accent-red);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(255, 59, 48, 0.25);
+}
+.ck-today-cell .ck-day-name {
+  color: var(--accent-red);
+  font-weight: 600;
+}
+
+/* ---- 时间槽标尺 ---- */
+.ck-time-gutter {
+  width: 56px;
+  flex-shrink: 0;
+}
+
+/* ---- 可滚动时间区域 ---- */
+.ck-timeline-scroll {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  position: relative;
+  margin-top: 8px;  /* 整体下移，避免0:00被全天栏边框压住 */
+  /* 用 padding-top 确保 0:00 行完全可见不被遮挡 */
+  padding-top: 10px;
+}
+.ck-timeline-scroll::-webkit-scrollbar { width: 4px; }
+.ck-timeline-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.12);
+  border-radius: 2px;
+}
+
+/* ---- 时间标签列（Apple 风格） ---- */
+.ck-time-column {
+  width: 56px;
+  flex-shrink: 0;
+  position: relative;
+}
+.ck-time-slot {
+  height: var(--ck-hour-height);
+  position: relative;
+  border-bottom: 1px solid var(--separator-thin);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.ck-time-label {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  font-weight: 500;
+  margin-top: -7px;
+  background: var(--bg-card);
+  padding: 0 4px;
+  letter-spacing: -0.2px;
+}
+
+/* ---- 天网格容器 ---- */
+.ck-days-grid {
+  flex: 1;
+  display: flex;
+  position: relative;
+  min-height: 0;
+}
+/* 周视图：移除列间 border-right（由外部固定竖线替代） */
+.ck-week-grid .ck-day-column { }
+.ck-week-grid .ck-day-column:last-child { }
+
+/* ---- 天列 ---- */
+.ck-day-column {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+/* 底部留白让0:00能完全滚到可视区内 */
+.ck-day-column::after,
+.ck-time-column::after {
+  content: '';
+  display: block;
+  height: 300px;
+}
+/* 今天高亮也移除内部背景（由外部覆盖层替代） */
+.ck-today-col { }
+
+/* ============================================================
+   固定覆盖层 — 竖线 + 今天高亮（不随内容滚动）
+   ============================================================ */
+
+/* 固定分隔竖线容器 */
+.ck-fixed-divider {
+  position: absolute;
+  z-index: 15;
+  pointer-events: none;
+}
+.ck-fixed-divider .divider-line {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  background: var(--separator);
+}
+.ck-fixed-divider .divider-line.thin {
+  background: var(--separator-thin);
+}
+
+/* 今天高亮覆盖层 */
+.ck-today-overlay {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* ---- 小时网格行（更柔和的网格线） ---- */
+.ck-hour-row {
+  height: var(--ck-hour-height);
+  border-bottom: 1px solid var(--separator-thin);
+  position: relative;
+}
+
+/* 整点行稍粗 */
+.ck-hour-row:nth-child(3n) {
+  border-bottom-color: rgba(60, 60, 67, 0.12);
+}
+
+/* ---- 事件卡片（Apple 风格纵跨色块） ---- */
+.ck-event-card {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  /* 背景色由 inline style 的 --evt-bg 动态设置 */
+  background: var(--evt-bg, rgba(52, 199, 89, 0.18));
+  border-left: 3px solid var(--evt-color, #34C759);
+  transition: box-shadow 0.15s ease, filter 0.15s ease;
+  z-index: 2;
+  min-height: 24px;
+  padding: 2px 6px;
+}
+.ck-event-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  filter: brightness(0.96);
+  z-index: 10;
+}
+
+.ck-event-bar {
+  display: none; /* Apple风格不再使用独立色条 */
+}
+
+.ck-event-body {
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ck-event-title-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ck-event-time-text {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.ck-event-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 1px;
+}
+.ck-event-type-tag {
+  font-size: 8px;
+  font-weight: 600;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(255,255,255,0.6);
+}
+.ck-tag-activity_start  { color: #248A3D; }
+.ck-tag-signup_deadline { color: #B07A00; }
+.ck-tag-vote_deadline   { color: #C92A2A; }
+.ck-tag-lecture         { color: #6D28D9; }
+
+.ck-event-source {
+  font-size: 9px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 周视图紧凑模式 */
+.ck-event-compact .ck-event-time-text {
+  font-size: 9px;
+}
+.ck-event-compact .ck-event-title-text {
+  font-size: 10px;
+}
+.ck-event-compact .ck-event-body {
+  gap: 0;
+}
+.ck-event-compact .ck-event-meta {
+  display: none;
+}
+
+/* ---- 当前时间红线（Apple 风格） ---- */
+.ck-now-line {
+  position: absolute;
+  left: 56px;
+  right: 0;
+  height: 2px;
+  background: var(--accent-red);
+  pointer-events: none;
+  z-index: 20;
+}
+.ck-now-dot {
+  position: absolute;
+  left: -5px;
+  top: -5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  box-shadow:
+    0 0 0 2.5px rgba(255,59,48,0.25),
+    0 0 8px rgba(255,59,48,0.35);
+}
+
+/* ---- 响应式 ---- */
+@media (max-width: 1024px) {
+  .ck-date-title {
+    font-size: 15px;
+  }
+  .ck-timeline-wrapper {
+    height: calc(100vh - 180px);
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --ck-hour-height: 50px;
+  }
+  .ck-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .ck-date-title {
+    font-size: 14px;
+  }
+  .ck-time-column {
+    width: 44px;
+  }
+  .ck-time-gutter {
+    width: 44px;
+  }
+  .ck-allday-label {
+    width: 44px;
+  }
+  .ck-now-line {
+    left: 44px;
+  }
+  .ck-timeline-wrapper {
+    height: calc(100vh - 220px);
+    min-height: 360px;
+  }
+}

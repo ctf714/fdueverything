@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# 数据库
+*.db
+data/
+
+# 敏感配置（绝对不能上传）
+backend/.env
+backend/wechat_config.json
+
+# 日志和临时文件
+*.log
+server_err.txt
+server_out.txt
+re_crawl_output.txt
+re_crawl_result.txt
+debug_*.html
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# node_modules（如有）
+node_modules/
