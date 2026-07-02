@@ -1,0 +1,43 @@
+{
+  "accounts": [
+    {
+      "id": 199,
+      "name": "复旦大学",
+      "color": "#3B82F6",
+      "category": "学校部门单位",
+      "account_url": "",
+      "fakeid": "MjM5OTUwMzIwMQ=="
+    },
+    {
+      "id": 200,
+      "name": "复旦剧社",
+      "color": "#8B5CF6",
+      "category": "学生组织",
+      "account_url": "",
+      "fakeid": "MjM5NDAzNDMyMA=="
+    },
+    {
+      "id": 201,
+      "name": "复旦大学腾飞书院",
+      "color": "#06B6D4",
+      "category": "书院",
+      "account_url": "",
+      "fakeid": "MjM5NzAzODg3MA=="
+    },
+    {
+      "id": 202,
+      "name": "复旦大学学生会",
+      "color": "#F97316",
+      "category": "学生组织",
+      "account_url": "",
+      "fakeid": "MjM5NDI1MTgyMA=="
+    }
+  ],
+  "events": [],
+  "processed_urls": [],
+  "stats": {
+    "total_articles_fetched": 85,
+    "total_events": 0
+  },
+  "last_updated": "2026-07-02 19:56:20"
+}
