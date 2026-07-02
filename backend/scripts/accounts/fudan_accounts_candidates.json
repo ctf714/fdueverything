@@ -1,0 +1,1120 @@
+{
+  "new_candidates": [
+    {
+      "name": "FDUMath",
+      "fakeid": "MzA3ODIzMDI1OA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FDU保研助手",
+      "fakeid": "MzYyMjE1MDE3NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FDU医小生",
+      "fakeid": "MzkxNTcxMzczNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FDU舆图社",
+      "fakeid": "Mzg2MjU2NjM1NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FDiCareer",
+      "fakeid": "MzkyOTE3NTA1MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "Fudan University",
+      "fakeid": "MzIzMzAwNjQ1Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FudanLogic",
+      "fakeid": "MzU0Nzc5NDAzMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "FudanUCityUDBA",
+      "fakeid": "MzI4NTc4Mjc3Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "GeoGeo学英语",
+      "fakeid": "MzI3MDIwODU1NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "Psych Medicine 复旦心理医学",
+      "fakeid": "MzYyMTg4NTUwMA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "SIVA广编",
+      "fakeid": "MzU0MzU2MDQ3NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "YOUNG FUDAN",
+      "fakeid": "Mzk0MzQwODE1OQ==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "i法复旦人",
+      "fakeid": "MzA4OTYxMTMyNQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "一期一会复旦财大店",
+      "fakeid": "MzU5MTY4MzcxNw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "上海市教育考试院",
+      "fakeid": "MzA5MzY3NTU1Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "东方学刊FDU",
+      "fakeid": "MzkwMTY2MDA2Ng==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "丽娃学堂",
+      "fakeid": "Mzg3MTcyODcwNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "五角场情报站",
+      "fakeid": "Mzg3MDE4ODU4OA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "公共艺术课堂",
+      "fakeid": "MjM5NTAyMDM3NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云",
+      "fakeid": "MzI5NDA1MTg2MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云-陪玩",
+      "fakeid": "MzYzNTg0ODk4MA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云人才选拔",
+      "fakeid": "Mzk5MDgyNTY5OQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云创作",
+      "fakeid": "MzkxMTMxNTc3Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云成长手帐",
+      "fakeid": "Mzg3ODY5NDEyOQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿云诗歌",
+      "fakeid": "Mzk0OTg3MTc0NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "卿雲随笔",
+      "fakeid": "MzkzMTkzNDM2MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "原初卿云",
+      "fakeid": "MzY5MTM3MTMzOQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "古文字微刊",
+      "fakeid": "MzA3MzU4NTMwNQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "史迹 FudanCHT",
+      "fakeid": "MzU3MDgxMzU5MA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "君君时尚与美学",
+      "fakeid": "MjM5MjMwNTc2MQ==",
+      "category": "其他",
+      "service_type": 0
+    },
+    {
+      "name": "基督复临安息日会",
+      "fakeid": "MzA3MTUwMDI2MA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复二代",
+      "fakeid": "MzYzOTg5NjUwNg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复二代Leo妈咪的百宝箱",
+      "fakeid": "MzkzMDcyMjAzMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复二代之家",
+      "fakeid": "MzUxMzE1NzY5Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复二代乐园",
+      "fakeid": "MzU1NjcxMTE0OA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复二代文创礼品",
+      "fakeid": "Mzg3MTgyMDU3NA==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "复二代的陪伴心路",
+      "fakeid": "MzE5ODUzMDE1NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复小研",
+      "fakeid": "MzkzMTE0NTIwNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复日",
+      "fakeid": "MzYyNDM1MjY0Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复日咨询",
+      "fakeid": "Mzg3NTU2NjE0Nw==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "复日战略",
+      "fakeid": "MzkyNjIwNDM4OQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复日青菽",
+      "fakeid": "MzY4NTEyODgxMQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦FDUROP",
+      "fakeid": "MzAwMTIwNDg3Ng==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦MBA科技创新俱乐部",
+      "fakeid": "MzI5ODA1OTQwMQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦e学",
+      "fakeid": "MzU1NDAyMTE1Mw==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "复旦iJob协会",
+      "fakeid": "Mzg5Nzk2ODUwNw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦mlis",
+      "fakeid": "MzI0MDU3NDg2NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦中国周边研究",
+      "fakeid": "MzIxMzc4Njg1OA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦中山社工志愿服务",
+      "fakeid": "MzI1MjIyNjkzMA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦人类学",
+      "fakeid": "MzA4MzA0MTYyMA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦信院人",
+      "fakeid": "MzkyNTY3MDczMw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦信院学生",
+      "fakeid": "Mzg5MDE2NTEwOA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦医学生",
+      "fakeid": "MzUyMTMxNjk5OA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦哲学青年",
+      "fakeid": "MzIzMjA2MjA4Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦商业知识",
+      "fakeid": "MjM5NzA0MTA4MA==",
+      "category": "其他",
+      "service_type": 0
+    },
+    {
+      "name": "复旦国护",
+      "fakeid": "MzU4MDU0NjEwMQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦外文青年",
+      "fakeid": "MzU4Nzg2MjkwNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦学术",
+      "fakeid": "MzU4NDMwODUyNw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦心理人",
+      "fakeid": "MzA5MjUxNTA3MA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦攀岩",
+      "fakeid": "MzU3NDg3MzkxNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦文理学社",
+      "fakeid": "MzI5OTYyOTU5NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦新学术",
+      "fakeid": "MzAwODE3ODA0Mg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦枫林讲座",
+      "fakeid": "MzI1MTQ1ODMxMA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦比较政治",
+      "fakeid": "MzUxOTc4MDUzMQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦洋葱青年",
+      "fakeid": "Mzg5NDYxNDQzMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦社会学",
+      "fakeid": "MzUyOTE4Mjc2NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦科创",
+      "fakeid": "MzkxOTY3MDk1NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦科创STI",
+      "fakeid": "MzkyOTE2ODI4MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦科幻协会",
+      "fakeid": "MjM5Mzk1NTEwMw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦空协",
+      "fakeid": "MzA3NzQwMTQ0NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦管院本硕博教育中心",
+      "fakeid": "MzI4NjQ2MDQ0Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦管院科创",
+      "fakeid": "MzkxNjUyNzk4Ng==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦管院科创平台",
+      "fakeid": "Mzk0ODMzNzM1Mg==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "复旦管院职业发展中心CDO",
+      "fakeid": "MzkyNDUxMjYxMw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦红石榴社",
+      "fakeid": "MzUyMTczNTA1Mg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦肿瘤乳腺外科",
+      "fakeid": "Mzk4ODI0MTg5Mw==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "复旦芯青年",
+      "fakeid": "MzI4MjkyMjY2NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦观远",
+      "fakeid": "MzI5OTQwNDI0Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦记忆",
+      "fakeid": "MzU0NzA2MDU3OQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦讲座",
+      "fakeid": "MzAwMDM4NDA1Ng==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦阳光百合志愿服务队",
+      "fakeid": "MzkzNzI3MDY2Mg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复旦青年",
+      "fakeid": "MjM5MjMyNTgwNA==",
+      "category": "其他",
+      "service_type": 0
+    },
+    {
+      "name": "复梦模联FDU",
+      "fakeid": "MzkyMDg3ODI2NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "复肿心理",
+      "fakeid": "Mzg4NDgxMzIxNA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "孚日净水",
+      "fakeid": "Mzk0NTYzMTIwMQ==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "宁夏卿云公考",
+      "fakeid": "MzkzMDUxNjk0MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "宿卿云",
+      "fakeid": "MzY4NTI0NTIxNg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "幼师宝",
+      "fakeid": "MzI4NjE4MDEzMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "律舟法学人",
+      "fakeid": "Mzk2NDM3MjExMA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "復旦家教部",
+      "fakeid": "MzA5NzAwNjAxNg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "微明 复日捻灯",
+      "fakeid": "MzkyNTE0MzgxNw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "我的复二代",
+      "fakeid": "MzU3OTQwMTAwNA==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "日复日xs",
+      "fakeid": "Mzg2MTAyMDkyMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华",
+      "fakeid": "MzY5NDMxNzk3NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华 似水流年",
+      "fakeid": "MzcxMDM1MDAyNg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华01",
+      "fakeid": "MzY4NTM0NTE2MA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华4763",
+      "fakeid": "MzYzMjI1NDY5Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华7819",
+      "fakeid": "MzYyMjgwMTM2NA==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华HM",
+      "fakeid": "MzYyMzk2NjE1Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华课程",
+      "fakeid": "MzU5NjY2Njc5NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光华鑫",
+      "fakeid": "MzY5MjE3NDM2Nw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "日月光華9961",
+      "fakeid": "MzYyMjc5Mjg4MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "旦复旦兮 自强不息",
+      "fakeid": "Mzk0MDg4MDcyNQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "旦复旦兮TECC",
+      "fakeid": "MjM5MzAxNDQyMQ==",
+      "category": "其他",
+      "service_type": 0
+    },
+    {
+      "name": "旦复旦的校史",
+      "fakeid": "MzA3ODAwNjY3Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "明复日高",
+      "fakeid": "MzkzODk3OTU0NQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "渝见复旦",
+      "fakeid": "Mzg3MjMwNTM4Ng==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "烛心社",
+      "fakeid": "MzAxMTUwNTMyMg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "经生经视",
+      "fakeid": "MzA3NDU1OTYzNg==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "股有旦吸惑复",
+      "fakeid": "MzU3MTM2NjA4MQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "荒二代的乌托邦",
+      "fakeid": "MzUxNjEyOTMwNw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "行走的日月光华",
+      "fakeid": "Mzk0NDY0MzYwOQ==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "钱文忠",
+      "fakeid": "MzkwMzU5Mjk4Mw==",
+      "category": "其他",
+      "service_type": 1
+    },
+    {
+      "name": "韩国FDU官方",
+      "fakeid": "MzU4MzEwODM2OA==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "高等学校文科学术文摘CUAA",
+      "fakeid": "MzI5MDg3NjcyNQ==",
+      "category": "其他",
+      "service_type": 2
+    },
+    {
+      "name": "上海交通大学",
+      "fakeid": "MjM5MDIyMDQyMA==",
+      "category": "学校部门/单位",
+      "service_type": 0
+    },
+    {
+      "name": "上海复旦大学校友会",
+      "fakeid": "MjM5MDk1NDM2MQ==",
+      "category": "学校部门/单位",
+      "service_type": 0
+    },
+    {
+      "name": "上海复旦大学校友会服务平台",
+      "fakeid": "MzI1MTQzMDA1Mw==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦信息办",
+      "fakeid": "MzA5NzIzNTMyMw==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦党建1925",
+      "fakeid": "MzI0NDM1MTc2OA==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦国金校友会",
+      "fakeid": "Mzg4Njg0MTk2Mg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦基层就业",
+      "fakeid": "MzUxNzM4NTIyNg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学体育教学部",
+      "fakeid": "MzAwNDM5Mjg4OA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学出版社",
+      "fakeid": "MzA3NzA4ODAyMA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学出版社ERP",
+      "fakeid": "MzkwODQ1NDE5Nw==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦大学博物馆",
+      "fakeid": "Mzk4ODQ3MDU5NA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学国际合作交流",
+      "fakeid": "Mzk2NDc4MzgwOA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学图书馆医科馆",
+      "fakeid": "MzkwMzc0NjA3OQ==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学图书馆微服务",
+      "fakeid": "Mzk0NDI1NDA5Mw==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦大学复旦学报医学版",
+      "fakeid": "MzIwNDY2Mjc1NQ==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦大学奥地利中心",
+      "fakeid": "Mzg5ODg1MjUyMw==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学法庭科学",
+      "fakeid": "MzkzMjY3NjIxMw==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学演讲与口才协会",
+      "fakeid": "MjM5OTExNzE2MA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学爱和猫协",
+      "fakeid": "MzI4MjI0NjQxMw==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学登山探险协会",
+      "fakeid": "Mzg3MjU5NDEzNg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学研究生教育",
+      "fakeid": "MzIwMTc3OTkyMQ==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学终身教育",
+      "fakeid": "Mzg2NTkzNTQyMg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学艺术教育中心",
+      "fakeid": "MzkzNTk5OTgyMg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学虹桥全球校友科创中心",
+      "fakeid": "MzYzMTM1MTE4Mg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学财务与国资处",
+      "fakeid": "MzI2OTQ3OTg1MA==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦学报",
+      "fakeid": "MzA4OTMyMjg1NQ==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦学报自然科学版",
+      "fakeid": "Mzg5NTcwNDI1MA==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦学生党建",
+      "fakeid": "MzU4Njg3NjAxNg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦实习就业信息平台",
+      "fakeid": "MzI1MjA3NjUxNQ==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦就业",
+      "fakeid": "Mzg3MTA4NjA4MQ==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦总务",
+      "fakeid": "MjM5MTg1MjgyOA==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦校友服务平台",
+      "fakeid": "MzAwNzI4ODgzMQ==",
+      "category": "学校部门/单位",
+      "service_type": 2
+    },
+    {
+      "name": "复旦留学生生存指南",
+      "fakeid": "MzI4NDY5MTMzNg==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦管院图书馆",
+      "fakeid": "MzA4MDM4MjgyOA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦管院校友中心",
+      "fakeid": "MzkyMzUxNTQ3Mw==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "复旦艺术体育表演队",
+      "fakeid": "MzI2MDQ4Nzc5Mw==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "星杉留学",
+      "fakeid": "Mzg2ODczMTY3OA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "深圳市复旦大学校友会",
+      "fakeid": "MzUxNDk2NDQ0Ng==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "郑州大学报",
+      "fakeid": "MzI3MzkzODE4NA==",
+      "category": "学校部门/单位",
+      "service_type": 1
+    },
+    {
+      "name": "FUSSA复旦新加坡学生会",
+      "fakeid": "MzIzODE4MDE3Mg==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦人周报",
+      "fakeid": "MjM5NzI5MTU0MQ==",
+      "category": "学生组织/社团",
+      "service_type": 0
+    },
+    {
+      "name": "复旦团委国际青年交流中心",
+      "fakeid": "MzkzODYyNzQxNQ==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦团委实践",
+      "fakeid": "MzkwNDYyODE3Ng==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦团委校园文化中心",
+      "fakeid": "MzY4NzE5MzIzMw==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦团委青志",
+      "fakeid": "MzkxNDYyNzY4Mw==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学团委学生艺术团",
+      "fakeid": "MjM5MzUwOTEwMQ==",
+      "category": "学生组织/社团",
+      "service_type": 0
+    },
+    {
+      "name": "复旦大学学生会枫林校区办公室",
+      "fakeid": "MjM5MzcyMTc1NQ==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学广播台",
+      "fakeid": "MzI2NTQ5Mjc4Ng==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大数据团委学生会",
+      "fakeid": "MzU4MDc2NjM5Mg==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦学生舞蹈团",
+      "fakeid": "MzA4NzAwOTUxNQ==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦英语辩论与演说",
+      "fakeid": "MzIwMTg4MjA4Ng==",
+      "category": "学生组织/社团",
+      "service_type": 1
+    },
+    {
+      "name": "复旦音乐剧社",
+      "fakeid": "MzA3MzA4MzUyNg==",
+      "category": "学生组织/社团",
+      "service_type": 0
+    },
+    {
+      "name": "FDU科技伦理与人类未来研究院",
+      "fakeid": "Mzg3NzkxMzU3Mw==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "iLecture复旦讲座系统",
+      "fakeid": "MzI5OTY1NzAxMg==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "上海交通大学终身教育学院",
+      "fakeid": "MzI5NjMzNTUzMQ==",
+      "category": "学院/系/研究院",
+      "service_type": 2
+    },
+    {
+      "name": "上海视觉艺术学院",
+      "fakeid": "MzAxMzczNDY1OQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "上海视觉艺术学院学报",
+      "fakeid": "Mzg2MDEyMDU1Mg==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦国际文化交流学院",
+      "fakeid": "Mzg3NDU0MzEzMg==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学分子考古实验室",
+      "fakeid": "MzkzNjczODk0MA==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学创新与数字经济研究院",
+      "fakeid": "MzkyODY1NzIyNQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学国际问题研究院",
+      "fakeid": "MzI1MjIzNzc3OA==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学微电子学院",
+      "fakeid": "MzUzNzY1NTc0OQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学心理研究中心",
+      "fakeid": "MzkyNTYyOTQ0NQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学日本研究中心",
+      "fakeid": "MzU2ODg4ODQ1NA==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学管理学院",
+      "fakeid": "MzA4MTEwMjgyMw==",
+      "category": "学院/系/研究院",
+      "service_type": 2
+    },
+    {
+      "name": "复旦大学脑科学研究院",
+      "fakeid": "MzI5NDY1Njc4Mg==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦大学艺术研究院",
+      "fakeid": "MzkzMTYxNzYwNQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "复旦终身教育学院",
+      "fakeid": "MzU3MzEwNTkyOA==",
+      "category": "学院/系/研究院",
+      "service_type": 2
+    },
+    {
+      "name": "志愿服务信息系统",
+      "fakeid": "MzUyNzg2NjYwOA==",
+      "category": "学院/系/研究院",
+      "service_type": 2
+    },
+    {
+      "name": "智能机器人与先进制造创新学院",
+      "fakeid": "Mzk4ODIwNjM1MA==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    },
+    {
+      "name": "集成电路与微纳电子创新学院",
+      "fakeid": "MzkzNTc5NDA0MQ==",
+      "category": "学院/系/研究院",
+      "service_type": 1
+    }
+  ]
+}

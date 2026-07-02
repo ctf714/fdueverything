@@ -1,0 +1,799 @@
+{
+  "categories": {
+    "学院/系/研究院": [
+      {
+        "name": "FDU科技伦理与人类未来研究院",
+        "fakeid": "Mzg3NzkxMzU3Mw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦国际文化交流学院",
+        "fakeid": "Mzg3NDU0MzEzMg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学分子考古实验室",
+        "fakeid": "MzkzNjczODk0MA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学创新与数字经济研究院",
+        "fakeid": "MzkyODY1NzIyNQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学微电子学院",
+        "fakeid": "MzUzNzY1NTc0OQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学心理研究中心",
+        "fakeid": "MzkyNTYyOTQ0NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学日本研究中心",
+        "fakeid": "MzU2ODg4ODQ1NA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学管理学院",
+        "fakeid": "MzA4MTEwMjgyMw==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦大学脑科学研究院",
+        "fakeid": "MzI5NDY1Njc4Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学艺术研究院",
+        "fakeid": "MzkzMTYxNzYwNQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦终身教育学院",
+        "fakeid": "MzU3MzEwNTkyOA==",
+        "service_type": 2
+      },
+      {
+        "name": "智能机器人与先进制造创新学院",
+        "fakeid": "Mzk4ODIwNjM1MA==",
+        "service_type": 1
+      },
+      {
+        "name": "集成电路与微纳电子创新学院",
+        "fakeid": "MzkzNTc5NDA0MQ==",
+        "service_type": 1
+      }
+    ],
+    "学校部门/直属单位": [
+      {
+        "name": "复旦党建1925",
+        "fakeid": "MzI0NDM1MTc2OA==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦大学法庭科学",
+        "fakeid": "MzkzMjY3NjIxMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学研究生教育",
+        "fakeid": "MzIwMTc3OTkyMQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学终身教育",
+        "fakeid": "Mzg2NTkzNTQyMg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学财务与国资处",
+        "fakeid": "MzI2OTQ3OTg1MA==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦总务",
+        "fakeid": "MjM5MTg1MjgyOA==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦管院图书馆",
+        "fakeid": "MzA4MDM4MjgyOA==",
+        "service_type": 1
+      }
+    ],
+    "学生组织/社团": [
+      {
+        "name": "FDU舆图社",
+        "fakeid": "Mzg2MjU2NjM1NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "公共艺术课堂",
+        "fakeid": "MjM5NTAyMDM3NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦国护",
+        "fakeid": "MzU4MDU0NjEwMQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦文理学社",
+        "fakeid": "MzI5OTYyOTU5NA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦科幻协会",
+        "fakeid": "MjM5Mzk1NTEwMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复梦模联FDU",
+        "fakeid": "MzkyMDg3ODI2NA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学演讲与口才协会",
+        "fakeid": "MjM5OTExNzE2MA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学爱和猫协",
+        "fakeid": "MzI4MjI0NjQxMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学登山探险协会",
+        "fakeid": "Mzg3MjU5NDEzNg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦团委实践",
+        "fakeid": "MzkwNDYyODE3Ng==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦团委校园文化中心",
+        "fakeid": "MzY4NzE5MzIzMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦团委青志",
+        "fakeid": "MzkxNDYyNzY4Mw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学学生会枫林校区办公室",
+        "fakeid": "MjM5MzcyMTc1NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大数据团委学生会",
+        "fakeid": "MzU4MDc2NjM5Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦英语辩论与演说",
+        "fakeid": "MzIwMTg4MjA4Ng==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦iJob协会",
+        "fakeid": "Mzg5Nzk2ODUwNw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦空协",
+        "fakeid": "MzA3NzQwMTQ0NQ==",
+        "service_type": 1
+      }
+    ],
+    "信息系统/服务平台": [
+      {
+        "name": "FDU保研助手",
+        "fakeid": "MzYyMjE1MDE3NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦e学",
+        "fakeid": "MzU1NDAyMTE1Mw==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦管院科创平台",
+        "fakeid": "Mzk0ODMzNzM1Mg==",
+        "service_type": 2
+      },
+      {
+        "name": "上海复旦大学校友会服务平台",
+        "fakeid": "MzI1MTQzMDA1Mw==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦信息办",
+        "fakeid": "MzA5NzIzNTMyMw==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦实习就业信息平台",
+        "fakeid": "MzI1MjA3NjUxNQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦校友服务平台",
+        "fakeid": "MzAwNzI4ODgzMQ==",
+        "service_type": 2
+      },
+      {
+        "name": "iLecture复旦讲座系统",
+        "fakeid": "MzI5OTY1NzAxMg==",
+        "service_type": 1
+      },
+      {
+        "name": "志愿服务信息系统",
+        "fakeid": "MzUyNzg2NjYwOA==",
+        "service_type": 2
+      }
+    ],
+    "校友与职业发展": [
+      {
+        "name": "复旦管院职业发展中心CDO",
+        "fakeid": "MzkyNDUxMjYxMw==",
+        "service_type": 1
+      },
+      {
+        "name": "上海复旦大学校友会",
+        "fakeid": "MjM5MDk1NDM2MQ==",
+        "service_type": 0
+      },
+      {
+        "name": "复旦国金校友会",
+        "fakeid": "Mzg4Njg0MTk2Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦基层就业",
+        "fakeid": "MzUxNzM4NTIyNg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学虹桥全球校友科创中心",
+        "fakeid": "MzYzMTM1MTE4Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦就业",
+        "fakeid": "Mzg3MTA4NjA4MQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦管院校友中心",
+        "fakeid": "MzkyMzUxNTQ3Mw==",
+        "service_type": 1
+      },
+      {
+        "name": "深圳市复旦大学校友会",
+        "fakeid": "MzUxNDk2NDQ0Ng==",
+        "service_type": 1
+      }
+    ],
+    "媒体与出版": [
+      {
+        "name": "YOUNG FUDAN",
+        "fakeid": "Mzk0MzQwODE1OQ==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦记忆",
+        "fakeid": "MzU0NzA2MDU3OQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦青年",
+        "fakeid": "MjM5MjMyNTgwNA==",
+        "service_type": 0
+      },
+      {
+        "name": "旦复旦的校史",
+        "fakeid": "MzA3ODAwNjY3Mw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学出版社",
+        "fakeid": "MzA3NzA4ODAyMA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学复旦学报医学版",
+        "fakeid": "MzIwNDY2Mjc1NQ==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦学报",
+        "fakeid": "MzA4OTMyMjg1NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦学报自然科学版",
+        "fakeid": "Mzg5NTcwNDI1MA==",
+        "service_type": 2
+      },
+      {
+        "name": "复旦人周报",
+        "fakeid": "MjM5NzI5MTU0MQ==",
+        "service_type": 0
+      },
+      {
+        "name": "复旦大学广播台",
+        "fakeid": "MzI2NTQ5Mjc4Ng==",
+        "service_type": 1
+      }
+    ],
+    "学术与学科": [
+      {
+        "name": "FDU医小生",
+        "fakeid": "MzkxNTcxMzczNA==",
+        "service_type": 1
+      },
+      {
+        "name": "FudanLogic",
+        "fakeid": "MzU0Nzc5NDAzMg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦FDUROP",
+        "fakeid": "MzAwMTIwNDg3Ng==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦中国周边研究",
+        "fakeid": "MzIxMzc4Njg1OA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦人类学",
+        "fakeid": "MzA4MzA0MTYyMA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦信院人",
+        "fakeid": "MzkyNTY3MDczMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦信院学生",
+        "fakeid": "Mzg5MDE2NTEwOA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦医学生",
+        "fakeid": "MzUyMTMxNjk5OA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦哲学青年",
+        "fakeid": "MzIzMjA2MjA4Nw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦外文青年",
+        "fakeid": "MzU4Nzg2MjkwNA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦学术",
+        "fakeid": "MzU4NDMwODUyNw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦心理人",
+        "fakeid": "MzA5MjUxNTA3MA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦新学术",
+        "fakeid": "MzAwODE3ODA0Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦枫林讲座",
+        "fakeid": "MzI1MTQ1ODMxMA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦比较政治",
+        "fakeid": "MzUxOTc4MDUzMQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦洋葱青年",
+        "fakeid": "Mzg5NDYxNDQzMg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦社会学",
+        "fakeid": "MzUyOTE4Mjc2NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦芯青年",
+        "fakeid": "MzI4MjkyMjY2NQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦讲座",
+        "fakeid": "MzAwMDM4NDA1Ng==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦学生党建",
+        "fakeid": "MzU4Njg3NjAxNg==",
+        "service_type": 1
+      },
+      {
+        "name": "Psych Medicine 复旦心理医学",
+        "fakeid": "MzYyMTg4NTUwMA==",
+        "service_type": 1
+      }
+    ],
+    "志愿公益": [
+      {
+        "name": "复旦红石榴社",
+        "fakeid": "MzUyMTczNTA1Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦阳光百合志愿服务队",
+        "fakeid": "MzkzNzI3MDY2Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "旦复旦兮TECC",
+        "fakeid": "MjM5MzAxNDQyMQ==",
+        "service_type": 0
+      },
+      {
+        "name": "烛心社",
+        "fakeid": "MzAxMTUwNTMyMg==",
+        "service_type": 1
+      }
+    ],
+    "图书馆/博物馆": [
+      {
+        "name": "复旦大学博物馆",
+        "fakeid": "Mzk4ODQ3MDU5NA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学图书馆医科馆",
+        "fakeid": "MzkwMzc0NjA3OQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学图书馆微服务",
+        "fakeid": "Mzk0NDI1NDA5Mw==",
+        "service_type": 2
+      }
+    ],
+    "国际交流": [
+      {
+        "name": "复旦大学国际合作交流",
+        "fakeid": "Mzk2NDc4MzgwOA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学奥地利中心",
+        "fakeid": "Mzg5ODg1MjUyMw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦留学生生存指南",
+        "fakeid": "MzI4NDY5MTMzNg==",
+        "service_type": 1
+      },
+      {
+        "name": "FUSSA复旦新加坡学生会",
+        "fakeid": "MzIzODE4MDE3Mg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦团委国际青年交流中心",
+        "fakeid": "MzkzODYyNzQxNQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学国际问题研究院",
+        "fakeid": "MzI1MjIzNzc3OA==",
+        "service_type": 1
+      }
+    ],
+    "体育与艺术": [
+      {
+        "name": "复旦攀岩",
+        "fakeid": "MzU3NDg3MzkxNA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学体育教学部",
+        "fakeid": "MzAwNDM5Mjg4OA==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学艺术教育中心",
+        "fakeid": "MzkzNTk5OTgyMg==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦艺术体育表演队",
+        "fakeid": "MzI2MDQ4Nzc5Mw==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦大学团委学生艺术团",
+        "fakeid": "MjM5MzUwOTEwMQ==",
+        "service_type": 0
+      },
+      {
+        "name": "复旦学生舞蹈团",
+        "fakeid": "MzA4NzAwOTUxNQ==",
+        "service_type": 1
+      },
+      {
+        "name": "复旦音乐剧社",
+        "fakeid": "MzA3MzA4MzUyNg==",
+        "service_type": 0
+      }
+    ],
+    "勤工助学/学生服务": [
+      {
+        "name": "復旦家教部",
+        "fakeid": "MzA5NzAwNjAxNg==",
+        "service_type": 1
+      }
+    ]
+  },
+  "uncertain": [
+    {
+      "name": "FDUMath",
+      "fakeid": "MzA3ODIzMDI1OA==",
+      "verify": {
+        "title": "数海启航丨2026春“数海启航”讨论班回顾：探索无界，热爱可抵岁月漫长",
+        "digest": "2026春“数海启航”讨论班回顾“数海启航”学术讨论班是数院大神志愿服务团队倾力打造的学术引领项目。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzA3ODIzMDI1OA==&mid=2649980005&idx=1&sn=07d49eab0a4242fd4842656cd92d6265&chksm=87423bf8b035b2ee9b6a697e5879327359b0afc56f0dc9b70d47107454bc586839a3367720f1#rd",
+        "date": "2026-06-22"
+      }
+    },
+    {
+      "name": "Fudan University",
+      "fakeid": "MzIzMzAwNjQ1Nw==",
+      "verify": {
+        "title": "Mind, World, and Fudan: A Brain Scientist's Story",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzIzMzAwNjQ1Nw==&mid=2247506100&idx=1&sn=a8d950f5cbf1ec45a306ff8310eeff3c&chksm=e88eaca2dff925b424dcc1707b65789d4f77ca8f4be1231bc5ffb6ea9ad74a142420888cdee5#rd",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "name": "FudanUCityUDBA",
+      "fakeid": "MzI4NTc4Mjc3Nw==",
+      "verify": {
+        "title": "DBA活动 | 以研促学，聚力深耕：城大-复旦DBA论文工作坊圆满落幕",
+        "digest": "5月22-24日，城大-复旦DBA论文工作坊圆满举办，助力学员梳理论文思路、攻克研究难点。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI4NTc4Mjc3Nw==&mid=2247486429&idx=1&sn=c42a5f0e3f51d8185f4b90929d997458&chksm=ebe7ac4bdc90255d457b9f30337dca38461e6f28c0e762b04dea1bcb81765a4a278f32cf56e5#rd",
+        "date": "2026-05-29"
+      }
+    },
+    {
+      "name": "卿云",
+      "fakeid": "MzI5NDA1MTg2MQ==",
+      "verify": {
+        "title": "《天下的人啊，千疮百孔》",
+        "digest": "一只鸟儿穿过团团乌云\n一棵树站在天尽头\n一头大象去往象冢\n一条狗等待死去主人的归来\n\n我一直背叛孤独\n只因我是孤独本身\n\n幼苗钻出冰封的大地\n一捧豆子落地散开疼痛\n小鸡从里面啄着蛋壳\n铁镐刨破宇宙\n\n我一直享受孤独\n只因我是孤独本身\n\n古老的雨水还在落下\n磐石遍布坑洼\n天下啊，漏洞百出",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI5NDA1MTg2MQ==&mid=2651427019&idx=1&sn=8e77322242145e082388cf4532798094&chksm=f795f9b1c0e270a73ced87767b4325afe2404195f502de097dec966ef2ac9812f3581be87bfd#rd",
+        "date": "2026-01-06"
+      }
+    },
+    {
+      "name": "复二代",
+      "fakeid": "MzYzOTg5NjUwNg==",
+      "verify": {
+        "empty": true,
+        "note": "暂无文章"
+      }
+    },
+    {
+      "name": "复小研",
+      "fakeid": "MzkzMTE0NTIwNA==",
+      "verify": {
+        "title": "摩登复旦：我的校园OOTD",
+        "digest": "今天，我们用十种风格，带你打开复旦夏日的N种可能。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592031&idx=1&sn=f569c09978fc592900ff98785c5d97ab&chksm=c26c5cc4f51bd5d27a55b180f1583d149d2c5098107eff2940e03af4bc56e0b9d41d6fee7e81#rd",
+        "date": "2026-06-22"
+      }
+    },
+    {
+      "name": "复日",
+      "fakeid": "MzYyNDM1MjY0Mw==",
+      "verify": {
+        "empty": true,
+        "note": "暂无文章"
+      }
+    },
+    {
+      "name": "复日青菽",
+      "fakeid": "MzY4NTEyODgxMQ==",
+      "verify": {
+        "title": "“您好，这里是急诊”",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzY4NTEyODgxMQ==&mid=2247483673&idx=1&sn=e55cda399fbc1abdcc9428496736f735&chksm=f3982c1dc4efa50b18385d7bce147b00ba6b849925244c624a509e2c58b14c6275e88deee578#rd",
+        "date": "2026-03-12"
+      }
+    },
+    {
+      "name": "复旦MBA科技创新俱乐部",
+      "fakeid": "MzI5ODA1OTQwMQ==",
+      "verify": {
+        "title": "预告 8月6日 创投未来——洞见2016投融资新趋势",
+        "digest": "在资本寒冬说，股权投资财富增值论互相交织的大背景下，复旦校友创业俱乐部、复旦MBA科技创新俱乐部、复旦大学创业和创业投资研究中心共聚一堂，探讨2016年中国投融资市场趋势，打造2016年上海最具影响力投融资趋势研讨会。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI5ODA1OTQwMQ==&mid=2649874387&idx=1&sn=91a2ce5190364d67909e58dd1eda60ac&chksm=f4aeec35c3d96523e7e2eabe8bd38b46a46d16e03d924eb5b740a0838e972145424fbb156a3f#rd",
+        "date": "2016-08-01"
+      }
+    },
+    {
+      "name": "复旦mlis",
+      "fakeid": "MzI0MDU3NDg2NA==",
+      "verify": {
+        "title": "复旦对历次中华人民共和国国民经济和社会发展五年规划的贡献",
+        "digest": "团结、服务、牺牲：复旦对历次中华人民共和国国民经济和社会发展五年规划的贡献",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI0MDU3NDg2NA==&mid=2247491739&idx=1&sn=1c119923b3d1f7aa972accd75675f13c&chksm=e91a6864de6de172071a7d7484f1ef680c73b8dd2d9d237658b6a1a59c8d1af0678fa7534add#rd",
+        "date": "2026-05-27"
+      }
+    },
+    {
+      "name": "复旦商业知识",
+      "fakeid": "MjM5NzA0MTA4MA==",
+      "verify": {
+        "title": "肖仰华|谁来为数字分身签字？",
+        "digest": "数字分身可以替我发声，但不能替我成为那个愿意负责的人。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5NzA0MTA4MA==&mid=2650344150&idx=1&sn=351b8393c82aef123ecea953e16dafbc&chksm=beedac01899a2517828b30836531d81cd95f431b98c4376a6da1165725b70baa6da8eccf7b29#rd",
+        "date": "2026-07-02"
+      }
+    },
+    {
+      "name": "复旦科创",
+      "fakeid": "MzkxOTY3MDk1NQ==",
+      "verify": {
+        "title": "F-LAB合伙人计划联袂“枫林科技沙龙”：一场从靶点到临床的医工对话",
+        "digest": "找到对的人，匹配对的资源，链接对的场景。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkxOTY3MDk1NQ==&mid=2247510472&idx=1&sn=778518e7ce2d822318c7038286e13089&chksm=c19c700cf6ebf91aa1c3df2b1cd73f12a25774983a1e9d1a61ad28ace81292f2c9b50d96911d#rd",
+        "date": "2026-06-26"
+      }
+    },
+    {
+      "name": "复旦科创STI",
+      "fakeid": "MzkyOTE2ODI4MQ==",
+      "verify": {
+        "title": "从校园走向创业：真格×复旦校园行活动报名中！",
+        "digest": "真格基金校园计划「ZhenCampus」是在高校展开的校园创业分享系列活动，通过真格投资的校友创业者、投资团队",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkyOTE2ODI4MQ==&mid=2247484880&idx=1&sn=97df41a996fb2c5d29487a3801c18b40&chksm=c20ceb26f57b62306c3d3d3fdd8eeaab6943b154ad3d8899f30c4eff05ce74064a7d8e9e741e#rd",
+        "date": "2026-06-05"
+      }
+    },
+    {
+      "name": "复旦管院本硕博教育中心",
+      "fakeid": "MzI4NjQ2MDQ0Nw==",
+      "verify": {
+        "title": "请收好这份永不散场的浪漫：你的复旦管院限定，正在派送中",
+        "digest": "拨穗正冠、挥手作别之际，复旦管院为2026届毕业生准备的一系列惊喜礼物已就位。",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI4NjQ2MDQ0Nw==&mid=2247523199&idx=1&sn=d9513df7eb069747a35174498ecec1bc&chksm=ebde440fdca9cd193f934479748604a1ba3f6c9d39ffd0cc851a50c84758d5df6d9c1c9440da#rd",
+        "date": "2026-07-02"
+      }
+    },
+    {
+      "name": "复旦管院科创",
+      "fakeid": "MzkxNjUyNzk4Ng==",
+      "verify": {
+        "title": "6月科创同学荟 | 复瞰科技、复森环境、帛莱恩空天收获新一轮融资，万邦医药并购落子……",
+        "digest": "复旦科创企业家营校友企业动态2026.6.1-6.30",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkxNjUyNzk4Ng==&mid=2247533480&idx=1&sn=d4459166e34a7292f9fc4f22d4ab3bc1&chksm=c14c8db5f63b04a3c3cbe120d4b12380316f5994489a6965ee164999badf4cc8ab426ed915d7#rd",
+        "date": "2026-07-01"
+      }
+    },
+    {
+      "name": "复旦观远",
+      "fakeid": "MzI5OTQwNDI0Nw==",
+      "verify": {
+        "title": "换届启新程，聚力向未来 | 复旦大学管理学院2026年学生代表大会顺利召开",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzI5OTQwNDI0Nw==&mid=2247540203&idx=1&sn=ca1557818c8ba28bac6cc51ffe526118&chksm=ec950353dbe28a45363d661ec428be7c0889f1914b81b1321d1ef7a97b72a472b6268e08ec78#rd",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "name": "日月光华",
+      "fakeid": "MzY5NDMxNzk3NA==",
+      "verify": {
+        "title": "分享图片",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzY5NDMxNzk3NA==&mid=2247483652&idx=1&sn=06c7864789d3faddb1bdcce87736d2c8&chksm=f40c67fdc37beeeb182e6770a10778e5dfb2179b9ca37f2a3956dc73371fe3d61b87f9d85230#rd",
+        "date": "2026-05-16"
+      }
+    },
+    {
+      "name": "渝见复旦",
+      "fakeid": "Mzg3MjMwNTM4Ng==",
+      "verify": {
+        "title": "复旦2026本科招生报考指南发布！一个真实的现在，可以开垦一万个美丽的未来",
+        "digest": "复旦2026本科招生报考指南发布！",
+        "url": "http://mp.weixin.qq.com/s?__biz=Mzg3MjMwNTM4Ng==&mid=2247485312&idx=1&sn=64c9994d7d40538aed5efbb77989aff0&chksm=cef00005f9878913e80c148f5959295c5484e2a8ab39981fa83dace5bce94c5fb33d4fa25185#rd",
+        "date": "2026-06-29"
+      }
+    },
+    {
+      "name": "经生经视",
+      "fakeid": "MzA3NDU1OTYzNg==",
+      "verify": {
+        "title": "ECON 新视界第一期 | 范剑青教授：智能科学与经济社会",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649550689&idx=1&sn=13e9dee715a0a0888f69c8de5af2d5e7&chksm=8765b69ab0123f8c49c7d2a9e3e0f4df96a478e73211856165bb8d75c62d89f8819fa615b042#rd",
+        "date": "2026-06-27"
+      }
+    },
+    {
+      "name": "FDiCareer",
+      "fakeid": "MzkyOTE3NTA1MQ==",
+      "verify": {
+        "title": "资讯速递 | 实习信息&行业资讯942（医药版块）",
+        "digest": "我们准备了更多的实习、业内资讯，扫描二维码，成就你的Career！",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkyOTE3NTA1MQ==&mid=2247538809&idx=1&sn=ae33ccb8380a683b5d3a3bdccb585ef0&chksm=c20f9b1df578120b859ae686c1e10fa5a42ecf31e5f2e763b8b0c25317ca90ff499dbb898d9a#rd",
+        "date": "2026-07-01"
+      }
+    },
+    {
+      "name": "i法复旦人",
+      "fakeid": "MzA4OTYxMTMyNQ==",
+      "verify": {
+        "title": "马剑鸣校友在法学院2026届学生毕业典礼上的发言",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzA4OTYxMTMyNQ==&mid=2656998580&idx=1&sn=9823319c95ff99f5eb991c451279628a&chksm=8bb279e6bcc5f0f0af64f6175347e5e041f079222240500df95d40db458ddcf1f8ed0a49ad5e#rd",
+        "date": "2026-06-29"
+      }
+    },
+    {
+      "name": "东方学刊FDU",
+      "fakeid": "MzkwMTY2MDA2Ng==",
+      "verify": {
+        "title": "徐佳利丨美国对华种业竞争战略评析",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzkwMTY2MDA2Ng==&mid=2247487776&idx=1&sn=c949013c65de01a6689b3367b36fd22f&chksm=c0b03dedf7c7b4fb8a47e376da8c4e1c12010abb5e523c16599692cf21ff5b09c758c2a44acd#rd",
+        "date": "2026-07-01"
+      }
+    },
+    {
+      "name": "古文字微刊",
+      "fakeid": "MzA3MzU4NTMwNQ==",
+      "verify": {
+        "title": "学闻丨师汝昌言：古文字与出土文献学术论坛（7.4—7.5）",
+        "digest": "",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzA3MzU4NTMwNQ==&mid=2654049495&idx=1&sn=5891677cae5e172e0971346b8498bccc&chksm=84c9f321b3be7a37228f43ab21503e66e95e877c2183c2c885e6ce8b1e2b74fe6721b552e953#rd",
+        "date": "2026-07-02"
+      }
+    },
+    {
+      "name": "史迹 FudanCHT",
+      "fakeid": "MzU3MDgxMzU5MA==",
+      "verify": {
+        "title": "历史学科每周学术推送（2026.6.29-7.5）",
+        "digest": "博古游今，学术盛宴",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247531051&idx=1&sn=2a9f419f55932995cc15ed278cd6e85f&chksm=fceb87d2cb9c0ec4e209f2af4a0a8eed94328afb37d982a276f522f1af2bfb464597adb98aef#rd",
+        "date": "2026-06-28"
+      }
+    }
+  ],
+  "excluded_manual": [
+    "复旦中山社工志愿服务"
+  ]
+}

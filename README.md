@@ -1,138 +1,196 @@
 # FDU Everything - 复旦公众号活动日历
 
-跟踪复旦大学各公众号发布的活动日程，本地爬取文章 + DeepSeek AI 提取活动时间，数据同步到仓库后通过 GitHub Pages 展示。
+跟踪复旦大学各微信公众号发布的活动日程，本地爬取文章 + DeepSeek AI 提取时间事件，通过 GitHub Pages 以日历形式展示。
+
+## 功能特性
+
+- **日历视图** — 月/周/日三种视图，跨天活动横条展示
+- **AI 智能提取** — DeepSeek API 从文章中提取活动时间、时间段
+- **两阶段流水线** — 正则预过滤 + 批量 AI 提取，节省 90%+ API 调用
+- **4 类事件颜色区分** — 活动开始（绿）/ 报名截止（橙）/ 投票截止（红）/ 讲座（紫）
+- **多维度筛选** — 按公众号分类和事件类型筛选
+- **自动同步** — 爬取完成后 git commit + push 到仓库
 
 ## 架构
 
 ```
-本地/服务器（Python 后端）
-  ├─ 爬取微信公众号文章全文
-  ├─ DeepSeek API 提取活动时间
-  ├─ 输出 events.json
-  └─ git commit + push → 同步到仓库
-
-GitHub Pages（静态托管）
-  └─ 前端读 events.json → 日历展示
+┌─────────────────────────────────────────────────────┐
+│  本地 / 服务器（Python 后端）                          │
+│                                                     │
+│  main.py  ──→  微信公众平台 API 爬取文章              │
+│                  ↓                                   │
+│           Preview 流水线：                            │
+│             正则过滤 → 批量 DeepSeek 提取 → 入库      │
+│                  ↓                                   │
+│          export_to_json() → frontend/events.json     │
+│                  ↓                                   │
+│          git_sync() → commit + push                  │
+└──────────────────────┬──────────────────────────────┘
+                       │  git push
+┌──────────────────────▼──────────────────────────────┐
+│  GitHub Pages（纯静态托管）                            │
+│                                                     │
+│  frontend/                                           │
+│    index.html + app.js + style.css                   │
+│    └─ 读 events.json → FullCalendar 日历渲染         │
+└─────────────────────────────────────────────────────┘
 ```
 
-**数据处理在本地完成，仓库只托管前端 + 数据文件。**
+> **数据处理全部在本地完成，仓库只托管前端静态文件和数据 JSON。**
 
-## 功能特性
+## 快速开始
 
--  **日历视图**：月/周/日三种视图切换，支持时间段和多天展示
--  **AI 智能提取**：使用 DeepSeek API 从文章中提取活动时间、时间段
--  **颜色区分**：活动开始（绿）、报名截止（橙）、投票截止（红）
--  **多维度筛选**：按公众号分类（书院/学院/部门/学生组织）和事件类型筛选
--  **多天横条**：跨天活动在月视图中显示为横跨色条
-
-## 本地运行
-
-### 1. 配置环境
+### 1. 安装依赖
 
 ```bash
-# 安装依赖
 pip install -r backend/requirements.txt
+```
 
-# 配置 API Key
+### 2. 配置 API Key
+
+```bash
 cp backend/.env.example backend/.env
 # 编辑 backend/.env，填入 DEEPSEEK_API_KEY
 ```
 
-### 2. 配置微信 API（可选，推荐）
+### 3. 配置微信公众平台（必需）
 
-复制 `backend/wechat_config.json.example` 为 `backend/wechat_config.json`，填入 `token`、`cookie`、`fakeid_map`。
+复制 `backend/wechat_config.json.example` 为 `backend/wechat_config.json`，填入：
 
-不配置也能运行（会自动回退到搜狗搜索）。
+| 字段 | 说明 |
+|------|------|
+| `token` | 微信公众平台 API token |
+| `cookie` | 登录后的 cookie |
+| `fakeid_map` | 公众号名 → fakeid 映射表 |
 
-### 3. 运行
+> ⚠️ **`wechat_config.json` 是核心配置文件，包含全部公众号的 fakeid 映射，绝对不可删除或清空。**
+
+### 4. 运行
 
 ```bash
 # 常规爬取（所有已启用公众号）
 python main.py
 
-# 添加新公众号并立即爬取
+# 新增公众号并立即爬取
 python main.py --add-account "复旦大学某某书院"
 
-# 指定起始日期
+# 指定起始日期和页数
 python main.py --start-date 2026-06-01 --max-pages 5
 
-# 重新爬取（Preview 流水线）
+# 使用 Preview 流水线重新爬取
 python re_crawl.py
+
+# 恢复 / 重建账号数据库
+python recover_all.py
 ```
 
-运行完成后会自动将 `frontend/events.json` 提交并推送到 GitHub 仓库。
+运行完成后自动生成 `frontend/events.json` 并推送到仓库。
 
-### 4. 本地预览（Flask 服务器）
+### 5. 本地预览
 
 ```bash
 python backend/server.py
 # 打开 http://127.0.0.1:8000
 ```
 
-## 部署 GitHub Pages
+Flask 服务器提供前端页面 + 公众号管理 API（添加/查看/导出）。
 
-1. 仓库 Settings → Pages → Source 选择 `main` 分支 + `/frontend` 目录（或 `/ (root)`）
-2. 确保 `frontend/events.json` 已通过 `python main.py` 生成
-3. 运行 `python main.py` 或 `python re_crawl.py` 会自动同步数据到仓库
-
-### 定时运行（本地 crontab / 任务计划程序）
+## 定时运行
 
 ```bash
-# Linux/macOS - 每 6 小时运行一次
+# Linux/macOS crontab — 每 6 小时
 0 */6 * * * cd /path/to/fdueverything && python main.py >> logs/cron.log 2>&1
 
-# Windows - 任务计划程序 → 创建基本任务
-# 操作：启动程序 → python main.py
+# Windows 任务计划程序
+# 操作：启动程序 → pythonw.exe main.py
 # 起始于：E:\fdueverything
 ```
+
+## 部署到 GitHub Pages
+
+1. 仓库 **Settings → Pages** → Source 选 `main` 分支，目录选 `/frontend`（或 `/ (root)`）
+2. 确保 `frontend/events.json` 已通过 `python main.py` 生成并推送
+3. 后续每次运行 `main.py` 会自动更新数据
 
 ## 项目结构
 
 ```
 fdueverything/
-├── main.py                  # 主脚本（爬虫 + AI 提取 + 输出 JSON + git sync）
-├── re_crawl.py              # 重新爬取（Preview 流水线）
-├── check_current.py         # 查看当前数据库事件状态
+├── main.py                        # 主脚本：爬虫 + AI 提取 + 导出 + git 同步
+├── re_crawl.py                    # Preview 流水线重新爬取
+├── recover_all.py                 # 账号数据库恢复工具
+│
 ├── backend/
-│   ├── server.py            # Flask 本地服务器 + API
-│   ├── git_sync.py          # Git 同步工具（自动 commit + push）
-│   ├── db.py                # SQLite 数据库模块
-│   ├── config.py            # 配置文件
-│   ├── spider.py            # 微信公众号爬虫（搜狗回退）
-│   ├── wechat_api_spider.py # 微信公众平台 API 爬虫
-│   ├── deepseek_client.py   # DeepSeek API 封装
-│   ├── regex_extractor.py   # 正则提取备用
-│   ├── prompts.py           # AI Prompt 模板
-│   ├── preview_extractor.py # Preview 流水线
-│   ├── ocr_extractor.py     # OCR 提取模块
-│   ├── wechat_config.json   # ⚠️ 微信 API 配置（含全部 fakeid_map，**绝对不可删除**）
-│   └── requirements.txt     # Python 依赖
-├── frontend/
-│   ├── index.html           # 主页面
-│   ├── config.js            # 前端配置
-│   ├── app.js               # Vue 应用逻辑
-│   ├── style.css            # Apple 风格主题
-│   └── events.json          # 数据文件（后端生成 + git sync）
-└── import_data/
-    └── sample.csv           # 示例 CSV 导入模板
+│   ├── server.py                  # Flask 本地服务器 + 管理 API
+│   ├── wechat_config.json         # ⚠️ 微信 API 凭据 + fakeid_map（不可删除）
+│   ├── requirements.txt           # Python 依赖
+│   ├── core/                      # 核心业务模块
+│   │   ├── spider.py              # 文章爬取入口（调用微信 API）
+│   │   ├── wechat_api_spider.py   # 微信公众平台 API 实现
+│   │   ├── deepseek_client.py     # DeepSeek API 封装
+│   │   ├── preview_extractor.py   # 两阶段流水线（正则过滤→批量AI提取）
+│   │   ├── regex_extractor.py     # 正文正则截取与关键词扫描
+│   │   ├── ocr_extractor.py       # 图片 OCR 文字提取（PaddleOCR）
+│   │   ├── db.py                  # SQLite 数据库（账号 / 事件 / URL去重）
+│   │   ├── config.py              # 全局配置
+│   │   ├── prompts.py             # Prompt 模板 + 事件类型定义
+│   │   ├── health_check.py        # 接口健康检查
+│   │   └── git_sync.py            # 自动 git commit + push
+│   └── scripts/                   # 管理工具
+│       ├── accounts/              # 公众号搜索 / 批量添加 / 分类
+│       └── data/                  # 数据导出 / 清洗
+│
+├── frontend/                      # 前端（GitHub Pages 静态托管）
+│   ├── index.html                 # 主页面
+│   ├── config.js                  # 事件类型配置
+│   ├── app.js                     # Vue 3 应用逻辑
+│   ├── style.css                  # Apple 风格主题
+│   └── events.json                # 数据文件（后端生成，git 同步）
+│
+├── scripts/                       # 辅助脚本
+│   ├── check_current.py           # 当前事件状态查看
+│   └── check_db.py                # 数据库统计检查
+│
+├── import_data/                   # 导入数据
+│   └── sample.csv                 # CSV 导入模板
+├── docs/                          # 项目文档
+└── data/                          # 运行时数据（本地生成，不入库）
+    └── fdu.db                     # SQLite 数据库
 ```
 
-## 重要注意事项
+## 事件类型
 
-> **⚠️ 绝对禁止删除或清空 `backend/wechat_config.json`**
->
-> 该文件包含：
-> - `token` / `cookie`：微信公众平台 API 认证凭据
-> - `fakeid_map`：**全部 198 个公众号的 fakeid 映射表**
->
-> 数据库（`data/fdu.db`）可以随时重建（从 wechat_config.json 恢复），但 **wechat_config.json 一旦丢失将无法恢复所有公众号的 fakeid**。
->
-> 清空数据库时请务必只清除 `events` 和 `processed_urls` 表，保留 `accounts` 表；或使用 `migrate_fakeids_from_config()` 从 wechat_config.json 恢复。
+| 类型 | 标识 | 颜色 | 说明 |
+|------|------|------|------|
+| 活动开始 | `activity_start` | 🟢 `#10B981` | 比赛、演出、展览等开始时间 |
+| 报名截止 | `signup_deadline` | 🟠 `#F59E0B` | 活动报名截止时间 |
+| 投票截止 | `vote_deadline` | 🔴 `#EF4444` | 投票/评选截止时间 |
+| 讲座报告 | `lecture` | 🟣 `#8B5CF6` | 讲座、论坛、学术报告 |
+
+## 公众号分类
+
+| 分类 | 颜色 | 示例 |
+|------|------|------|
+| 学院 | 🔵 `#2563EB` | 复旦大学计算机学院 |
+| 学校部门单位 | 🟢 `#059669` | 复旦大学教务处 |
+| 学生组织 | 🟠 `#D97706` | 复旦大学学生会 |
+| 书院 | 🔵 `#06B6D4` | 复旦大学腾飞书院 |
 
 ## 技术栈
 
-- **前端**：Vue 3（CDN）+ Tailwind CSS + FullCalendar.js
-- **后端**：Python（爬虫 + AI 提取 + git sync）
-- **AI**：DeepSeek API
-- **数据同步**：自动 git commit + push
-- **托管**：GitHub Pages（纯静态）
+| 层 | 技术 |
+|----|------|
+| 前端 | Vue 3 (CDN) + Tailwind CSS + FullCalendar.js |
+| 后端 | Python 3 + Flask |
+| 爬虫 | 微信公众平台 API + BeautifulSoup |
+| AI | DeepSeek API（两阶段流水线优化） |
+| OCR | PaddleOCR（可选，处理图片类文章） |
+| 数据库 | SQLite（WAL模式） |
+| 同步 | Git auto commit + push |
+| 托管 | GitHub Pages（纯静态） |
+
+## 重要注意事项
+
+- **`wechat_config.json`** 包含全部公众号的 fakeid 映射，丢失后无法恢复。数据库 (`data/fdu.db`) 可通过 `recover_all.py` 从配置文件重建。
+- 清空数据时只清除 `events` 和 `processed_urls` 表，保留 `accounts` 表。
+- DeepSeek API 有调用频率限制，两阶段流水线已做批量合并优化，避免逐篇调用。

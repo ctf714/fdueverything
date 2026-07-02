@@ -921,23 +921,23 @@ body {
 }
 
 .event-type-badge.activity_start {
-  background: rgba(52, 199, 89, 0.12);
-  color: #248A3D;
+  background: rgba(16, 185, 129, 0.12);
+  color: #10B981;
 }
 
 .event-type-badge.signup_deadline {
-  background: rgba(255, 149, 0, 0.12);
-  color: #B07A00;
+  background: rgba(245, 158, 11, 0.12);
+  color: #F59E0B;
 }
 
 .event-type-badge.vote_deadline {
-  background: rgba(255, 59, 48, 0.12);
-  color: #C92A2A;
+  background: rgba(239, 68, 68, 0.12);
+  color: #EF4444;
 }
 
 .event-type-badge.lecture {
   background: rgba(139, 92, 246, 0.12);
-  color: #6D28D9;
+  color: #8B5CF6;
 }
 
 /* ============================================================
@@ -1475,10 +1475,10 @@ body {
   border-radius: 3px;
   background: rgba(255,255,255,0.6);
 }
-.ck-tag-activity_start  { color: #248A3D; }
-.ck-tag-signup_deadline { color: #B07A00; }
-.ck-tag-vote_deadline   { color: #C92A2A; }
-.ck-tag-lecture         { color: #6D28D9; }
+.ck-tag-activity_start  { color: #10B981; }
+.ck-tag-signup_deadline { color: #F59E0B; }
+.ck-tag-vote_deadline   { color: #EF4444; }
+.ck-tag-lecture         { color: #8B5CF6; }
 
 .ck-event-source {
   font-size: 9px;

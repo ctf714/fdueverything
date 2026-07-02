@@ -1,0 +1,40 @@
+{
+  "already_tracked": [
+    {
+      "name": "复旦研招",
+      "fakeid": "MzkyNjY1NzY0Mg==",
+      "category": "其他"
+    },
+    {
+      "name": "复旦大学",
+      "fakeid": "MjM5OTUwMzIwMQ==",
+      "category": "学校部门/单位"
+    },
+    {
+      "name": "复旦招生",
+      "fakeid": "MjM5MzQwNzYyMA==",
+      "category": "学校部门/单位"
+    },
+    {
+      "name": "复旦大学哲学学院",
+      "fakeid": "MzA4NjY4NTQxNg==",
+      "category": "学院/系/研究院"
+    }
+  ],
+  "new_candidates": [
+    {
+      "name": "复旦信息办",
+      "fakeid": "MzA5NzIzNTMyMw==",
+      "category": "学校部门/单位"
+    }
+  ],
+  "excluded_hospitals": [
+    "复旦大学附属肿瘤医院",
+    "复旦大学附属眼耳鼻喉科医院",
+    "复旦大学附属金山医院",
+    "复旦大学附属华山医院",
+    "复旦大学附属儿科医院"
+  ],
+  "excluded_schools": [],
+  "excluded_others": []
+}

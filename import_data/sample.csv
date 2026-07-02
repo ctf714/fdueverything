@@ -1,0 +1,6 @@
+account_name,event_type,event_date,event_title,event_desc,article_url
+复旦大学,activity_start,2026-03-15,春季运动会,邯郸校区田径场,https://mp.weixin.qq.com/example1
+复旦大学,signup_deadline,2026-03-10,春季运动会报名截止,请于3月10日前完成报名,https://mp.weixin.qq.com/example1
+复旦剧社,activity_start,2026-03-20,春季话剧演出,光华楼学生广场,https://mp.weixin.qq.com/example2
+复旦大学腾飞书院,activity_start,2026-04-01,腾飞书院开放日,邯郸校区智库楼,https://mp.weixin.qq.com/example3
+复旦大学腾飞书院,vote_deadline,2026-03-28,书院文化节投票截止,请为喜欢的作品投票,https://mp.weixin.qq.com/example3

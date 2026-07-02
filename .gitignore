@@ -34,3 +34,6 @@ Thumbs.db
 
 # node_modules（如有）
 node_modules/
+
+# CodeBuddy 工具数据
+.codebuddy/
