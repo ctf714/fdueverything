@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FDU Everything — 复旦校园事件看板</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">F</div>
+        <div>
+          <div class="brand-title">FDU Everything</div>
+          <div class="brand-sub" id="brandSub">复旦校园事件总结看板</div>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-view="summary">📋 事件看板</button>
+        <button class="tab-btn" data-view="calendar">📅 日历视图</button>
+      </nav>
+
+      <div class="topbar-meta">
+        <span class="updated-pill" id="updatedAtText">加载中...</span>
+        <a class="btn-ics" href="data/fdu.ics" download="fdu_events.ics">📥 订阅 .ics</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 视图 1：事件总结看板 -->
+    <section id="view-summary" class="view active">
+      <div class="digest-card">
+        <div class="digest-eyebrow">✨ 近期复旦校园事件综述</div>
+        <p class="digest-overview" id="digestOverview">正在加载事件数据...</p>
+        <ul class="digest-highlights" id="digestHighlights"></ul>
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <div class="kpi-val" id="kpiTotal">0</div>
+            <div class="kpi-label" id="kpiTotalLabel">收录总事件</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val kpi-blue" id="kpiUpcoming">0</div>
+            <div class="kpi-label">近期未开始</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val kpi-amber" id="kpiDeadlines">0</div>
+            <div class="kpi-label">待截止 DDL</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ddl-section hidden" id="ddlSection">
+        <div class="section-head">
+          <h2>⏰ 临近截止 DDL</h2>
+          <span class="muted" id="ddlCountText"></span>
+        </div>
+        <div class="ddl-strip" id="ddlStrip"></div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="search-box">
+            <span class="search-ico">🔍</span>
+            <input type="text" id="searchInput" placeholder="搜索活动标题、总结、来源或地点..." />
+            <button class="clear-btn hidden" id="clearSearchBtn">&times;</button>
+          </div>
+
+          <div class="seg-group" id="timeScopeGroup">
+            <button class="seg-btn active" data-scope="upcoming">即将发生</button>
+            <button class="seg-btn" data-scope="ddl">仅看 DDL</button>
+            <button class="seg-btn" data-scope="week">近 7 天</button>
+            <button class="seg-btn" data-scope="all">全部事件</button>
+          </div>
+
+          <select class="select-input" id="campusSelect">
+            <option value="">全部校区</option>
+            <option value="邯郸">邯郸校区</option>
+            <option value="江湾">江湾校区</option>
+            <option value="枫林">枫林校区</option>
+            <option value="张江">张江校区</option>
+            <option value="线上">线上活动</option>
+          </select>
+
+          <select class="select-input" id="categorySelect">
+            <option value="">全部来源分类</option>
+          </select>
+        </div>
+        <div class="type-chips" id="typeChips"></div>
+      </div>
+
+      <div class="section-head">
+        <h2>📝 事件总结</h2>
+        <span class="muted" id="resultCountText">0 条</span>
+      </div>
+      <div class="event-grid" id="eventGrid"></div>
+    </section>
+
+    <!-- 视图 2：月历视图 -->
+    <section id="view-calendar" class="view">
+      <div class="cal-toolbar">
+        <div class="cal-nav">
+          <button class="cal-btn" id="calPrevBtn">← 上月</button>
+          <button class="cal-btn" id="calTodayBtn">今天</button>
+          <button class="cal-btn" id="calNextBtn">下月 →</button>
+        </div>
+        <h2 class="cal-title" id="calTitle"></h2>
+        <span class="muted">点击事件查看完整总结</span>
+      </div>
+      <div class="cal-weekdays">
+        <div>周一</div><div>周二</div><div>周三</div><div>周四</div><div>周五</div><div>周六</div><div>周日</div>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+    </section>
+  </main>
+
+  <!-- 只读事件详情弹窗 -->
+  <div class="modal-backdrop hidden" id="detailModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="detailModalTitle">事件详情</h3>
+        <button class="modal-close" id="closeDetailBtn">&times;</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
