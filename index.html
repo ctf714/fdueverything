@@ -4,124 +4,143 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FDU Everything — 复旦校园事件看板</title>
+  <link rel="icon" type="image/svg+xml" href="assets/fudan-crest.svg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- 顶部毛玻璃导航栏（Apple HIG 56px 极简风格） -->
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-logo">F</div>
-        <div>
-          <div class="brand-title">FDU Everything</div>
-          <div class="brand-sub" id="brandSub">复旦校园事件总结看板</div>
-        </div>
+        <img class="brand-crest" src="assets/fudan-crest.svg" alt="复旦大学校徽" width="32" height="32" />
+        <span class="brand-title">FDU Everything</span>
       </div>
 
-      <nav class="tabs" role="tablist">
-        <button class="tab-btn active" data-view="summary">📋 事件看板</button>
-        <button class="tab-btn" data-view="calendar">📅 日历视图</button>
+      <nav class="nav-seg" role="tablist" aria-label="视图切换">
+        <button type="button" class="nav-seg-btn active" data-view="summary">事件看板</button>
+        <button type="button" class="nav-seg-btn" data-view="calendar">月历</button>
       </nav>
 
-      <div class="topbar-meta">
-        <span class="updated-pill" id="updatedAtText">加载中...</span>
-        <a class="btn-ics" href="data/fdu.ics" download="fdu_events.ics">📥 订阅 .ics</a>
+      <div class="topbar-right">
+        <span class="updated-text" id="updatedAtText"></span>
+        <a class="btn-ics" href="data/fdu.ics" download="fdu_events.ics" title="下载或订阅标准 .ics 日历">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M3 9h18M8 2.5v3M16 2.5v3M12 13v5m-2.5-2.5L12 18l2.5-2.5"/></svg>
+          <span>订阅日历</span>
+        </a>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- 视图 1：事件总结看板 -->
+    <!-- ==================== 视图 1：事件总结看板 ==================== -->
     <section id="view-summary" class="view active">
-      <div class="digest-card">
-        <div class="digest-eyebrow">✨ 近期复旦校园事件综述</div>
-        <p class="digest-overview" id="digestOverview">正在加载事件数据...</p>
+      <!-- 近期综述卡（去嵌套框，指标收进顶栏一行） -->
+      <section class="digest-card" aria-label="近期校园事件综述">
+        <div class="digest-top">
+          <div class="digest-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.3L19 10.2l-5.1 1.9L12 17.5l-1.9-5.4L5 10.2l5.1-1.9L12 3z"/></svg>
+            <span>近期综述</span>
+          </div>
+          <div class="digest-metrics">
+            <div class="metric"><span class="metric-num" id="kpiTotal">0</span><span class="metric-lbl">收录</span></div>
+            <span class="metric-sep"></span>
+            <div class="metric"><span class="metric-num metric-blue" id="kpiUpcoming">0</span><span class="metric-lbl">近期</span></div>
+            <span class="metric-sep"></span>
+            <div class="metric"><span class="metric-num metric-red" id="kpiDeadlines">0</span><span class="metric-lbl">待截止</span></div>
+          </div>
+        </div>
+        <p class="digest-overview" id="digestOverview">正在加载事件数据…</p>
         <ul class="digest-highlights" id="digestHighlights"></ul>
-        <div class="kpi-row">
-          <div class="kpi-box">
-            <div class="kpi-val" id="kpiTotal">0</div>
-            <div class="kpi-label" id="kpiTotalLabel">收录总事件</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-val kpi-blue" id="kpiUpcoming">0</div>
-            <div class="kpi-label">近期未开始</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-val kpi-amber" id="kpiDeadlines">0</div>
-            <div class="kpi-label">待截止 DDL</div>
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <div class="ddl-section hidden" id="ddlSection">
+      <!-- 临近截止 DDL（纯白极简无彩色描边） -->
+      <section class="ddl-section hidden" id="ddlSection" aria-label="临近截止事项">
         <div class="section-head">
-          <h2>⏰ 临近截止 DDL</h2>
-          <span class="muted" id="ddlCountText"></span>
+          <h2>临近截止</h2>
+          <span class="section-meta" id="ddlCountText"></span>
         </div>
-        <div class="ddl-strip" id="ddlStrip"></div>
-      </div>
+        <div class="ddl-grid" id="ddlStrip"></div>
+      </section>
 
-      <div class="filter-panel">
-        <div class="filter-row">
-          <div class="search-box">
-            <span class="search-ico">🔍</span>
-            <input type="text" id="searchInput" placeholder="搜索活动标题、总结、来源或地点..." />
-            <button class="clear-btn hidden" id="clearSearchBtn">&times;</button>
+      <!-- 轻量扁平筛选工具栏 -->
+      <section class="filter-bar" aria-label="筛选与检索">
+        <div class="filter-row-main">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+            <input type="text" id="searchInput" placeholder="搜索活动、摘要、地点或来源…" aria-label="搜索事件" />
+            <button type="button" class="search-clear hidden" id="clearSearchBtn" aria-label="清除搜索">&times;</button>
           </div>
 
-          <div class="seg-group" id="timeScopeGroup">
-            <button class="seg-btn active" data-scope="upcoming">即将发生</button>
-            <button class="seg-btn" data-scope="ddl">仅看 DDL</button>
-            <button class="seg-btn" data-scope="week">近 7 天</button>
-            <button class="seg-btn" data-scope="all">全部事件</button>
+          <div class="seg-control" id="timeScopeGroup" role="group" aria-label="时间范围">
+            <button type="button" class="seg-item active" data-scope="upcoming">即将发生</button>
+            <button type="button" class="seg-item" data-scope="ddl">仅看 DDL</button>
+            <button type="button" class="seg-item" data-scope="week">近 7 天</button>
+            <button type="button" class="seg-item" data-scope="all">全部</button>
           </div>
 
-          <select class="select-input" id="campusSelect">
-            <option value="">全部校区</option>
-            <option value="邯郸">邯郸校区</option>
-            <option value="江湾">江湾校区</option>
-            <option value="枫林">枫林校区</option>
-            <option value="张江">张江校区</option>
-            <option value="线上">线上活动</option>
-          </select>
-
-          <select class="select-input" id="categorySelect">
-            <option value="">全部来源分类</option>
-          </select>
+          <div class="select-pair">
+            <select class="quiet-select" id="campusSelect" aria-label="校区筛选">
+              <option value="">全部校区</option>
+              <option value="邯郸">邯郸校区</option>
+              <option value="江湾">江湾校区</option>
+              <option value="枫林">枫林校区</option>
+              <option value="张江">张江校区</option>
+              <option value="线上">线上活动</option>
+            </select>
+            <select class="quiet-select" id="categorySelect" aria-label="来源分类筛选">
+              <option value="">全部来源</option>
+            </select>
+          </div>
         </div>
-        <div class="type-chips" id="typeChips"></div>
-      </div>
 
+        <div class="type-row">
+          <div class="type-tabs" id="typeChips"></div>
+          <button type="button" class="reset-btn hidden" id="resetFiltersBtn">重置筛选</button>
+        </div>
+      </section>
+
+      <!-- 事件总结卡片流 -->
       <div class="section-head">
-        <h2>📝 事件总结</h2>
-        <span class="muted" id="resultCountText">0 条</span>
+        <h2>事件总结</h2>
+        <span class="section-meta" id="resultCountText">0 条</span>
       </div>
       <div class="event-grid" id="eventGrid"></div>
     </section>
 
-    <!-- 视图 2：月历视图 -->
+    <!-- ==================== 视图 2：macOS Calendar 风格月历 ==================== -->
     <section id="view-calendar" class="view">
-      <div class="cal-toolbar">
-        <div class="cal-nav">
-          <button class="cal-btn" id="calPrevBtn">← 上月</button>
-          <button class="cal-btn" id="calTodayBtn">今天</button>
-          <button class="cal-btn" id="calNextBtn">下月 →</button>
+      <div class="cal-card">
+        <div class="cal-toolbar">
+          <h2 class="cal-title" id="calTitle"></h2>
+          <div class="cal-right">
+            <span class="cal-hint">点击事件查看完整总结</span>
+            <div class="cal-nav-group">
+              <button type="button" class="cal-nav-btn" id="calPrevBtn" aria-label="上个月">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="cal-nav-btn cal-today-btn" id="calTodayBtn">今天</button>
+              <button type="button" class="cal-nav-btn" id="calNextBtn" aria-label="下个月">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
         </div>
-        <h2 class="cal-title" id="calTitle"></h2>
-        <span class="muted">点击事件查看完整总结</span>
+        <div class="cal-weekdays">
+          <div>周一</div><div>周二</div><div>周三</div><div>周四</div><div>周五</div><div>周六</div><div>周日</div>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
       </div>
-      <div class="cal-weekdays">
-        <div>周一</div><div>周二</div><div>周三</div><div>周四</div><div>周五</div><div>周六</div><div>周日</div>
-      </div>
-      <div class="cal-grid" id="calGrid"></div>
     </section>
   </main>
 
-  <!-- 只读事件详情弹窗 -->
-  <div class="modal-backdrop hidden" id="detailModal">
+  <!-- 简洁 Sheet 风格详情弹窗 -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
     <div class="modal">
       <div class="modal-head">
         <h3 id="detailModalTitle">事件详情</h3>
-        <button class="modal-close" id="closeDetailBtn">&times;</button>
+        <button type="button" class="modal-close" id="closeDetailBtn" aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
       </div>
       <div class="modal-body" id="detailModalBody"></div>
     </div>
