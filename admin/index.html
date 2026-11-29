@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FDU Everything Admin — 独立后端管理控制台</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">A</div>
+        <div>
+          <div class="brand-title">FDU Everything <span class="tag-admin">本地管理后台</span></div>
+          <div class="brand-sub">私有运维端 (127.0.0.1:8081) · 通过 events.json 发布到纯静态前端</div>
+        </div>
+      </div>
+
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="dashboard">⚡ 采集与定时</button>
+        <button class="tab-btn" data-tab="auth">🔐 登录认证</button>
+        <button class="tab-btn" data-tab="accounts">📡 公众号 (<span id="cntAccounts">0</span>)</button>
+        <button class="tab-btn" data-tab="articles">📰 推文 (<span id="cntArticles">0</span>)</button>
+        <button class="tab-btn" data-tab="events">📝 事件 (<span id="cntEvents">0</span>)</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="btn btn-secondary btn-sm" id="openSiteLink" href="http://127.0.0.1:8080" target="_blank">🌐 打开静态看板 ↗</a>
+        <button class="btn btn-primary btn-sm" id="quickPublishBtn">🚀 发布到静态站</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="job-bar hidden" id="jobBar">
+    <div class="job-bar-inner">
+      <div class="spinner"></div>
+      <div style="flex:1">
+        <div class="job-msg" id="jobMsg">任务运行中...</div>
+        <div class="progress-track"><div class="progress-fill" id="jobFill" style="width:10%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ==================== Tab 1：采集与定时 ==================== -->
+    <section id="tab-dashboard" class="panel active">
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-val" id="kAcc">0</div><div class="kpi-lbl">监控公众号（已启用）</div></div>
+        <div class="kpi-card"><div class="kpi-val" id="kArt">0</div><div class="kpi-lbl">已收推文总数</div></div>
+        <div class="kpi-card"><div class="kpi-val blue" id="kEvt">0</div><div class="kpi-lbl">已发布事件</div></div>
+        <div class="kpi-card"><div class="kpi-val green" id="kSync">-</div><div class="kpi-lbl">上次增量同步</div></div>
+      </div>
+
+      <div class="grid-2">
+        <!-- 一键增量采集 -->
+        <div class="card">
+          <h3>⚡ 一键采集与总结（指纹增量跳过未更新）</h3>
+          <p class="muted" style="margin:6px 0 14px;">
+            系统为每个公众号记录最新推文指纹（<code>last_review_id</code>）与日期；再次采集时仅发 ~1KB 探测请求，<b>无新推文直接跳过</b>，不重复下载正文也不耗 DeepSeek 额度。
+          </p>
+          <div class="btn-group">
+            <button class="btn btn-primary" id="btnDailyCrawl">⚡ 一键每日增量采集（全部启用号）</button>
+            <button class="btn btn-secondary" id="btnTier1Crawl">⭐ 仅采 Tier 1 核心号</button>
+            <button class="btn btn-secondary" id="btnSummarizeOnly">🧠 仅重跑待处理文章 AI 总结</button>
+          </div>
+          <div class="auth-mini" id="dashAuthMini" style="margin-top:12px;"></div>
+        </div>
+
+        <!-- 每日定时与限速设置 -->
+        <div class="card">
+          <h3>⏰ 每日自动定时与限速设置</h3>
+          <div class="form-row-2" style="margin-top:10px;">
+            <div class="form-group">
+              <label>每日自动采集时间（24h）</label>
+              <input type="time" class="input" id="setDailyTime" value="21:00" />
+            </div>
+            <div class="form-group">
+              <label>请求随机间隔最小 / 最大（秒）</label>
+              <div style="display:flex;gap:8px;">
+                <input type="number" step="0.2" class="input" id="setDelayMin" />
+                <input type="number" step="0.2" class="input" id="setDelayMax" />
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>管理后台内置定时开关</label>
+            <label class="switch-row">
+              <input type="checkbox" id="setScheduleEnabled" />
+              <span>开启后本服务每天到点自动运行指纹增量采集并发布</span>
+            </label>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <button class="btn btn-primary btn-sm" id="saveSettingsBtn">💾 保存设置</button>
+            <button class="btn btn-secondary btn-sm" id="installWinTaskBtn">🪟 注册 Windows 每日定时任务</button>
+            <button class="btn btn-ghost btn-sm" id="removeWinTaskBtn">卸载 Windows 任务</button>
+          </div>
+          <div class="muted" id="winTaskStatus" style="margin-top:8px;"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <h3>📜 最近采集运行记录</h3>
+        <div class="table-wrap" style="margin-top:10px;">
+          <table class="table">
+            <thead><tr><th>时间</th><th>模式</th><th>状态</th><th>扫描 / 指纹跳过</th><th>新推文</th><th>新增事件</th><th>详情</th></tr></thead>
+            <tbody id="runsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Tab 2：登录认证 ==================== -->
+    <section id="tab-auth" class="panel">
+      <div class="card">
+        <h3>🔐 微信读书通道登录管理 (weread.qq.com)</h3>
+        <div class="status-box" id="authStatusBox" style="margin:12px 0;">检测中...</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <button class="btn btn-primary" id="qrLoginBtn">📱 打开浏览器扫码登录微信读书</button>
+          <button class="btn btn-secondary" id="probeBtn">🧪 单号测试「复旦大学」</button>
+          <span class="muted" id="qrStatusMsg"></span>
+        </div>
+        <div class="msg" id="probeMsg"></div>
+
+        <hr class="hr" />
+        <h4>备用：粘贴 weread.qq.com DevTools Cookies 表格 / Copy as cURL</h4>
+        <textarea class="textarea" id="authImportText" rows="5" placeholder="在 weread.qq.com 登录后 F12 -> Application -> Cookies 全选复制表格粘贴至此（含 wr_vid 和 wr_skey）..."></textarea>
+        <div style="margin-top:8px;display:flex;align-items:center;gap:10px;">
+          <button class="btn btn-secondary" id="authImportBtn">导入并验证</button>
+          <span class="msg" id="authImportMsg"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Tab 3：公众号 CRUD ==================== -->
+    <section id="tab-accounts" class="panel">
+      <div class="card" style="margin-bottom:16px;">
+        <h3>➕ 新增公众号</h3>
+        <div class="form-row-4" style="margin-top:10px;">
+          <input type="text" class="input" id="newAccName" placeholder="公众号名称（必填）" />
+          <input type="text" class="input" id="newAccFakeid" placeholder="fakeid 或 MP_WXS_数字（可选）" />
+          <select class="input" id="newAccCategory"></select>
+          <div style="display:flex;gap:8px;">
+            <select class="input" id="newAccTier" style="width:110px;">
+              <option value="1">Tier 1 核心</option>
+              <option value="2" selected>Tier 2 常规</option>
+            </select>
+            <button class="btn btn-primary" id="addAccBtn">添加</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <input type="text" class="input" id="accSearch" placeholder="搜索公众号名称或分类..." style="max-width:300px;" />
+          <select class="input" id="accTierFilter" style="width:150px;">
+            <option value="">全部层级</option>
+            <option value="1">Tier 1 核心</option>
+            <option value="2">Tier 2 常规</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>名称</th><th>分类</th><th>层级</th><th>状态</th><th>最新推文日期 / 指纹</th><th>操作</th></tr>
+            </thead>
+            <tbody id="accBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Tab 4：推文 CRUD ==================== -->
+    <section id="tab-articles" class="panel">
+      <div class="card" style="margin-bottom:16px;">
+        <h3>➕ 手动新增推文（支持链接或纯文本，立即 AI 提取并发布）</h3>
+        <div class="form-row-3" style="margin-top:10px;">
+          <input type="url" class="input" id="artUrl" placeholder="推文链接 https://mp.weixin.qq.com/s/...（可选）" />
+          <input type="text" class="input" id="artAcc" placeholder="来源公众号名称（默认：手动新增推文）" />
+          <select class="input" id="artCat"></select>
+        </div>
+        <textarea class="textarea" id="artText" rows="4" style="margin-top:8px;" placeholder="或直接粘贴活动通知正文（链接无法抓取时直接贴文本）..."></textarea>
+        <div style="margin-top:8px;display:flex;align-items:center;gap:10px;">
+          <button class="btn btn-primary" id="addArtBtn">✨ 添加推文并 AI 总结</button>
+          <span class="msg" id="addArtMsg"></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <input type="text" class="input" id="artSearch" placeholder="搜索推文标题或公众号..." style="max-width:300px;" />
+          <select class="input" id="artStatusFilter" style="width:160px;">
+            <option value="">全部状态</option>
+            <option value="extracted">extracted（已提取）</option>
+            <option value="skipped">skipped（非活动跳过）</option>
+            <option value="pending">pending（待处理）</option>
+            <option value="failed">failed（失败）</option>
+          </select>
+          <button class="btn btn-secondary btn-sm" id="reloadArtBtn">↻ 刷新</button>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>发布日期</th><th>公众号</th><th>推文标题</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody id="artBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Tab 5：事件 CRUD ==================== -->
+    <section id="tab-events" class="panel">
+      <div class="card">
+        <div class="toolbar">
+          <input type="text" class="input" id="evtSearch" placeholder="搜索事件标题、摘要或来源..." style="max-width:300px;" />
+          <div style="display:flex;gap:8px;margin-left:auto;">
+            <button class="btn btn-secondary btn-sm" id="rebuildDigestBtn">↻ 重新生成 AI 综述</button>
+            <button class="btn btn-primary btn-sm" id="openNewEventBtn">➕ 手动新增事件</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>日期</th><th>类型</th><th>事件标题与总结</th><th>来源</th><th>发布状态</th><th>操作</th></tr></thead>
+            <tbody id="evtBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 新增 / 编辑事件弹窗 -->
+  <div class="modal-backdrop hidden" id="evtModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="evtModalTitle">新增事件</h3>
+        <button class="modal-close" id="closeEvtModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="editEvtId" />
+        <div class="form-group">
+          <label>事件标题（必填）</label>
+          <input type="text" class="input" id="eTitle" />
+        </div>
+        <div class="form-row-3">
+          <div class="form-group"><label>事件类型</label><select class="input" id="eType"></select></div>
+          <div class="form-group"><label>开始日期（必填）</label><input type="date" class="input" id="eStartDate" /></div>
+          <div class="form-group"><label>结束日期（选填）</label><input type="date" class="input" id="eEndDate" /></div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group"><label>开始时间</label><input type="text" class="input" id="eStartTime" placeholder="14:00" /></div>
+          <div class="form-group"><label>结束时间</label><input type="text" class="input" id="eEndTime" placeholder="16:00" /></div>
+          <div class="form-group"><label>截止时间 DDL</label><input type="text" class="input" id="eDeadline" placeholder="2026-12-05 18:00" /></div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group"><label>校区</label><input type="text" class="input" id="eCampus" placeholder="邯郸/江湾/枫林/张江/线上" /></div>
+          <div class="form-group"><label>具体地点</label><input type="text" class="input" id="eLocation" /></div>
+          <div class="form-group"><label>面向对象</label><input type="text" class="input" id="eAudience" placeholder="全校师生" /></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group"><label>来源公众号/单位</label><input type="text" class="input" id="eAccount" /></div>
+          <div class="form-group"><label>原文链接（选填）</label><input type="url" class="input" id="eUrl" /></div>
+        </div>
+        <div class="form-group">
+          <label>事件总结（1-2句话）</label>
+          <textarea class="textarea" id="eSummary" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label>关键要点（每行一条）</label>
+          <textarea class="textarea" id="eHighlights" rows="3"></textarea>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:12px;">
+          <button class="btn btn-secondary" id="cancelEvtBtn">取消</button>
+          <button class="btn btn-primary" id="saveEvtBtn">保存并更新静态看板</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
