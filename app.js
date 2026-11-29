@@ -1,5 +1,5 @@
 (() => {
-  /* 柔和低饱和粉彩体系：用于色点与 macOS Calendar 风格淡底横条，绝不刺眼 */
+  /* 柔和低饱和粉彩体系：用于色点与 macOS Calendar 风格淡底横条 */
   const EVENT_PALETTE = {
     lecture:         { label: "讲座报告", dot: "#2b5aa6", bg: "#edf2fb", ink: "#1e3f78" },
     activity_start:  { label: "校园活动", dot: "#1f7a8c", bg: "#ebf5f7", ink: "#175563" },
@@ -14,18 +14,6 @@
   const SVG_PIN = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10.5a6 6 0 1 1 12 0C18 15.8 12 21 12 21z"/><circle cx="12" cy="10.5" r="2"/></svg>`;
   const SVG_ORG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 19.5a7 7 0 0 1 14 0"/></svg>`;
   const SVG_DDL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 1.8"/></svg>`;
-
-  const state = {
-    generatedAt: "",
-    digest: null,
-    events: [],
-    search: "",
-    timeScope: "upcoming",
-    campus: "",
-    category: "",
-    selectedType: "all",
-    calDate: new Date(),
-  };
 
   const $ = (id) => document.getElementById(id);
 
@@ -60,7 +48,118 @@
     return m ? `${parseInt(m[2], 10)}月${parseInt(m[3], 10)}日` : (dateStr || "");
   }
 
-  // ── 唯一数据源：./data/events.json ──
+  function effectiveDeadline(e) {
+    if (e.deadline) return e.deadline;
+    if (e.event_type === "signup_deadline" || e.event_type === "vote_deadline") return e.start_date || "";
+    return "";
+  }
+
+  /* ==========================================================================
+     可扩展排序策略注册表（默认按推送发布顺序；后续新增推荐算法只需在此注册一项）
+     ========================================================================== */
+  const SORT_STRATEGIES = {
+    published: {
+      label: "推送发布时间",
+      compare(a, b) {
+        const pa = a.published_at || "";
+        const pb = b.published_at || "";
+        if (pb !== pa) return pb.localeCompare(pa); // 最新推送优先
+        return (b.id || 0) - (a.id || 0);
+      },
+    },
+    start_date: {
+      label: "活动开始时间",
+      compare(a, b) {
+        const sa = `${a.start_date || "9999-99-99"} ${a.start_time || "99:99"}`;
+        const sb = `${b.start_date || "9999-99-99"} ${b.start_time || "99:99"}`;
+        if (sa !== sb) return sa.localeCompare(sb);
+        return (b.id || 0) - (a.id || 0);
+      },
+    },
+    deadline: {
+      label: "活动截止时间",
+      compare(a, b) {
+        const today = todayStr();
+        const da = effectiveDeadline(a);
+        const db = effectiveDeadline(b);
+        const aActive = Boolean(da && da.slice(0, 10) >= today);
+        const bActive = Boolean(db && db.slice(0, 10) >= today);
+        if (aActive !== bActive) return aActive ? -1 : 1; // 生效中 DDL 排最前
+        if (aActive && bActive && da !== db) return da.localeCompare(db);
+        const aHas = Boolean(da);
+        const bHas = Boolean(db);
+        if (aHas !== bHas) return aHas ? -1 : 1;
+        if (aHas && bHas && da !== db) return db.localeCompare(da);
+        return (a.start_date || "").localeCompare(b.start_date || "");
+      },
+    },
+  };
+
+  // 预留给后续推荐算法扩展的全局钩子
+  window.FDU_SORT_STRATEGIES = SORT_STRATEGIES;
+
+  const state = {
+    generatedAt: "",
+    digest: null,
+    events: [],
+    search: "",
+    timeScope: "upcoming",
+    campus: "",
+    category: "",
+    selectedType: "all",
+    sortBy: "published", // 默认按推送发布时间排序
+    calDate: new Date(),
+    // 近期综述小弹窗状态
+    digestOpen: false,
+    digestAutoTimer: null,
+    digestHideTimer: null,
+  };
+
+  // ── 近期综述小弹窗（开屏展示 6 秒后平滑收起，鼠标悬停暂停倒计时） ──
+
+  function openDigestPopover(autoCollapse = false) {
+    const pop = $("digestPopover");
+    const btn = $("digestToggleBtn");
+    const prog = $("popoverProgress");
+    const bar = $("popoverProgressBar");
+
+    clearTimeout(state.digestAutoTimer);
+    clearTimeout(state.digestHideTimer);
+
+    pop.classList.remove("hidden");
+    requestAnimationFrame(() => pop.classList.add("is-open"));
+    btn.setAttribute("aria-expanded", "true");
+    state.digestOpen = true;
+
+    bar.classList.remove("running");
+    if (autoCollapse) {
+      prog.classList.remove("hidden");
+      void bar.offsetWidth; // 重置动画
+      bar.classList.add("running");
+      state.digestAutoTimer = setTimeout(() => {
+        if (state.digestOpen && !pop.matches(":hover")) {
+          closeDigestPopover();
+        }
+      }, 6000);
+    } else {
+      prog.classList.add("hidden");
+    }
+  }
+
+  function closeDigestPopover() {
+    const pop = $("digestPopover");
+    const btn = $("digestToggleBtn");
+    clearTimeout(state.digestAutoTimer);
+    clearTimeout(state.digestHideTimer);
+    pop.classList.remove("is-open");
+    btn.setAttribute("aria-expanded", "false");
+    state.digestOpen = false;
+    state.digestHideTimer = setTimeout(() => {
+      if (!state.digestOpen) pop.classList.add("hidden");
+    }, 240);
+  }
+
+  // ── 加载静态契约 ./data/events.json ──
 
   async function loadContract() {
     try {
@@ -75,22 +174,33 @@
       $("digestOverview").textContent = "未能加载 ./data/events.json，请通过静态服务器访问或先从后台发布事件数据。";
     }
 
+    initSortSelect();
     initCategorySelect();
     renderTypeTabs();
     renderDigest();
-    renderDDLStrip();
+    renderDDLTicker();
     renderEventGrid();
     renderCalendar();
+
+    // 开屏展示近期综述小弹窗，随后自动收起
+    setTimeout(() => openDigestPopover(true), 220);
+  }
+
+  function initSortSelect() {
+    const sel = $("sortSelect");
+    sel.innerHTML = Object.entries(SORT_STRATEGIES)
+      .map(([k, cfg]) => `<option value="${esc(k)}">${esc(cfg.label)}</option>`)
+      .join("");
+    sel.value = state.sortBy;
   }
 
   function getUpcomingDDLs() {
     const today = todayStr();
     return state.events
       .map((e) => {
-        const ddlDate = e.deadline
-          ? e.deadline.slice(0, 10)
-          : (e.event_type === "signup_deadline" || e.event_type === "vote_deadline" ? e.start_date : "");
-        return { event: e, ddlDate, ddlDisplay: e.deadline || e.start_date };
+        const raw = effectiveDeadline(e);
+        const ddlDate = raw ? raw.slice(0, 10) : "";
+        return { event: e, ddlDate, ddlDisplay: raw };
       })
       .filter((x) => x.ddlDate && x.ddlDate >= today)
       .sort((a, b) => a.ddlDate.localeCompare(b.ddlDate));
@@ -100,6 +210,7 @@
     const dg = state.digest || {};
     $("digestOverview").textContent = dg.overview || `共收录 ${state.events.length} 条校园事件。`;
     $("digestHighlights").innerHTML = (dg.highlights || [])
+      .slice(0, 4)
       .map((h) => `<li>${esc(h)}</li>`)
       .join("");
 
@@ -112,35 +223,73 @@
     $("kpiDeadlines").textContent = getUpcomingDDLs().length;
   }
 
-  function renderDDLStrip() {
-    const ddls = getUpcomingDDLs();
-    const sec = $("ddlSection");
-    if (!ddls.length) { sec.classList.add("hidden"); return; }
-    sec.classList.remove("hidden");
-    $("ddlCountText").textContent = `${ddls.length} 项待截止`;
-    const today = todayStr();
+  // ── 淡红背景一行横向无缝轮播 DDL 条（看板与月历视图共用） ──
 
-    $("ddlStrip").innerHTML = ddls.slice(0, 8).map(({ event, ddlDate, ddlDisplay }) => {
+  function renderDDLTicker() {
+    const ddls = getUpcomingDDLs();
+    const ticker = $("ddlTicker");
+    if (!ddls.length) {
+      ticker.classList.add("hidden");
+      return;
+    }
+    ticker.classList.remove("hidden");
+    $("ddlCountBadge").textContent = String(ddls.length);
+
+    const today = todayStr();
+    const makeItemsHtml = () => ddls.map(({ event, ddlDate, ddlDisplay }) => {
       const diff = daysDiff(today, ddlDate);
       const badgeText = diff === 0 ? "今日截止" : diff === 1 ? "明日截止" : `剩 ${diff} 天`;
+      const shortDdl = ddlDisplay.length > 5 ? ddlDisplay.slice(5) : ddlDisplay;
       return `
-        <article class="ddl-item" data-id="${event.id}">
-          <div class="ddl-top">
-            <span class="ddl-badge ${diff <= 2 ? "urgent" : ""}">${badgeText}</span>
-            <span class="ddl-date">${esc(ddlDisplay)}</span>
-          </div>
-          <div class="ddl-name">${esc(event.title)}</div>
-          <div class="ddl-source">${esc(event.source_name)}</div>
-        </article>
+        <button type="button" class="ddl-ticker-item" data-id="${event.id}">
+          <span class="ddl-t-tag ${diff <= 2 ? "urgent" : ""}">${badgeText}</span>
+          <span class="ddl-t-title">${esc(event.title)}</span>
+          <span class="ddl-t-date">${esc(shortDdl)}</span>
+        </button><span class="ddl-t-sep" aria-hidden="true"></span>
       `;
     }).join("");
 
-    $("ddlStrip").querySelectorAll(".ddl-item").forEach((el) => {
+    // 复制一份实现首尾无缝平滑循环滚动
+    const track = $("ddlTickerTrack");
+    const onePass = makeItemsHtml();
+    track.innerHTML = onePass + onePass;
+    const duration = Math.max(24, Math.round(ddls.length * 4.2));
+    track.style.setProperty("--ticker-duration", `${duration}s`);
+
+    track.querySelectorAll(".ddl-ticker-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const ev = state.events.find((x) => String(x.id) === btn.dataset.id);
+        if (ev) openDetail(ev);
+      });
+    });
+  }
+
+  function openAllDdlModal() {
+    const ddls = getUpcomingDDLs();
+    const today = todayStr();
+    $("detailModalTitle").textContent = `全部临近截止（${ddls.length} 项）`;
+    $("detailModalBody").innerHTML = ddls.map(({ event, ddlDate, ddlDisplay }) => {
+      const diff = daysDiff(today, ddlDate);
+      const badge = diff === 0 ? "今日截止" : diff === 1 ? "明日截止" : `剩 ${diff} 天`;
+      return `
+        <div class="day-sheet-item" data-id="${event.id}">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px">
+            <span class="ddl-t-tag ${diff <= 2 ? "urgent" : ""}">${badge}</span>
+            <span style="font-size:12px;color:#86868b">截止 ${esc(ddlDisplay)}</span>
+          </div>
+          <div style="font-weight:600;font-size:14px;color:#1d1d1f;margin-bottom:2px">${esc(event.title)}</div>
+          <div style="font-size:12px;color:#6e6e73">${esc(event.source_name)}</div>
+        </div>
+      `;
+    }).join("") || `<div style="color:#86868b;text-align:center;padding:24px 0">近期暂无待截止事项</div>`;
+
+    $("detailModalBody").querySelectorAll(".day-sheet-item").forEach((el) => {
       el.addEventListener("click", () => {
         const ev = state.events.find((x) => String(x.id) === el.dataset.id);
         if (ev) openDetail(ev);
       });
     });
+    $("detailModal").classList.remove("hidden");
   }
 
   function initCategorySelect() {
@@ -183,9 +332,8 @@
         if (state.timeScope === "upcoming") {
           if (e.start_date < today && !(e.end_date && e.end_date >= today) && !(e.deadline && e.deadline.slice(0, 10) >= today)) return false;
         } else if (state.timeScope === "ddl") {
-          const hasDdl = (e.deadline && e.deadline.slice(0, 10) >= today) ||
-            ((e.event_type === "signup_deadline" || e.event_type === "vote_deadline") && e.start_date >= today);
-          if (!hasDdl) return false;
+          const ddl = effectiveDeadline(e);
+          if (!ddl || ddl.slice(0, 10) < today) return false;
         } else if (state.timeScope === "week") {
           if (e.start_date < today || e.start_date > weekEnd) return false;
         }
@@ -199,13 +347,18 @@
     });
   }
 
+  function sortEvents(list) {
+    const strategy = SORT_STRATEGIES[state.sortBy] || SORT_STRATEGIES.published;
+    return [...list].sort(strategy.compare);
+  }
+
   function updateResetVisibility() {
     const dirty = Boolean(state.search || state.campus || state.category || state.selectedType !== "all" || state.timeScope !== "upcoming");
     $("resetFiltersBtn").classList.toggle("hidden", !dirty);
   }
 
   function renderEventGrid() {
-    const list = getFiltered(false);
+    const list = sortEvents(getFiltered(false));
     updateResetVisibility();
     $("resultCountText").textContent = `${list.length} 条`;
     const grid = $("eventGrid");
@@ -220,6 +373,9 @@
       const dateStr = e.end_date && e.end_date !== e.start_date
         ? `${shortDate(e.start_date)} – ${shortDate(e.end_date)}`
         : `${shortDate(e.start_date)}${e.start_time ? " " + e.start_time : ""}`;
+      const topRightMeta = state.sortBy === "published" && e.published_at
+        ? `${dateStr} · 推送 ${shortDate(e.published_at)}`
+        : dateStr;
       const hlHtml = (e.highlights || []).slice(0, 2).map((h) => `<li>${esc(h)}</li>`).join("");
       const loc = formatCampus(e.campus) || e.location || "";
       const hasUrl = e.article_url && !e.article_url.startsWith("manual://");
@@ -228,7 +384,7 @@
         <article class="event-card" data-id="${e.id}">
           <div class="card-top">
             <span class="card-type"><span class="type-dot" style="background:${p.dot}"></span>${esc(p.label)}</span>
-            <span class="card-date">${esc(dateStr)}</span>
+            <span class="card-date">${esc(topRightMeta)}</span>
           </div>
           <h3 class="card-title">${esc(e.title)}</h3>
           ${e.summary ? `<p class="card-summary">${esc(e.summary)}</p>` : ""}
@@ -264,7 +420,7 @@
 
     const sourcesHtml = (e.sources || []).map((s) => `
       <div class="detail-src-row">
-        <div><strong>${esc(s.name)}</strong> <span style="color:#86868b">· ${esc(s.published_at || "-")}</span></div>
+        <div><strong>${esc(s.name)}</strong> <span style="color:#86868b">· 推送于 ${esc(s.published_at || "-")}</span></div>
         ${s.title ? `<div style="margin-top:3px;color:#424245">${esc(s.title)}</div>` : ""}
         ${s.url && !s.url.startsWith("manual://")
           ? `<a class="ext-link" style="display:inline-block;margin-top:4px" href="${esc(s.url)}" target="_blank" rel="noopener">阅读原文 ↗</a>`
@@ -469,6 +625,26 @@
   }
 
   function bind() {
+    // 近期综述弹窗触发与交互
+    $("digestToggleBtn").addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (state.digestOpen) closeDigestPopover();
+      else openDigestPopover(false);
+    });
+    $("closeDigestBtn").addEventListener("click", () => closeDigestPopover());
+    $("digestPopover").addEventListener("mouseenter", () => clearTimeout(state.digestAutoTimer));
+    $("digestPopover").addEventListener("mouseleave", () => {
+      if (state.digestOpen && !$("popoverProgress").classList.contains("hidden")) {
+        state.digestAutoTimer = setTimeout(() => closeDigestPopover(), 2200);
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (state.digestOpen && !$("brandWrap").contains(e.target)) {
+        closeDigestPopover();
+      }
+    });
+
+    // 视图切换
     document.querySelectorAll(".nav-seg-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".nav-seg-btn").forEach((b) => b.classList.remove("active"));
@@ -479,10 +655,26 @@
       });
     });
 
+    // 临近截止全部弹窗
+    $("openAllDdlBtn").addEventListener("click", openAllDdlModal);
+
+    // 排序选择
+    $("sortSelect").addEventListener("change", (e) => {
+      state.sortBy = e.target.value;
+      renderEventGrid();
+    });
+
+    // 详情弹窗关闭
     $("closeDetailBtn").addEventListener("click", () => $("detailModal").classList.add("hidden"));
     $("detailModal").addEventListener("click", (e) => { if (e.target === $("detailModal")) $("detailModal").classList.add("hidden"); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("detailModal").classList.add("hidden"); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        $("detailModal").classList.add("hidden");
+        if (state.digestOpen) closeDigestPopover();
+      }
+    });
 
+    // 搜索与筛选
     $("searchInput").addEventListener("input", (e) => {
       state.search = e.target.value;
       $("clearSearchBtn").classList.toggle("hidden", !state.search);
@@ -514,6 +706,7 @@
       renderTypeTabs(); renderEventGrid(); renderCalendar();
     });
 
+    // 日历翻月
     $("calPrevBtn").addEventListener("click", () => { state.calDate.setMonth(state.calDate.getMonth() - 1); renderCalendar(); });
     $("calNextBtn").addEventListener("click", () => { state.calDate.setMonth(state.calDate.getMonth() + 1); renderCalendar(); });
     $("calTodayBtn").addEventListener("click", () => { state.calDate = new Date(); renderCalendar(); });
