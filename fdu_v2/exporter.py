@@ -134,7 +134,7 @@ def export_static_site(min_date: Optional[str] = None) -> Dict[str, Any]:
         )
 
     contract = {
-        "schema_version": "2.1",
+        "schema_version": "2.1.1",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "start_date": eff_start,
         "digest": {
