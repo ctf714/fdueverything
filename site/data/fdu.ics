@@ -6,15 +6,24 @@ X-WR-CALNAME:FDU Everything 复旦活动
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:19549d6568a16fb8@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[报名截止] 新声诵诗会观众报名与表演赛题解“桥”
 DESCRIPTION:复旦大学学生社团举办的新声诵诗会开放观众报名，并公布表演赛主题“桥”的赛题解读，供有意观赛或参赛的同学了解活动内容与参与方式。\n要点：诵诗会表演赛主题为“桥”；观众报名通道开放中\n来源：复旦大学学生社团\n原文：https://mp.weixin.qq.com/s?__biz=Mzk3NTQ1MDMxMg==&mid=2247497334&idx=1&sn=5c1b742514c9fce74254aa1923b85108&chksm=c5d9f722b13d7698ed6d437619b3de61e7436fb9dd8c2da0f6e617ff0eb3b4c6452875191015#rd
 END:VEVENT
 BEGIN:VEVENT
+UID:5c8823dfcb58bddd@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261211
+SUMMARY:[招新招募] 新华社2027届校园招聘报名
+DESCRIPTION:新华社面向2027年应届高校毕业生公开招聘142人（总社91名、国内分社51名），需登录新华社人才招聘网报名，报名截止12月10日18:00，后续设初试、复试、面试、实践考察与政审体检等环节。\n要点：共招聘142人，总社与分社岗位不可同时报考；报名截止12月10日18:00，初试线上12月15日、复试线下12月27日\n来源：复旦就业\n原文：https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247514878&idx=1&sn=0b19eae70dfb1712255208f0b868f674&chksm=cff5b97d76f5303cdab82b72937510424392c0418d2f4437a5bfe459258120fadd0392105c68#rd
+LOCATION:新华社人才招聘网（https://job.xinhua-news.cn）
+END:VEVENT
+BEGIN:VEVENT
 UID:c1f3f9fd03243f9e@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[讲座报告] 新闻学院“薪传”讲师团26秋课程预约
@@ -22,7 +31,7 @@ DESCRIPTION:复旦新闻学院“薪传”讲师团开放秋季课程预约，�
 END:VEVENT
 BEGIN:VEVENT
 UID:64957755821c3634@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261129
 SUMMARY:[招新招募] 第十八届复旦大学世界校友联谊会志愿者招募
@@ -30,8 +39,17 @@ DESCRIPTION:第十八届复旦大学世界校友联谊会将于11月27日—29�
 LOCATION:复旦大学邯郸校区、青浦国家会展中心
 END:VEVENT
 BEGIN:VEVENT
+UID:f741ca97c67cc622@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270101
+SUMMARY:[展览参观] “渺小其形——袖珍典籍特展”
+DESCRIPTION:复旦大学图书馆/中华古籍保护研究院与复旦大学博物馆主办袖珍典籍特展，集中呈现唐宋元以来近百种袖珍典籍，分“卷随人行”“一册之工”“书行天下”三版块，从阅读、印制与传播展现方寸书籍史，免费参观。\n要点：唐宋元以来近百种袖珍典籍，含宋刻本、百万塔经等；2026年11月27日至12月31日于博物馆100号相伯堂；分阅读、印制、传播三大版块\n来源：复旦大学博物馆\n原文：https://mp.weixin.qq.com/s?__biz=Mzk4ODQ3MDU5NA==&mid=2247484413&idx=1&sn=cf2b7bf21bc6bb25cb595664ccf21c7f&chksm=c46a0f68e5818f599c74c662f159cf3735e98f01ead1e583ae24adc615f00e4b65147d7fdab4#rd
+LOCATION:复旦大学博物馆100号相伯堂（陈永泰文博馆）
+END:VEVENT
+BEGIN:VEVENT
 UID:968c3c77d5f11dba@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:[校园活动] 复旦大学第二届RoboMaster校内赛
@@ -40,7 +58,7 @@ LOCATION:复旦大学光华楼志和堂
 END:VEVENT
 BEGIN:VEVENT
 UID:0dbbb1d2ebcad7bb@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:[报名截止] 管理学院2027年第1期“兴青计划”立项申请
@@ -49,7 +67,7 @@ LOCATION:线上提交至fdsmsjb@163.com
 END:VEVENT
 BEGIN:VEVENT
 UID:57689a8ee6eca48c@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:[校园活动] 金色江湾光影征集活动
@@ -58,7 +76,7 @@ LOCATION:“复旦江湾”公众号后台
 END:VEVENT
 BEGIN:VEVENT
 UID:04660f57d735221d@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261127T080000
 DTEND;TZID=Asia/Shanghai:20261211T080000
 SUMMARY:[报名截止] 2027年度上海市大学生居民医保参保缴费
@@ -67,7 +85,7 @@ LOCATION:线上（复旦大学缴费平台/财务公众号）
 END:VEVENT
 BEGIN:VEVENT
 UID:9c3c6fb1f152a41e@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:[讲座报告] 第七届全国马克思主义新闻观论坛
@@ -75,7 +93,7 @@ DESCRIPTION:复旦大学新闻学院举办第七届全国马克思主义新闻�
 END:VEVENT
 BEGIN:VEVENT
 UID:5f3ab93878d84f95@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:[报名截止] “智汇复旦”AI编程创意挑战赛报名
@@ -84,7 +102,7 @@ LOCATION:线上报名（问卷链接）
 END:VEVENT
 BEGIN:VEVENT
 UID:8eec081592ee8801@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261128T090000
 SUMMARY:[校园活动] 集成电路创新创业大赛启动仪式暨赛题发布
 DESCRIPTION:集成电路与微纳电子创新学院在科创周首日举办第十一届全国大学生集成电路创新创业大赛芯片设计与芯创成果赛项启动仪式，发布赛题并介绍赛事安排，面向有志参赛的同学开放。\n要点：全国大学生集成电路创新创业大赛赛项启动与赛题发布；11月28日9:00于光华楼东辅楼102报告厅\n来源：复旦芯青年\n原文：https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247508982&idx=1&sn=c4c60d2e756d92a1f2263205e5e87d05&chksm=ea6ef8089ef122e6c8ae3f590bc3f1947c5210dccb402cb7b03eb14ab29bbdf72e19ba3eba02#rd
@@ -92,7 +110,7 @@ LOCATION:光华楼东辅楼102报告厅
 END:VEVENT
 BEGIN:VEVENT
 UID:5e86e839d88462cd@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261128T140000
 DTEND;TZID=Asia/Shanghai:20261128T170000
 SUMMARY:[校园活动] 力之美：从鲁迅新兴木刻到黑白木刻体验工作坊
@@ -101,7 +119,7 @@ LOCATION:复旦大学艺术馆三楼艺术工作站
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1362f97947a5f6@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261128T150000
 DTEND;TZID=Asia/Shanghai:20261128T163000
 SUMMARY:[讲座报告] 复旦全球MBA大师课：中国经济与可持续增长
@@ -110,7 +128,7 @@ LOCATION:Zoom线上
 END:VEVENT
 BEGIN:VEVENT
 UID:ac7b8cf95f22f453@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261128T150000
 DTEND;TZID=Asia/Shanghai:20261128T170000
 SUMMARY:[讲座报告] 明道讲堂：如何创作好的医学科普
@@ -119,7 +137,7 @@ LOCATION:枫林校区F2204
 END:VEVENT
 BEGIN:VEVENT
 UID:e819ab2c70ddbc2f@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:[报名截止] “史哲明辨”辩论赛辩手报名
@@ -128,7 +146,7 @@ LOCATION:线上问卷报名
 END:VEVENT
 BEGIN:VEVENT
 UID:4f234268d0a7bc42@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261129T140000
 DTEND;TZID=Asia/Shanghai:20261129T170000
 SUMMARY:[校园活动] IM U沉浸式剧本体验：心灵棋局第6期
@@ -136,8 +154,17 @@ DESCRIPTION:FDU糖心旦推出原创心理沉浸式剧本杀“心灵棋局”�
 LOCATION:叶耀珍楼
 END:VEVENT
 BEGIN:VEVENT
+UID:2adbd0da7f3fbe1a@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261208
+SUMMARY:[校园活动] 寻找“一周学友”技能交友活动
+DESCRIPTION:“文”心智“材”系列活动推出寻找“一周学友”，各授所长、以技会友，通过线上加线下方式配对交流，活动持续一周。\n要点：以技能会友，线上线下结合；11月30日至12月7日开展\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:线上+线下
+END:VEVENT
+BEGIN:VEVENT
 UID:81de62c5d5b1bf63@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[招新招募] 文史研究院环南海区域研究教职招聘
@@ -146,7 +173,7 @@ LOCATION:光华楼西主楼2804
 END:VEVENT
 BEGIN:VEVENT
 UID:201ca572505a25d4@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T090000
 DTEND;TZID=Asia/Shanghai:20261227T123000
 SUMMARY:[讲座报告] 谢锡麟数学分析辅导与研讨
@@ -155,7 +182,7 @@ LOCATION:HGX507、H5102
 END:VEVENT
 BEGIN:VEVENT
 UID:3bff69f40e5af981@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T090000
 DTEND;TZID=Asia/Shanghai:20261204T160000
 SUMMARY:[报名截止] 广东省2027年度选调生报名
@@ -164,7 +191,7 @@ LOCATION:线上报名系统
 END:VEVENT
 BEGIN:VEVENT
 UID:e2c2d926616061e4@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T120000
 DTEND;TZID=Asia/Shanghai:20261130T130000
 SUMMARY:[校园活动] 第十期良师导学师生午餐会（苏菲老师）
@@ -173,7 +200,7 @@ LOCATION:光华楼西主楼801
 END:VEVENT
 BEGIN:VEVENT
 UID:91296b6560d73338@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T180000
 DTEND;TZID=Asia/Shanghai:20261213T210000
 SUMMARY:[校园活动] PC Service服务队电脑与编程辅导
@@ -181,8 +208,17 @@ DESCRIPTION:PC Service服务队提供电脑相关问题咨询及VB、C、Python�
 LOCATION:南区活动中心W310及QQ群690124042
 END:VEVENT
 BEGIN:VEVENT
+UID:e71539c495fe6bbb@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261130T183000
+DTEND;TZID=Asia/Shanghai:20261130T200000
+SUMMARY:[演出剧目] 复旦基医第39届学术文化节闭幕式
+DESCRIPTION:复旦大学基础医学院举办第39届学术文化节闭幕式，现场有节目演出及丰厚伴手礼和抽奖礼品，欢迎师生到场参与。\n要点：闭幕式节目单及现场演出；11月30日18:30-20:00枫林科研二号楼CB1报告厅\n来源：FDU医小生\n原文：https://mp.weixin.qq.com/s?__biz=MzkxNTcxMzczNA==&mid=2247516410&idx=1&sn=f1b6b78155b83ba821caf2dee483c68b&chksm=c0c5776ec65dea4c29080276ee8859a763a125af99a059c5f1a6dac3ba793e370c47714789f8#rd
+LOCATION:枫林校区科研二号楼CB1报告厅
+END:VEVENT
+BEGIN:VEVENT
 UID:1de8734744d478be@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T183000
 DTEND;TZID=Asia/Shanghai:20261130T200000
 SUMMARY:[演出剧目] 基础医学院第39届学术文化节闭幕式
@@ -191,7 +227,7 @@ LOCATION:枫林校区科研二号楼CB1报告厅
 END:VEVENT
 BEGIN:VEVENT
 UID:01183bf7e1197720@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T193000
 DTEND;TZID=Asia/Shanghai:20261208T213000
 SUMMARY:[校园活动] 化学系线下线上辅导
@@ -200,7 +236,7 @@ LOCATION:南区活动中心W307及QQ群
 END:VEVENT
 BEGIN:VEVENT
 UID:55a964652ca4bd11@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T193000
 DTEND;TZID=Asia/Shanghai:20261213T213000
 SUMMARY:[校园活动] 物理学系线下线上辅导
@@ -209,7 +245,7 @@ LOCATION:恒隆物理楼240及QQ群
 END:VEVENT
 BEGIN:VEVENT
 UID:d6b1333c08e0457e@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261130T193000
 DTEND;TZID=Asia/Shanghai:20261225T213000
 SUMMARY:[校园活动] 数院大神数学日常辅导（第13-16周）
@@ -217,8 +253,16 @@ DESCRIPTION:数学科学学院组织“数院大神”日常辅导，第13至16�
 LOCATION:南区活动中心W207
 END:VEVENT
 BEGIN:VEVENT
+UID:b8fb0075de0216b5@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[报名截止] 2026-2027学年返校宣讲报名
+DESCRIPTION:复旦招生面向全校学生招募2026-2027学年“光华流转，旦愿君至”返校宣讲团队，报名于12月1日24:00截止，入选团队寒假返乡回母校宣讲复旦。\n要点：报名今晚24:00截止；寒假返乡回高中母校宣讲复旦\n来源：复旦招生\n原文：https://mp.weixin.qq.com/s?__biz=MjM5MzQwNzYyMA==&mid=2463295562&idx=1&sn=d49894e0e9204997c3eace886ef0d5e8&chksm=b00d6c7d9002dbfaa9e65b6411cdc364569eb0c37fad92d161f59576c9de3bce6ccd248fd28f#rd
+END:VEVENT
+BEGIN:VEVENT
 UID:008577d1224a6639@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[招新招募] 中国银联2027届校园招聘宣讲会
@@ -226,8 +270,17 @@ DESCRIPTION:中国银联2027年度校园招聘正式启动，12月1日在复旦�
 LOCATION:邯郸校区叶耀珍楼
 END:VEVENT
 BEGIN:VEVENT
+UID:f51d018439e19e82@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T093000
+DTEND;TZID=Asia/Shanghai:20261201T113000
+SUMMARY:[讲座报告] 马克思的历史观学术讲座
+DESCRIPTION:博洛尼亚大学Gennaro Imbriano副教授主讲马克思的历史观，面向全校师生开放，无需报名可直接前往邯郸校区光华楼西主楼2301室参加。\n要点：主讲人：博洛尼亚大学Gennaro Imbriano副教授；时间地点：12月1日9:30-11:30，邯郸校区光华楼西主楼2301室\n来源：Fudan University\n原文：https://mp.weixin.qq.com/s?__biz=MzIzMzAwNjQ1Nw==&mid=2247507439&idx=1&sn=d6ccaf13b5f1f49924270c7f12f1b197&chksm=e90886008e6b934019db5ea5840aad6b33e9ba8df523a307f87faf1dabe4f8e3d28475d6c6c2#rd
+LOCATION:邯郸校区光华楼西主楼2301室
+END:VEVENT
+BEGIN:VEVENT
 UID:f6616552cccd5573@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T093000
 DTEND;TZID=Asia/Shanghai:20261201T110000
 SUMMARY:[讲座报告] 脑科学前沿讲座：微型化多光子成像技术
@@ -236,7 +289,7 @@ LOCATION:复旦大学枫林校区科研2号楼CB3-030会议室
 END:VEVENT
 BEGIN:VEVENT
 UID:83dfb1b922cd3778@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T130000
 DTEND;TZID=Asia/Shanghai:20261201T170000
 SUMMARY:[校园活动] 2026年管院社会实践沙龙
@@ -244,8 +297,25 @@ DESCRIPTION:复旦大学管理学院团委举办“兴践求真 青衿问道”�
 LOCATION:管理学院国顺院区史带楼
 END:VEVENT
 BEGIN:VEVENT
+UID:bfba01e11c64d053@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T133000
+SUMMARY:[讲座报告] 1024晓讲台第27期：需求依赖演化理论
+DESCRIPTION:复旦大学计算与智能创新学院举办“1024晓讲台”第27期，王晓峰主讲需求依赖——一种生命与社会系统的演化理论及其应用。\n要点：主讲人：王晓峰；12月1日13:30于二号交叉学科楼E1021\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:江湾校区二号交叉学科楼E1021
+END:VEVENT
+BEGIN:VEVENT
+UID:ad458381cb303424@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T133000
+DTEND;TZID=Asia/Shanghai:20261201T150000
+SUMMARY:[讲座报告] 复旦环境前沿讲堂：罗胜联、邓积光教授
+DESCRIPTION:复旦环境前沿讲堂邀请罗胜联教授与邓积光教授作学术报告，分享环境领域前沿研究，师生可直接前往林太珏环境楼参加。\n要点：主讲人：罗胜联教授、邓积光教授；12月1日13:30-15:00林太珏环境楼1021室\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:江湾校区林太珏环境楼1021室
+END:VEVENT
+BEGIN:VEVENT
 UID:57c5f63d00b08315@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T133000
 DTEND;TZID=Asia/Shanghai:20261201T153000
 SUMMARY:[校园活动] 上海布艺画非遗手工坊体验活动
@@ -253,8 +323,26 @@ DESCRIPTION:旦复旦兮TECC社团邀请上海布艺画非遗传承人孟新民�
 LOCATION:邯郸南区学生活动中心W206
 END:VEVENT
 BEGIN:VEVENT
+UID:8db4d020742dbde6@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T140000
+DTEND;TZID=Asia/Shanghai:20261201T160000
+SUMMARY:[讲座报告] 情感基础设施与欧美平台监管讲座
+DESCRIPTION:康奈尔大学Frank Pasquale教授主讲美国与欧洲的情感基础设施及平台监管问题，在江湾校区法学楼301室举行，欢迎师生前往聆听。\n要点：主讲人：康奈尔大学Frank Pasquale教授；时间地点：12月1日14:00-16:00，江湾校区法学楼301室\n来源：Fudan University\n原文：https://mp.weixin.qq.com/s?__biz=MzIzMzAwNjQ1Nw==&mid=2247507439&idx=1&sn=d6ccaf13b5f1f49924270c7f12f1b197&chksm=e90886008e6b934019db5ea5840aad6b33e9ba8df523a307f87faf1dabe4f8e3d28475d6c6c2#rd
+LOCATION:江湾校区法学楼301室
+END:VEVENT
+BEGIN:VEVENT
+UID:8b77ae8503941db5@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T140000
+DTEND;TZID=Asia/Shanghai:20261201T160000
+SUMMARY:[讲座报告] 数字经济法治论坛：情感基础设施与平台监管
+DESCRIPTION:复旦大学法学院主办数字经济法治论坛系列讲座第16期，主题为情感基础设施与美国和欧洲的平台监管，探讨数字时代平台治理议题。\n要点：主题：情感基础设施与美欧平台监管；12月1日14:00-16:00法学楼301会议室\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:江湾校区法学楼301会议室
+END:VEVENT
+BEGIN:VEVENT
 UID:e052531b000c3291@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T140000
 DTEND;TZID=Asia/Shanghai:20261201T153000
 SUMMARY:[讲座报告] 集成电路创新创业大赛经验分享会
@@ -263,7 +351,7 @@ LOCATION:H3406
 END:VEVENT
 BEGIN:VEVENT
 UID:067eb7f88dab3a33@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T150000
 DTEND;TZID=Asia/Shanghai:20261201T170000
 SUMMARY:[讲座报告] 室町幕府使节入京仪礼学术研究会
@@ -271,8 +359,17 @@ DESCRIPTION:复旦大学文史研究院举办小型学术研究会第246期，�
 LOCATION:光华楼西主楼2801报告厅
 END:VEVENT
 BEGIN:VEVENT
+UID:50407a8c2316f2d3@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261201T153000
+DTEND;TZID=Asia/Shanghai:20261201T173000
+SUMMARY:[讲座报告] Claudia Rapp讲座：作为社会史的宗教史第一讲
+DESCRIPTION:复旦大学历史学系主办古典晚期与古代基督教史系列讲座，维也纳大学教授、国际拜占庭学联合会候任主席Claudia Rapp主讲第一讲“概念与史料”，梳理学术史脉络并介绍相关原始史料。\n要点：主讲人Claudia Rapp为维也纳大学教授、奥地利等三国学术院院士；主持人周之桓，复旦大学历史学系主办；系列共三讲，探讨基督教与社会的动态互动\n来源：复旦大学历史学系\n原文：https://mp.weixin.qq.com/s?__biz=MzI3Nzc0MjU1OQ==&mid=2247492723&idx=1&sn=9b18a96bc0d9b87835e84631f02c370c&chksm=ea0e29932b4624797350fb9b8e8a9d45cfbbd7a4fcaeb710316ddcabc6fdbc7ec70518b394e8#rd
+LOCATION:外文楼102会议室
+END:VEVENT
+BEGIN:VEVENT
 UID:c9e9afab2a19717a@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T153000
 DTEND;TZID=Asia/Shanghai:20261201T170000
 SUMMARY:[校园活动] 第二届“史哲明辨”辩论赛
@@ -281,7 +378,7 @@ LOCATION:艺术楼三楼01会议室
 END:VEVENT
 BEGIN:VEVENT
 UID:fbcbe1add166055a@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T153000
 DTEND;TZID=Asia/Shanghai:20261201T170000
 SUMMARY:[讲座报告] 图书馆培训：AI赋能学术文献全文获取
@@ -290,7 +387,7 @@ LOCATION:复旦大学理科图书馆121室
 END:VEVENT
 BEGIN:VEVENT
 UID:a6276e866f479e47@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T183000
 DTEND;TZID=Asia/Shanghai:20261201T203000
 SUMMARY:[讲座报告] 星空讲坛：短视频时代的注意力与记忆
@@ -299,7 +396,7 @@ LOCATION:邯郸校区第三教学楼H3108
 END:VEVENT
 BEGIN:VEVENT
 UID:9570ab9eb24a42d6@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T190000
 DTEND;TZID=Asia/Shanghai:20261201T210000
 SUMMARY:[讲座报告] 博雅沙龙：你的经验能被AI学会吗
@@ -308,7 +405,7 @@ LOCATION:邯郸校区第六教学楼H6204
 END:VEVENT
 BEGIN:VEVENT
 UID:d329fd00135e7c0e@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261201T190000
 DTEND;TZID=Asia/Shanghai:20261201T210000
 SUMMARY:[校园活动] 博雅沙龙：你的经验能被AI学会吗
@@ -316,8 +413,17 @@ DESCRIPTION:复旦文理学社举办博雅沙龙，邀请同济大学纪丹雯�
 LOCATION:邯郸校区第六教学楼H6204
 END:VEVENT
 BEGIN:VEVENT
+UID:7515bc1338afd4dd@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[讲座报告] 平台情报站：核磁共振谱仪在主客体作用中的研究
+DESCRIPTION:复旦高材生平台情报站活动，介绍核磁共振谱仪在主客体作用中的研究应用，需在12月2日12:00前报名，于高分子楼B1059举行。\n要点：主题：核磁共振谱仪与主客体作用；报名截止12月2日12:00，地点高分子楼B1059\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:高分子楼B1059
+END:VEVENT
+BEGIN:VEVENT
 UID:fa04604c068406c9@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261202T090000
 DTEND;TZID=Asia/Shanghai:20261202T113000
 SUMMARY:[讲座报告] 复旦全球MBA吉隆坡大师课与招生说明会
@@ -326,7 +432,7 @@ LOCATION:吉隆坡Tunku Abdul Rahman大学TTSS礼堂
 END:VEVENT
 BEGIN:VEVENT
 UID:108c4d0faae7a45b@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[校园活动] Verilog硬件描述语言入门课程
@@ -334,8 +440,26 @@ DESCRIPTION:郑智齐老师主讲Verilog课程，面向数字芯片设计入门�
 LOCATION:H6106
 END:VEVENT
 BEGIN:VEVENT
+UID:688ce77abaf882f8@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261203T100000
+DTEND;TZID=Asia/Shanghai:20261203T140000
+SUMMARY:[校园活动] 复旦管院多元文化市集
+DESCRIPTION:复旦管院本硕博教育中心举办多元文化市集，设美食体验、非遗手工、互动破冰与集章兑换文创等环节，报名后可领取三明治简餐，名额有限先到先得。\n要点：12月3日10:00-14:00，史带楼一楼大堂；集章可兑换复旦限定文创，邀友可加章\n来源：复旦管院本硕博教育中心\n原文：https://mp.weixin.qq.com/s?__biz=MzI4NjQ2MDQ0Nw==&mid=2247525247&idx=1&sn=a043bb286fd2d4af3b831aa67b218739&chksm=eaa2101af1030979e21fef03c1b5f0a358042de9ae6413568c989a758d4414b7538c8315152c#rd
+LOCATION:复旦管院国顺院区史带楼一楼大堂
+END:VEVENT
+BEGIN:VEVENT
+UID:628967894e5e0948@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261203T133000
+DTEND;TZID=Asia/Shanghai:20261203T163000
+SUMMARY:[校园活动] 生物医学工程与技术创新学院研究生学术论坛
+DESCRIPTION:生物医学工程与技术创新学院举办研究生学术论坛，围绕医工交叉与技术创新展开交流，现已开启报名，具体地点待定。\n要点：主题：笃学问道·医工致远；12月3日13:30-16:30，地点待定\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:待定
+END:VEVENT
+BEGIN:VEVENT
 UID:581be6b8b7b6c18c@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261203T133000
 DTEND;TZID=Asia/Shanghai:20261203T153000
 SUMMARY:[讲座报告] 菖蒲文人意象流变与东亚受容讲座
@@ -343,8 +467,17 @@ DESCRIPTION:复旦文博系主办亚洲陶瓷史系列讲座，郭学雷教授�
 LOCATION:复旦大学邯郸校区元创中心303
 END:VEVENT
 BEGIN:VEVENT
+UID:b5b0da3a84edd639@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261203T190000
+DTEND;TZID=Asia/Shanghai:20261203T203000
+SUMMARY:[讲座报告] 公共艺术课堂第154课《北斗》对谈分享会
+DESCRIPTION:复旦大学团委学生艺术中心主办公共艺术课堂第154课，舞蹈剧场《北斗》导演耿子博携吴雨承等演员走进复旦，围绕舞蹈创作、星宿意象的身体转译与传统文化融合展开对谈，可认证艺术实践学时1小时，需通过文化校历小程序领票。\n要点：嘉宾：导演耿子博及演员吴雨承、李妍、宋岩麟、邹凯屹；12月3日19:00—20:30于复旦大学艺术馆中庭大台阶；11月27日18:00开放领票，可认证艺术实践学时\n来源：复旦大学团委学生艺术团\n原文：https://mp.weixin.qq.com/s?__biz=MjM5MzUwOTEwMQ==&mid=2650756663&idx=1&sn=33d6cea977b0388257a1e992d8c423f9&chksm=bf9cf0538b371c0a68f9a2d2d86bfb8e25a666f9c7340615cea0fbcc9baf8b7a1b029afd33ea#rd
+LOCATION:复旦大学艺术馆中庭大台阶
+END:VEVENT
+BEGIN:VEVENT
 UID:d021a80b4ef07669@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261203T190000
 DTEND;TZID=Asia/Shanghai:20261210T210000
 SUMMARY:[校园活动] 码上辅导AI+编程学习赋能计划
@@ -353,7 +486,7 @@ LOCATION:南区活动中心W307及QQ群984158193
 END:VEVENT
 BEGIN:VEVENT
 UID:bd41825383d6b40b@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261203T190000
 DTEND;TZID=Asia/Shanghai:20261203T203000
 SUMMARY:[讲座报告] 公共艺术课堂第154课：舞蹈剧场《北斗》对谈分享会
@@ -361,8 +494,17 @@ DESCRIPTION:复旦大学团委学生艺术中心主办，导演耿子博携吴�
 LOCATION:复旦大学艺术馆中庭大台阶
 END:VEVENT
 BEGIN:VEVENT
+UID:b58e99dedc84e601@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:[讲座报告] 首届复旦能源材料前沿论坛
+DESCRIPTION:复旦大学智能材料与未来能源创新学院、化学系、先进材料实验室联合主办首届能源材料前沿论坛，赵东元院士等任会议主席，聚焦能源转换材料、高效存储材料与前沿器件技术，设圆桌讨论与最佳海报奖。\n要点：赵东元院士、周鸣飞教授、俞燕蕾教授共同担任会议主席；设未来催化技术、未来电池技术两场圆桌论坛；面向材料、化学学科学生及博后设最佳海报奖\n来源：复旦大学化学系\n原文：https://mp.weixin.qq.com/s?__biz=MzkyOTIyNTY2MA==&mid=2247495349&idx=1&sn=00e0798d3bc95a1568afce887fdeddda&chksm=c30a2ac4fc78a3a917a5629e576e2f2494decc4335fb558b0c6522a6c6b99918628e642a46a5#rd
+LOCATION:江湾校区交叉1号楼A1001会议室
+END:VEVENT
+BEGIN:VEVENT
 UID:a072db41ce8c3c42@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[讲座报告] 航天科技集团微电子及元器件技术专业组2026学术年会
@@ -371,7 +513,7 @@ LOCATION:复旦大学张江校区（北区）一号科研楼
 END:VEVENT
 BEGIN:VEVENT
 UID:5d90fcf95cf62c36@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261204T133000
 SUMMARY:[讲座报告] FSL Seminar：连续博弈的纳什均衡报告
 DESCRIPTION:FudanLogic公众号发布FSL Seminar信息，由任晏黎报告“Nash equilibria of continuous games: a reverse-mathematical analysis”，探讨连续博弈纳什均衡的反数学分析。\n要点：报告人：任晏黎；时间地点：12月4日13:30，HGW2403\n来源：FudanLogic\n原文：https://mp.weixin.qq.com/s?__biz=MzU0Nzc5NDAzMg==&mid=2247485932&idx=1&sn=9ed79364e8227b771018a97b2e7f5d84&chksm=fac8083b9e10bb6212626cea48097101a03e7575c2144ee61c8c4c3dd0faa433dad21a162cfa#rd
@@ -379,7 +521,7 @@ LOCATION:HGW2403
 END:VEVENT
 BEGIN:VEVENT
 UID:93ac1d2ff797e8f4@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261204T140000
 DTEND;TZID=Asia/Shanghai:20261204T163000
 SUMMARY:[讲座报告] 全球史讲坛第二讲：世界历史知识的传播与接受
@@ -388,7 +530,7 @@ LOCATION:光华楼西主楼2001会议室
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6a8ea92fe42d29@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261204T140000
 DTEND;TZID=Asia/Shanghai:20261204T170000
 SUMMARY:[讲座报告] 现象学俱乐部：现象学在活生生的当下
@@ -396,8 +538,26 @@ DESCRIPTION:复旦哲学学院外国哲学教研室主办现象学俱乐部讲�
 LOCATION:光华楼西主楼2401
 END:VEVENT
 BEGIN:VEVENT
+UID:1719667bba449a29@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261204T153000
+DTEND;TZID=Asia/Shanghai:20261204T173000
+SUMMARY:[讲座报告] 程章灿讲座：说《二京》《三都》五经鼓吹
+DESCRIPTION:复旦大学中文系主办讲座，南京大学程章灿教授主讲，围绕孙绰对《二京》《三都》等五赋的评述，探讨赋学与经学关系及赋在东晋政治中的作用，戴燕教授主持。\n要点：主讲人：南京大学程章灿教授，主持人戴燕教授；12月4日15:30-17:30于光华西主楼1101室\n来源：复旦中文\n原文：https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535408&idx=1&sn=97abfc92ed3825446bf5b25c4401aa3c&chksm=ebf61986b0fdf881ecc0d4a124b23a78d9529d3f8aaf93ed231519f6a23ac6f36d0faab8f343#rd
+LOCATION:复旦大学光华西主楼1101室
+END:VEVENT
+BEGIN:VEVENT
+UID:97d2f696727a5210@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261204T183000
+DTEND;TZID=Asia/Shanghai:20261205T203000
+SUMMARY:[演出剧目] 希德书院《给阿嬷的情书》观影活动
+DESCRIPTION:希德书院经投票选定影片《给阿嬷的情书》，在南区30号楼600影音室放映两场，需填写问卷报名，名额有限先到先得。\n要点：讲述跨越半世纪信义与守护的温情影片；12月4日、5日18:30-20:30两场放映\n来源：复旦大学希德书院\n原文：https://mp.weixin.qq.com/s?__biz=MjM5MDgxMDA4NA==&mid=2651914283&idx=1&sn=185e2cab8b4f227423d29c509fc6422c&chksm=bca80f38bf898330f820df241ce2a8aa40733647b97d3b62bfb9441ca967aefc840eeb64ed8f#rd
+LOCATION:南区30号楼600影音室
+END:VEVENT
+BEGIN:VEVENT
 UID:6e7facb369af1d5c@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[校园活动] 复旦大学管理学院2026校友返校日暨科创校友联合会主题活动日
@@ -406,7 +566,7 @@ LOCATION:复旦大学管理学院政立院区
 END:VEVENT
 BEGIN:VEVENT
 UID:a527e5ad0e944b4f@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[校园活动] Cadence使用教程与运放设计讲解
@@ -414,8 +574,26 @@ DESCRIPTION:杨德志主讲集成电路EDA工具应用与模拟电路设计，�
 LOCATION:H6107
 END:VEVENT
 BEGIN:VEVENT
+UID:53a406ead771c8bc@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T082000
+DTEND;TZID=Asia/Shanghai:20261205T103000
+SUMMARY:[讲座报告] 文博系第七届本科生学术论坛
+DESCRIPTION:复旦大学文物与博物馆学系举办第七届本科生学术论坛，五位本科生汇报仰韶人骨、古代墓室、书画真伪等研究成果，由多位教授评议交流，欢迎师生前往博物馆颖琴厅参加。\n要点：五位本科生学术报告，秦小丽、郑建明等教授评议；时间地点：12月5日8:20-10:30，复旦大学博物馆蔡冠深人文馆一楼颖琴厅\n来源：复旦文博FDCHM\n原文：https://mp.weixin.qq.com/s?__biz=MzI5NDczMTExOA==&mid=2247500370&idx=1&sn=26d1020efb7a9ae16e0117b6cd3ecf1c&chksm=edc8ea0dae718690f5700873bbea77683eac08915e6d8775403dff469a03d301973a58698dac#rd
+LOCATION:复旦大学博物馆300号蔡冠深人文馆一楼颖琴厅
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ffba77da62358a@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T083000
+DTEND;TZID=Asia/Shanghai:20261205T180000
+SUMMARY:[校园活动] 2026复旦管院校友返校日暨科创校友联合会主题活动日
+DESCRIPTION:复旦管院在政立院区举办年度校友返校日，设主论坛、五大科创主题论坛及机器人舞台剧《巨物之城》，校友与外部嘉宾可扫码报名参与。\n要点：主论坛含年度校友颁奖典礼与圆桌对话；具身智能、AI、生命科学、商业航天、创投五大分论坛；8:30签到可领限定文创绒布袋\n来源：复旦管院\n原文：https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650641207&idx=1&sn=47255f81fcf3ef6b5614a167946440f2&chksm=bfb4ec9f3b8d20ce2a66c2b44efb328c4a64d194701f868c0a7dfe62142c92a198964991f075#rd
+LOCATION:复旦管院政立院区（杨浦区政立路558号）
+END:VEVENT
+BEGIN:VEVENT
 UID:4bf02e9149829c36@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261205T083000
 DTEND;TZID=Asia/Shanghai:20261205T170000
 SUMMARY:[校园活动] 复旦管院2026校友返校日暨政立漫游打卡
@@ -424,7 +602,7 @@ LOCATION:政立院区（杨浦区政立路558号）
 END:VEVENT
 BEGIN:VEVENT
 UID:fe8520897da9d6d2@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261205T083000
 DTEND;TZID=Asia/Shanghai:20261205T173000
 SUMMARY:[校园活动] 复旦大学管理学院2026校友返校日
@@ -433,7 +611,7 @@ LOCATION:复旦大学管理学院政立院区
 END:VEVENT
 BEGIN:VEVENT
 UID:e9c53c13d6bfa186@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261205T100000
 DTEND;TZID=Asia/Shanghai:20261205T113000
 SUMMARY:[讲座报告] 数学建模竞赛经验分享会
@@ -441,8 +619,17 @@ DESCRIPTION:孙梓奕、崔一嵩两位嘉宾聚焦高教社杯数学建模竞�
 LOCATION:H6312
 END:VEVENT
 BEGIN:VEVENT
+UID:a4cd9461a938c9de@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T130000
+DTEND;TZID=Asia/Shanghai:20261205T174000
+SUMMARY:[讲座报告] 江湾刑事法博士论坛：AI时代刑事法的挑战与应对
+DESCRIPTION:复旦大学法学院举办江湾刑事法博士论坛，聚焦人工智能时代刑事法面临的挑战与应对，博士生与学者共同研讨，师生可前往旁听。\n要点：主题：AI时代刑事法挑战与应对；12月5日13:00-17:40法学楼202会议室\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:江湾校区法学楼202会议室
+END:VEVENT
+BEGIN:VEVENT
 UID:38e53160251a50b4@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261205T133000
 DTEND;TZID=Asia/Shanghai:20261205T150000
 SUMMARY:[讲座报告] 胡敕瑞讲座：“与其”及其相关标记的语义底色
@@ -450,8 +637,52 @@ DESCRIPTION:复旦大学出土文献与古文字研究中心主办，北京大�
 LOCATION:复旦大学光华楼西主楼2701
 END:VEVENT
 BEGIN:VEVENT
+UID:980facc0e3e984a2@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T140000
+DTEND;TZID=Asia/Shanghai:20261205T150000
+SUMMARY:[讲座报告] 程明明讲座：善终照护的期待
+DESCRIPTION:上海大学程明明教授结合安宁疗护研究，探讨中国安宁疗护的本土特色及对善终的期待，需扫码免费预约，限80人。\n要点：主讲人程明明（上海大学社会学院教授）；12月5日14:00-15:00，限80人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ad5dac0f4dc28d@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T150000
+DTEND;TZID=Asia/Shanghai:20261205T160000
+SUMMARY:[讲座报告] 宋敏讲座：我在瑞士做安乐死调研
+DESCRIPTION:死亡研究学者宋敏分享两次赴瑞士协助死亡调研的成果，包括立法、准入条件、实施流程及对中国的启发，需扫码免费预约，限80人。\n要点：主讲人宋敏（死亡研究学者）；12月5日15:00-16:00，限80人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
+UID:ca63e8284a05724f@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T153000
+DTEND;TZID=Asia/Shanghai:20261205T173000
+SUMMARY:[演出剧目] 机器人舞台剧《巨物之城》演出
+DESCRIPTION:校友返校日期间在政立院区C楼剧院1F上演机器人舞台剧《巨物之城》，以科技与艺术跨界呈现，随返校日活动一同参与。\n要点：科技与艺术碰撞的机器人舞台剧；12月5日15:30-17:30于C楼剧院1F\n来源：复旦管院\n原文：https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650641207&idx=1&sn=47255f81fcf3ef6b5614a167946440f2&chksm=bfb4ec9f3b8d20ce2a66c2b44efb328c4a64d194701f868c0a7dfe62142c92a198964991f075#rd
+LOCATION:政立院区C楼剧院1F
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b40777ca5f072@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T180000
+DTEND;TZID=Asia/Shanghai:20261205T193000
+SUMMARY:[校园活动] 先材学术咖啡屋：科研间歇与手作交流
+DESCRIPTION:复旦先材人举办学术咖啡屋活动，在科研间歇开展手作交流，为师生提供轻松交流与动手体验的机会。\n要点：科研间歇与手作交流结合；12月5日18:00-19:30先材楼620室\n来源：复旦江湾\n原文：https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521491&idx=1&sn=5fac5a989f1178b911ff53c47fd84f45&chksm=c2d227e1b309a85b293e3b8793c7431b5bdb2adfc8ad31b91767e521902080b86cf1258789a0#rd
+LOCATION:江湾校区先材楼620室
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ee18326f9d17c0@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261205T193000
+SUMMARY:[讲座报告] 第60期沿海地区选调生校友沙龙
+DESCRIPTION:复旦大学基层就业服务协会举办第60期校友沙龙，邀请韦李宏、邢锦、周泽楚三位选调生校友分享沿海地区选调备考经验、招录政策与基层岗位成长体会，线上腾讯会议举行，需提前扫码报名。\n要点：嘉宾：韦李宏、邢锦、周泽楚三位选调生校友；12月5日19:30线上腾讯会议，报名截止12月4日22:00；全程禁止录音录像\n来源：复旦基层就业\n原文：https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562845&idx=1&sn=5a39b6509d239e82cce4994a2c91460f&chksm=f8d782feac4a8e6a69bad30aed8440f021006771eb918f3ddc0734ef63eba91f952392c0e9b2#rd
+LOCATION:线上腾讯会议
+END:VEVENT
+BEGIN:VEVENT
 UID:45d92793d1b8eb5a@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[招新招募] 生命科学学院实验平台主管招聘
@@ -460,15 +691,60 @@ LOCATION:线上（复旦大学人才招聘系统）
 END:VEVENT
 BEGIN:VEVENT
 UID:77e7b8f2bc97cd03@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[校园活动] 人工智能模型本地部署实操分享
 DESCRIPTION:梁博文主讲人工智能模型工程落地，结合实操案例讲解模型本地部署的关键流程与优化策略，帮助同学掌握部署方法、提升AI应用实践能力。\n要点：主讲人梁博文；12月6日，具体地点以后续通知为准\n来源：复旦芯青年\n原文：https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247508982&idx=1&sn=c4c60d2e756d92a1f2263205e5e87d05&chksm=ea6ef8089ef122e6c8ae3f590bc3f1947c5210dccb402cb7b03eb14ab29bbdf72e19ba3eba02#rd
 END:VEVENT
 BEGIN:VEVENT
+UID:4e14d4c02b64c60a@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261206T100000
+DTEND;TZID=Asia/Shanghai:20261206T120000
+SUMMARY:[校园活动] 宋敏生命终章工作坊
+DESCRIPTION:宋敏带领生命终章工作坊，通过生命桌游卡牌、纽扣游戏、To-do List、墓志铭四项练习引导参与者回望人生、思考生命意义，需扫码预约，限26人。\n要点：带领人宋敏，已带领工作坊超60场；12月6日10:00-12:00，限26人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
+UID:4e48b81d29b933e5@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261206T130000
+DTEND;TZID=Asia/Shanghai:20261206T170000
+SUMMARY:[校园活动] 腾飞趣玩·绘趣成饰热缩片手作
+DESCRIPTION:腾飞书院自管会举办“绘趣成饰”热缩片手作活动，提供热缩片与全套绘画工具并有工作人员全程指导，零基础也能把校园风景画成钥匙扣或挂件带走，需通过智慧书院小程序报名，名额有限。\n要点：零基础友好，现场提供材料与指导；12月6日13:00-17:00于南区15号楼茶室；智慧书院小程序报名，先到先得\n来源：复旦大学腾飞书院\n原文：https://mp.weixin.qq.com/s?__biz=MjM5NzAzODg3MA==&mid=2651376303&idx=1&sn=3f3cf0c81ddafeef913fb3615e4bb9ca&chksm=bc89b6314712d38e52fa7175bd6bef912a16748bf1ff221b6c49795372bdfd0e625e0ff85c3e#rd
+LOCATION:南区15号楼茶室
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0a9135dd3e59c2@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261206T140000
+DTEND;TZID=Asia/Shanghai:20261206T144500
+SUMMARY:[讲座报告] 庄孔韶讲座：视觉的灵魂之旅
+DESCRIPTION:复旦大学庄孔韶教授从绘画人类学视角探讨可见性与不可见性，阐释隐秀与互趣学术思想及生死情怀的意义追寻，需扫码免费预约，限80人。\n要点：主讲人庄孔韶（复旦大学人类学首席专家）；12月6日14:00-14:45，限80人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
+UID:51a8620475f7181a@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261206T144500
+DTEND;TZID=Asia/Shanghai:20261206T153000
+SUMMARY:[讲座报告] 景军讲座：中国人的死亡叙事
+DESCRIPTION:清华大学景军教授分享中国人死亡叙事研究成果，涉及家庭制度、养老危机、尊严死与反向关怀等议题，需扫码免费预约，限80人。\n要点：主讲人景军（清华大学社会学系教授）；12月6日14:45-15:30，限80人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
+UID:b0f3671eb9e3fb44@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261206T153000
+DTEND;TZID=Asia/Shanghai:20261206T161500
+SUMMARY:[校园活动] 将死亡带回生活上海站闭幕特别活动
+DESCRIPTION:《将死亡带回生活》上海站闭幕特别活动，邀请策展团队、艺术家、讲者与观众再聚，分享展览期间的温暖故事，需扫码免费预约，限80人。\n要点：闭幕特别策划“我们再聊一会儿”；12月6日15:30-16:15，限80人扫码预约\n来源：复旦人类学\n原文：https://mp.weixin.qq.com/s?__biz=MzA4MzA0MTYyMA==&mid=2651081815&idx=1&sn=ec02f0f3fa8accbb2a5256da28a7c507&chksm=853f53d73282b73432f2705782b041e1b7b0fd325296785f279a57a39f807134b15705f1abf9#rd
+LOCATION:上海多伦现代美术馆四层学术报告厅
+END:VEVENT
+BEGIN:VEVENT
 UID:f9ff0fa123be930d@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261206T190000
 DTEND;TZID=Asia/Shanghai:20261206T203000
 SUMMARY:[讲座报告] 大学生创新创业训练计划经验分享会
@@ -476,8 +752,53 @@ DESCRIPTION:赵北辰、周明杰两位嘉宾介绍大创项目全流程经验�
 LOCATION:H6212
 END:VEVENT
 BEGIN:VEVENT
+UID:7e1b6bec0425520d@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261207T103000
+DTEND;TZID=Asia/Shanghai:20261207T120000
+SUMMARY:[校园活动] 走进字节跳动企业参访与校招分享
+DESCRIPTION:字节跳动举办企业参访活动，包含展厅参观、校招分享和Q&A交流，帮助同学了解互联网科技行业与职业发展路径，需报名参加，名额有限。\n要点：展厅参观+校招分享+Q&A交流；12月7日10:30-12:00于杨浦滨江中心，自行前往\n来源：史迹 FudanCHT\n原文：https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534564&idx=1&sn=ddd9a51ccd26ee92beac5f1402189afc&chksm=fdffb20572b914f1dd260cd733671d6408b13d9b0b02f5406635b7f1d59f59a1474a756fd350#rd
+LOCATION:抖音集团上海滨江中心（杨浦区天章路168号）
+END:VEVENT
+BEGIN:VEVENT
+UID:7f88d3b336d20d74@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261207T183000
+DTEND;TZID=Asia/Shanghai:20261207T200000
+SUMMARY:[讲座报告] 云栖对话：AI教师与大学教育走向
+DESCRIPTION:相辉学堂与未来学习中心智慧书房主办“云栖对话”，邀请大数据学院陈思明、历史学系朱联璧、中文系叶婧婷三位学者，围绕“教师被炼化成Skills”探讨AI参与教学的双重效应与大学教育不可替代的价值，可报名并提前提交提问。\n要点：嘉宾：陈思明、朱联璧、叶婧婷，主持范俊翔；12月7日18:30—20:00于元·创中心303未来学习中心；报名时可提交向嘉宾的提问\n来源：复旦大学教务处\n原文：https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247551652&idx=1&sn=7ece3c9e71f1ae59a0c0a5b556720293&chksm=ea56906ec4bfd48faec0c902f427bda24f568663384b23534c1156f56f42e72f66b2dfa258f9#rd
+LOCATION:元·创中心303 未来学习中心
+END:VEVENT
+BEGIN:VEVENT
+UID:07da9af1f3f65bf4@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261207T183000
+DTEND;TZID=Asia/Shanghai:20261207T200000
+SUMMARY:[讲座报告] 云栖对话：AI时代大学教育价值对谈
+DESCRIPTION:相辉学堂与未来学习中心智慧书房主办云栖对话，邀请大数据学院陈思明、历史学系朱联璧、中文系叶婧婷三位学者，围绕“可炼化的skills与不可下载的大学”探讨AI参与教学的双重效应与本科教学变革方向，可报名并提前提交问题。\n要点：嘉宾：陈思明、朱联璧、叶婧婷，主持范俊翔；12月7日18:30—20:00于元·创中心303未来学习中心；报名时可提交向嘉宾的提问\n来源：复旦FDUROP\n原文：https://mp.weixin.qq.com/s?__biz=MzAwMTIwNDg3Ng==&mid=2650597202&idx=1&sn=0dc38e38039b44ddc09438c54849b047&chksm=835d5d450c2e615c195bb4af71804e4c224c8d4a7bc8dfe9d0b37affc70a069b2ea1b0b23a06#rd
+LOCATION:元·创中心303 未来学习中心
+END:VEVENT
+BEGIN:VEVENT
+UID:d90ea22d819e7cc1@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261208T140000
+DTEND;TZID=Asia/Shanghai:20261208T160000
+SUMMARY:[讲座报告] 腾飞书院科创沙龙：探索科研方向
+DESCRIPTION:腾飞书院自管会学生拓展部邀请四位深耕科研的导师，从真实经历出发分享本科生科研入门经验与选题准备，并设问答环节，帮助大一学生迈出科创第一步。\n要点：嘉宾：邱堃、张续猛、范佳媛、朱山风；12月8日14:00-16:00，邯郸校区H6201，限60人\n来源：复旦学生发展中心\n原文：https://mp.weixin.qq.com/s?__biz=MzU0MzQ1NTM3MQ==&mid=2247506316&idx=1&sn=c7e472b7c2f991fe0cf4d1f0dd9425f2&chksm=fafa96d4f165cdf6ec62f7cc0a12948160212e118d05e84d9f310272790fe06bccc0932ee2d6#rd
+LOCATION:复旦大学邯郸校区H6201
+END:VEVENT
+BEGIN:VEVENT
+UID:a49c38bc303225f3@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261209T183000
+DTEND;TZID=Asia/Shanghai:20261209T203000
+SUMMARY:[讲座报告] CIC职业嘉年华：AI转型中的FDE实践
+DESCRIPTION:复旦管院CDO联合MBA项目邀请珀莱雅集团首席数字官胡宁波校友及首席数字化顾问蒋逸明，围绕企业AI转型与FDE岗位实践展开分享，帮助商科学生理解AI时代用人变化并规划职业选择。\n要点：主讲人：珀莱雅CDO胡宁波、首席数字化顾问蒋逸明；12月9日18:30-20:30，政立院区A302，扫码报名\n来源：复旦管院职业发展中心CDO\n原文：https://mp.weixin.qq.com/s?__biz=MzkyNDUxMjYxMw==&mid=2247537490&idx=1&sn=6f3b2ec77aa8b0b96c151ff7acca50ea&chksm=c024264d5a5fa53f41bd77c2f681e7917f24f92faa0773dfb253b97a3dee8bd0e1cdcbbe8abe#rd
+LOCATION:复旦管院政立院区A302教室
+END:VEVENT
+BEGIN:VEVENT
 UID:d94901901acb5a02@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[报名截止] “智汇复旦”AI编程挑战赛作品提交
@@ -485,8 +806,35 @@ DESCRIPTION:参赛团队需在12月11日前提交作品说明、软件原型与�
 LOCATION:线上（网盘+问卷提交）
 END:VEVENT
 BEGIN:VEVENT
+UID:d7283af349f5d7b4@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[报名截止] 脑机接口论坛产研合作与成果展示征集
+DESCRIPTION:大会设科创成果展区与产研对接区，面向有成果展示、课题合作、联合研发、人才招聘需求的企业开放，扫码填写征集表即可参与。\n要点：搭建企业成果展示与产研对接平台；报名截止2026年12月6日24:00\n来源：复旦MBA项目\n原文：https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553032&idx=1&sn=91bca46c68acb496413f9198bf77b07d&chksm=beb9b96c5ad0eac19e90f2a6289aabd36635cf8d7ad44e9899570914ebafd9876dd831587ef6#rd
+LOCATION:复旦大学邯郸校区光华楼
+END:VEVENT
+BEGIN:VEVENT
+UID:86ee15c7a3998697@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[报名截止] 脑机接口论坛学术海报与口头汇报征集
+DESCRIPTION:论坛面向未正式发表的原创成果征集学术海报与口头汇报，覆盖电极材料、芯片算法、临床康复等五大赛道，设优秀海报奖与优秀学术奖，需扫码提交问卷。\n要点：设优秀海报奖6名及优秀学术奖（最高1000元）；投稿截止2026年11月30日24:00，12月5日前通知\n来源：复旦MBA项目\n原文：https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553032&idx=1&sn=91bca46c68acb496413f9198bf77b07d&chksm=beb9b96c5ad0eac19e90f2a6289aabd36635cf8d7ad44e9899570914ebafd9876dd831587ef6#rd
+LOCATION:线上投稿，光华楼东辅楼202展示
+END:VEVENT
+BEGIN:VEVENT
+UID:35720d65628808bd@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[讲座报告] 科创先锋论坛：脑机接口科技与产业融合路径
+DESCRIPTION:复旦大学类脑智能科学与技术研究院与管理学院联合主办论坛，邀请学者、临床专家、产业与投资界代表共话脑机接口未来，设学术海报、科创成果展与产研对接四大展区。\n要点：王守岩、倪广健等多位专家嘉宾出席；12月12日于光华楼举行，需12月10日前报名\n来源：复旦MBA项目\n原文：https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553032&idx=1&sn=91bca46c68acb496413f9198bf77b07d&chksm=beb9b96c5ad0eac19e90f2a6289aabd36635cf8d7ad44e9899570914ebafd9876dd831587ef6#rd
+LOCATION:复旦大学邯郸校区光华楼
+END:VEVENT
+BEGIN:VEVENT
 UID:62ee0f19213debfb@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261212T090000
 DTEND;TZID=Asia/Shanghai:20261212T172000
 SUMMARY:[讲座报告] 脑机接口科创先锋论坛：科技与产业融合路径
@@ -495,7 +843,7 @@ LOCATION:复旦大学邯郸校区光华楼
 END:VEVENT
 BEGIN:VEVENT
 UID:729499eff9482f26@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261212T140000
 DTEND;TZID=Asia/Shanghai:20261212T153000
 SUMMARY:[校园活动] 复旦国金EMF北京招生宣讲会
@@ -504,7 +852,7 @@ LOCATION:北京市海淀区（具体地址报名成功后通知）
 END:VEVENT
 BEGIN:VEVENT
 UID:5eea5ab5b9477170@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[招新招募] 临床科学研究院生物样本库岗位招聘
@@ -512,8 +860,17 @@ DESCRIPTION:复旦大学临床科学研究院招聘工程实验人员1名，负�
 LOCATION:线上（复旦大学人才招聘系统）
 END:VEVENT
 BEGIN:VEVENT
+UID:1a4c36052db3ea70@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;TZID=Asia/Shanghai:20261213T133000
+DTEND;TZID=Asia/Shanghai:20261213T160000
+SUMMARY:[讲座报告] 复旦金融MBA圆桌会：AI时代品牌营销
+DESCRIPTION:复旦在职金融MBA携手富邦华一银行外滩支行举办圆桌会，特邀许焕章拆解AI浪潮下品牌营销的变与不变，含培养体系介绍与现场互动。\n要点：嘉宾许焕章，复旦金融科技研究中心高级咨询委员；12月13日13:30-16:00于富邦华一银行外滩支行，需点击报名\n来源：复旦大学国际金融学院\n原文：https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707031&idx=1&sn=d97ae25a5a6185efe728e3fc615bb766&chksm=eb6a0960ce1f50e3bc64660530d2860ac021a92bc073d745a247240da042d03399f1fe6da831#rd
+LOCATION:富邦华一银行外滩支行（中山东一路1号）
+END:VEVENT
+BEGIN:VEVENT
 UID:3f99538f220f5181@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261221
 SUMMARY:[报名截止] 纸浆补书与写印材料研究培训班招生
@@ -522,7 +879,7 @@ LOCATION:复旦大学江湾校区李兆基图书馆
 END:VEVENT
 BEGIN:VEVENT
 UID:5c09bd594ab3ccfc@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[校园活动] “智汇复旦”AI编程挑战赛线下路演与颁奖
@@ -530,7 +887,7 @@ DESCRIPTION:挑战赛收官环节，举办优秀作品路演、现场互动体�
 END:VEVENT
 BEGIN:VEVENT
 UID:109d3671304188e0@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270104
 SUMMARY:[演出剧目] 音乐剧《梦断花都》上海站演出及学生票
@@ -538,16 +895,34 @@ DESCRIPTION:百老汇音乐剧《梦断花都》（红磨坊）在上海前滩31
 LOCATION:交通银行前滩31演艺中心·大剧场
 END:VEVENT
 BEGIN:VEVENT
+UID:9b531c7983b29e4c@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[讲座报告] 第八届整合心理学论坛
+DESCRIPTION:复旦大学社会发展与公共政策学院与心理研究中心主办第八届整合心理学论坛，以“和合健康·创生成长”为主旨，汇聚心理学、医学、中医学等领域专家探讨长寿时代健康议题，需扫码报名并经审核参会。\n要点：主旨：和合健康·创生成长，设三大板块十大议题；时间地点：2026年12月19日全天，复旦大学；公益免费需扫码报名审核\n来源：复旦大学心理研究中心\n原文：https://mp.weixin.qq.com/s?__biz=MzkyNTYyOTQ0NQ==&mid=2247485946&idx=1&sn=f6fde8f5a60d780f70b4a1238c5ecaee&chksm=c096e39cd6369ec04f875efc3e52e8e3076947bd79296ea45962e0f2835fe5186126c416babb#rd
+LOCATION:复旦大学
+END:VEVENT
+BEGIN:VEVENT
 UID:2d981e426389468b@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;TZID=Asia/Shanghai:20261219T090000
 SUMMARY:[校园活动] 登协卖柴岙重装徒步露营（12.19-20）
 DESCRIPTION:复旦大学登山探险协会组织12月19日至20日浙江卖柴岙重装徒步露营，全程约11公里、爬升400余米，赏水杉林秋色，费用300元/人，适合有徒步经验的重装新手。\n要点：12.19-20两天重装徒步露营；水杉林扎营，费用300元/人\n来源：复旦大学登山探险协会\n原文：https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506655&idx=1&sn=c1059cac5b83b00d4f1bf2117d4d32e1&chksm=cf496c148051e9b832710ab62350eb29721f5c8873a40c81afe669fedc50d21d5e0c3a7dee92#rd
 LOCATION:浙江省宁波市海曙区卖柴岙水库
 END:VEVENT
 BEGIN:VEVENT
+UID:a30deac8299d61b8@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[招新招募] 华为练秋湖研发中心参访招募
+DESCRIPTION:学院组织参访华为练秋湖研发中心，实地了解研发环境与创新文化，拓展产业视野，需扫码填写问卷报名，名额有限。\n要点：走进华为练秋湖研发中心了解研发环境；12月22日下午，以研究生为主优先2028届\n来源：复旦芯青年\n原文：https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247508996&idx=1&sn=b16c055b32697e5588dd0996538d3a63&chksm=eacddb2e0c08e460349b404b5427d75833a73c698289fc0f120fbcd2345a98bb3138f773fe43#rd
+LOCATION:华为练秋湖研发中心（青浦区金泽镇西岑社区）
+END:VEVENT
+BEGIN:VEVENT
 UID:0d4cb37f921c9619@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[校园活动] 广东选调生笔试
@@ -555,8 +930,16 @@ DESCRIPTION:广东省2027年度选调生笔试于12月27日在北京、广州、
 LOCATION:北京/广州/深圳考点
 END:VEVENT
 BEGIN:VEVENT
+UID:dc0fbfdd07c6cfb3@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[报名截止] AI冬令营早鸟优惠报名截止
+DESCRIPTION:复旦大学AI+新工科冬令营设早鸟优惠价4500元/人，需在2026年12月31日24:00前完成报名并缴费方可享受，标准学费为4800元/人。\n要点：早鸟价4500元/人，标准价4800元/人；截止时间：2026年12月31日24:00前报名并缴费\n来源：复旦终身教育学院\n原文：https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkyOA==&mid=2247488214&idx=1&sn=05d7c889bd0e2dbd55ed02425181e2a9&chksm=fd73c292103dbd6311a21b4d624d4a55d17efaf725ba38848fef33fc72faec024943e81c19e1#rd
+END:VEVENT
+BEGIN:VEVENT
 UID:e34a0efab6de44dd@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270126
 SUMMARY:[招新招募] 烛心社2027年寒假云南陇把支教招募
@@ -565,7 +948,7 @@ LOCATION:云南省德宏州陇川县陇把镇中心小学
 END:VEVENT
 BEGIN:VEVENT
 UID:bf010fd15574aa48@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:[校园活动] 2027年寒假复旦文学素养研学营
@@ -573,8 +956,17 @@ DESCRIPTION:复旦中文系主办面向全国高中生的文学素养研学营�
 LOCATION:复旦大学邯郸校区
 END:VEVENT
 BEGIN:VEVENT
+UID:b1f97e63bbd6f5fa@fdueverything
+DTSTAMP:20261201T120402Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:[报名截止] 复旦AI+新工科高中生冬令营报名
+DESCRIPTION:复旦大学终身教育学院举办2027全国高中生AI+新工科冬令营，含名师讲座、实验室探秘与科研实践，面向初三及以上学生，报名截止2027年1月24日24:00。\n要点：活动时间：2027年1月28日-31日，邯郸校区；报名截止：2027年1月24日24:00，满20人开班\n来源：复旦终身教育学院\n原文：https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkyOA==&mid=2247488214&idx=1&sn=05d7c889bd0e2dbd55ed02425181e2a9&chksm=fd73c292103dbd6311a21b4d624d4a55d17efaf725ba38848fef33fc72faec024943e81c19e1#rd
+LOCATION:邯郸校区
+END:VEVENT
+BEGIN:VEVENT
 UID:22c5f9caa8a8415a@fdueverything
-DTSTAMP:20261129T141252Z
+DTSTAMP:20261201T120402Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:[校园活动] 复旦AI+新工科高中生冬令营报名
