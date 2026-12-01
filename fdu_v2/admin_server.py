@@ -50,6 +50,7 @@ from fdu_v2.db import (
     update_settings,
 )
 from fdu_v2.exporter import export_static_site
+from fdu_v2.git_publisher import get_pages_status, publish_to_github
 from fdu_v2.llm_summarizer import (
     check_llm_status,
     extract_events_from_articles,
@@ -165,12 +166,19 @@ def _run_pipeline_worker(
         _set_job(stage="publishing", message="正在导出静态契约 site/data/events.json 与 fdu.ics...")
         exp = export_static_site(min_date=start_date)
 
+        git_res = None
+        if get_settings().get("auto_push_github", True):
+            _set_job(stage="pushing", message="正在自动推送 site/data/* 至 GitHub 并更新线上站点...")
+            git_res = publish_to_github(progress_cb=lambda m: _set_job(stage="pushing", message=m))
+
         summary_msg = (
             f"完成：扫描 {crawl_res['accounts_done']}/{crawl_res['accounts_total']} 号"
             f"（指纹跳过未更新 {crawl_res['accounts_unchanged']} 号），"
             f"新推文 {crawl_res['articles_new']} 篇，新增事件 {llm_res['events_added']} 条，"
             f"已发布 {exp['events_count']} 条至静态看板"
         )
+        if git_res is not None:
+            summary_msg += f" | {git_res.get('message', '')}"
         if crawl_res.get("stopped_reason"):
             summary_msg = f"采集提前中止（{crawl_res['stopped_reason']}）| " + summary_msg
 
@@ -184,7 +192,12 @@ def _run_pipeline_worker(
             events_added=llm_res["events_added"],
             finished=True,
         )
-        _set_job(running=False, stage="done", message=summary_msg, result={"crawl": crawl_res, "llm": {k: v for k, v in llm_res.items() if k != "digest"}})
+        _set_job(
+            running=False,
+            stage="done",
+            message=summary_msg,
+            result={"crawl": crawl_res, "llm": {k: v for k, v in llm_res.items() if k != "digest"}, "github": git_res},
+        )
     except Exception as e:
         err = f"任务异常: {e}"
         update_crawl_run(run_id, status="failed", message=err, finished=True)
@@ -243,6 +256,7 @@ def api_overview():
             "job": dict(_JOB_STATE),
             "runs": list_crawl_runs(10),
             "windows_task": get_windows_task_status(),
+            "pages_status": get_pages_status(),
             "event_types": EVENT_TYPES,
             "categories": list(CATEGORY_COLORS.keys()),
             "site_url": f"http://{SITE_HOST}:{SITE_PORT}",
@@ -345,7 +359,14 @@ def api_publish():
     if body.get("rebuild_digest"):
         generate_digest()
     info = export_static_site()
-    return jsonify({"ok": True, "message": f"已发布 {info['events_count']} 条事件至静态看板 site/data/events.json", **info})
+    should_push = body.get("push_github")
+    if should_push is None:
+        should_push = bool(get_settings().get("auto_push_github", True))
+    git_res = publish_to_github() if should_push else None
+    msg = f"已发布 {info['events_count']} 条事件至静态看板 site/data/events.json"
+    if git_res is not None:
+        msg += f" · {git_res.get('message', '')}"
+    return jsonify({"ok": True if (git_res is None or git_res.get("ok")) else False, "message": msg, "github": git_res, **info})
 
 
 # ── 公众号 CRUD ──

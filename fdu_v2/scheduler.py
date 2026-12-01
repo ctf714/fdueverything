@@ -16,10 +16,12 @@ import time
 from datetime import datetime
 from typing import Any, Callable, Dict
 
-from fdu_v2.config import ROOT_DIR
+from fdu_v2.config import DATA_DIR, ROOT_DIR
 from fdu_v2.db import get_settings
 
 WINDOWS_TASK_NAME = "FDU_Everything_v2_DailySync"
+DAILY_RUNNER_BAT = os.path.join(DATA_DIR, "run_daily_sync.bat")
+DAILY_SYNC_LOG = os.path.join(DATA_DIR, "daily_sync.log")
 _SCHEDULER_STARTED = False
 _LAST_TRIGGERED_DATE = ""
 
@@ -82,15 +84,36 @@ def get_windows_task_status() -> Dict[str, Any]:
         return {"supported": True, "installed": False, "error": str(e)}
 
 
+def _write_daily_runner_bat() -> str:
+    """生成无人值守批处理脚本（置于 gitignored 的 data/ 目录），统一记录日志并执行采集+自动推送"""
+    os.makedirs(DATA_DIR, exist_ok=True)
+    cli_path = os.path.join(ROOT_DIR, "cli.py")
+    py_exe = sys.executable
+    lines = [
+        "@echo off",
+        "chcp 65001 >nul",
+        f'cd /d "{ROOT_DIR}"',
+        "set HTTP_PROXY=",
+        "set HTTPS_PROXY=",
+        "set ALL_PROXY=",
+        f'echo ================================================== >> "{DAILY_SYNC_LOG}"',
+        f'echo [%date% %time%] FDU Everything daily sync start >> "{DAILY_SYNC_LOG}"',
+        f'"{py_exe}" "{cli_path}" daily >> "{DAILY_SYNC_LOG}" 2>&1',
+        f'echo [%date% %time%] FDU Everything daily sync exit=%errorlevel% >> "{DAILY_SYNC_LOG}"',
+        "",
+    ]
+    with open(DAILY_RUNNER_BAT, "w", encoding="utf-8", newline="\r\n") as f:
+        f.write("\n".join(lines))
+    return DAILY_RUNNER_BAT
+
+
 def install_windows_task(time_hhmm: str) -> Dict[str, Any]:
-    """注册或更新 Windows 每日定时任务（静默运行 python cli.py daily）"""
+    """注册或更新 Windows 每日定时任务（静默运行采集 -> AI总结 -> 导出 -> 自动推送 GitHub & 更新 Pages）"""
     if sys.platform != "win32":
         return {"ok": False, "message": "仅支持 Windows 任务计划程序"}
     hhmm = validate_hhmm(time_hhmm)
-    cli_path = os.path.join(ROOT_DIR, "cli.py")
-    py_exe = sys.executable
-    # 使用 cmd /c 切到项目目录执行，确保相对路径与 .env 正确加载
-    tr_cmd = f'cmd /c "cd /d {ROOT_DIR} && \"{py_exe}\" \"{cli_path}\" daily"'
+    bat_path = _write_daily_runner_bat()
+    tr_cmd = f'cmd /c "{bat_path}"'
     try:
         r = subprocess.run(
             [
@@ -105,7 +128,12 @@ def install_windows_task(time_hhmm: str) -> Dict[str, Any]:
             timeout=15,
         )
         if r.returncode == 0:
-            return {"ok": True, "message": f"已注册 Windows 每日定时任务（每天 {hhmm} 自动增量采集并更新静态看板）"}
+            return {
+                "ok": True,
+                "message": f"已注册 Windows 每日定时任务（每天 {hhmm} 自动增量采集、更新静态看板并推送 GitHub）",
+                "runner_bat": bat_path,
+                "log_path": DAILY_SYNC_LOG,
+            }
         return {"ok": False, "message": f"注册失败: {(r.stderr or r.stdout).strip()}"}
     except Exception as e:
         return {"ok": False, "message": f"调用 schtasks 失败: {e}"}

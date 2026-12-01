@@ -294,7 +294,10 @@ def _launch_qr_login_worker(timeout_sec: int = 180) -> None:
             last_err = None
             for channel in ("msedge", "chrome", None):
                 try:
-                    kwargs: Dict[str, Any] = {"headless": False}
+                    kwargs: Dict[str, Any] = {
+                        "headless": False,
+                        "args": ["--no-proxy-server"],
+                    }
                     if channel:
                         kwargs["channel"] = channel
                     browser = p.chromium.launch(**kwargs)

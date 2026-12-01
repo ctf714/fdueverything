@@ -57,10 +57,13 @@
     $("setDelayMin").value = cfg.crawl_delay_min || 1.6;
     $("setDelayMax").value = cfg.crawl_delay_max || 3.0;
     $("setScheduleEnabled").checked = Boolean(cfg.schedule_enabled);
+    if ($("setAutoPushGithub")) $("setAutoPushGithub").checked = cfg.auto_push_github !== false;
 
     const wt = data.windows_task || {};
+    const pg = data.pages_status || {};
+    const modeLabel = pg.build_type === "workflow" ? "GitHub Actions 自动部署" : "gh-pages 分支同步";
     $("winTaskStatus").textContent = wt.installed
-      ? `✅ 已安装 Windows 定时任务（${wt.task_name}），每天 ${cfg.daily_schedule_time} 自动运行 cli.py daily`
+      ? `✅ 已安装 Windows 定时任务（${wt.task_name}），每天 ${cfg.daily_schedule_time} 自动采集并推送 GitHub（当前线上模式：${modeLabel}）`
       : "未注册 Windows 定时任务（可点击上方按钮一键安装，或使用内置定时开关）";
 
     // 填充认证状态
@@ -332,6 +335,7 @@
           crawl_delay_min: Number($("setDelayMin").value) || 1.6,
           crawl_delay_max: Number($("setDelayMax").value) || 3.0,
           schedule_enabled: $("setScheduleEnabled").checked,
+          auto_push_github: $("setAutoPushGithub") ? $("setAutoPushGithub").checked : true,
         }),
       });
       toast(ok ? "设置已保存" : (data.message || "保存失败"));

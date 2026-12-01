@@ -38,6 +38,7 @@ DEFAULT_SETTINGS = {
     "start_date": START_DATE,
     "daily_schedule_time": "21:00",
     "schedule_enabled": "false",
+    "auto_push_github": "true",
     "crawl_delay_min": "1.6",
     "crawl_delay_max": "3.0",
     "last_sync_at": "",

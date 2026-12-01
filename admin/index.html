@@ -85,10 +85,14 @@
             </div>
           </div>
           <div class="form-group">
-            <label>管理后台内置定时开关</label>
+            <label>自动化开关</label>
             <label class="switch-row">
               <input type="checkbox" id="setScheduleEnabled" />
-              <span>开启后本服务每天到点自动运行指纹增量采集并发布</span>
+              <span>管理后台常驻内置定时（每天到点自动运行增量采集）</span>
+            </label>
+            <label class="switch-row" style="margin-top:6px;">
+              <input type="checkbox" id="setAutoPushGithub" checked />
+              <span>采集发布后自动提交推送 GitHub 并更新线上 Pages 站点</span>
             </label>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
