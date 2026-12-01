@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-01 20:04:02",
+  "generated_at": "2026-12-01 21:08:56",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动密集，讲座报告与学术论坛占据主流，涵盖脑科学、集成电路、环境、法学、历史学等前沿领域；就业招募与报名截止类信息同样高频，新华社校招、广东选调生、医保缴费等时间节点临近。最值得关注的是12月1日多项活动集中截止或举办，以及12月4日广东选调生报名、12月10日新华社校招、12月11日医保缴费、12月14日兴青计划申报等截止日期。",
+    "overview": "近期复旦校园活动密集，学术讲座、就业招募与校园文化体验并行。AI与数字技术、医学与环境前沿、人文社科讲座构成高频主题，新华社、广东选调生等招聘及医保缴费进入关键期。最值得关注的时间节点：12月4日广东选调生报名截止、12月10日新华社校招截止、12月11日医保缴费截止、12月14日兴青计划申报截止。",
     "highlights": [
-      "12月1日当天活动丰富：马克思历史观、脑科学多光子成像、情感基础设施与平台监管、数字经济法治论坛、集成电路大赛经验分享、图书馆AI文献获取培训、星空讲坛短视频注意力等讲座集中举行，另有管院社会实践沙龙、布艺画非遗体验、史哲明辨辩论赛等校园活动。",
-      "12月2日平台情报站聚焦核磁共振谱仪在主客体作用中的研究，需当日12:00前报名；复旦全球MBA吉隆坡大师课与招生说明会亦于同日举办。",
-      "就业与招募方面：新华社2027届校招（12月10日18:00截止）、广东选调生报名（12月4日16:00截止）、管理学院兴青计划立项申请（12月14日12:00截止）均在进行中，中国银联校招宣讲会已于12月1日在邯郸校区举行。",
-      "即将截止提醒：12月1日24:00返校宣讲报名截止；12月2日12:00核磁共振谱仪讲座报名截止；12月4日16:00广东选调生报名截止；12月10日18:00新华社校招报名截止；12月11日8:00上海市大学生医保缴费截止；12月14日12:00兴青计划申报截止。"
+      "12月1日当天讲座与活动集中爆发：马克思历史观、脑科学多光子成像、情感基础设施与平台监管、数字经济法治论坛、集成电路大赛经验分享、图书馆AI文献获取培训、星空讲坛短视频认知等十余场学术活动在邯郸、江湾校区同步举行。",
+      "就业与招募机会密集：新华社2027届校招（12月10日18:00截止）、广东省2027年度选调生（12月4日16:00截止）、中国银联校招宣讲会（12月1日）以及管理学院“兴青计划”社会实践立项（12月14日12:00截止）值得毕业生重点关注。",
+      "校园文化与体验活动丰富：第二届“史哲明辨”辩论赛、上海布艺画非遗手工坊、袖珍典籍特展、RoboMaster校内赛、金色江湾光影征集等，覆盖艺术、科技、公益与心理成长多个维度。",
+      "即将截止提醒：广东选调生报名12月4日16:00截止；新华社校招12月10日18:00截止；上海市大学生医保缴费12月11日8:00截止；管院“兴青计划”申报12月14日12:00截止。"
     ],
-    "generated_at": "2026-12-01 19:59:08"
+    "generated_at": "2026-12-01 21:08:56"
   },
   "event_types": {
     "lecture": {
@@ -1549,6 +1549,68 @@
       ]
     },
     {
+      "id": 113,
+      "title": "国联民生证券承销保荐专场宣讲会",
+      "event_type": "recruitment",
+      "summary": "国联民生证券承销保荐有限公司举办2026年秋季校园招聘专场宣讲会，介绍公司投行业务与招聘详情，助力毕业生了解岗位并投递。",
+      "highlights": [
+        "国联民生承销保荐专场",
+        "叶耀珍楼202晚场宣讲"
+      ],
+      "start_date": "2026-12-02",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "deadline": "",
+      "location": "叶耀珍楼202",
+      "campus": "邯郸",
+      "audience": "全校学生",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530788&idx=1&sn=f3a45eee4da055d01cfe9b0d9ed80829&chksm=c18acaa7554704cdfa66812126f7018e428625e2cb0c1120fe887e48946e9cf220c8bcff7001#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月2日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530788&idx=1&sn=f3a45eee4da055d01cfe9b0d9ed80829&chksm=c18acaa7554704cdfa66812126f7018e428625e2cb0c1120fe887e48946e9cf220c8bcff7001#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "郑州—上海生物医药产业链对接会",
+      "event_type": "activity_start",
+      "summary": "郑州市工信局与龙元天册联合主办，联动复旦虹桥全球校友科创中心，围绕高端医疗器械、IVD、创新药等开展两地企业供需对接与政企面对面洽谈，需提前反馈参会回执。",
+      "highlights": [
+        "四区市携产业资源现场精准对接",
+        "聚焦研发在沪、制造在豫协同闭环"
+      ],
+      "start_date": "2026-12-03",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-11-27",
+      "location": "复旦大学（虹桥）全球校友科创中心",
+      "campus": "校外",
+      "audience": "生物医药相关企业",
+      "source_name": "复旦大学虹桥全球校友科创中心",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzYzMTM1MTE4Mg==&mid=2247485606&idx=1&sn=1876898e1c4be448b85de46ce5e3b21d&chksm=f134a4a1d98b6d264a239e136f377e423fb57c0a368c0a360588560f39fa115c7f49f198de3f#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "复旦大学虹桥全球校友科创中心",
+          "category": "就业校友",
+          "title": "活动预告|  从实验到量产，12月3日郑州—上海生物医药产业链对接会邀您赴约",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzYzMTM1MTE4Mg==&mid=2247485606&idx=1&sn=1876898e1c4be448b85de46ce5e3b21d&chksm=f134a4a1d98b6d264a239e136f377e423fb57c0a368c0a360588560f39fa115c7f49f198de3f#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
       "id": 14,
       "title": "Verilog硬件描述语言入门课程",
       "event_type": "activity_start",
@@ -1981,6 +2043,37 @@
           "category": "书院",
           "title": "希·影丨《给阿嬷的情书》观影报名开启！",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDgxMDA4NA==&mid=2651914283&idx=1&sn=185e2cab8b4f227423d29c509fc6422c&chksm=bca80f38bf898330f820df241ce2a8aa40733647b97d3b62bfb9441ca967aefc840eeb64ed8f#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "王璞谈本雅明《拱廊街计划》讲座",
+      "event_type": "lecture",
+      "summary": "复旦大学艺术、哲学与科技人文系列讲座，布兰代斯大学王璞副教授主讲，围绕本雅明《拱廊街计划J卷波德莱尔》探讨“凝定的动乱”思想图象，孙斌主持、李双志等与谈。",
+      "highlights": [
+        "主讲人王璞，与谈人李双志、王凡柯",
+        "艺术馆中庭大台阶周五晚举行"
+      ],
+      "start_date": "2026-12-04",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "复旦大学艺术馆中庭大台阶",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学哲学学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597608&idx=1&sn=7dc88fdc3875bd627919aa6bf3677908&chksm=85870d50f7af73d31d5246b21ea63fdba8300d9fbe24ded6fe9efedbc98df2190de3801ea622#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "复旦大学哲学学院",
+          "category": "院系研究",
+          "title": "讲座预告｜王璞：凝定躁动：本雅明《拱廊街计划J卷波德莱尔》的思想现场",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597608&idx=1&sn=7dc88fdc3875bd627919aa6bf3677908&chksm=85870d50f7af73d31d5246b21ea63fdba8300d9fbe24ded6fe9efedbc98df2190de3801ea622#rd",
           "published_at": "2026-12-01"
         }
       ]
@@ -3040,6 +3133,37 @@
           "category": "学校部门",
           "title": "复旦人事近期招聘信息",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU1MTA2NTEwNg==&mid=2247491554&idx=1&sn=845e395516155fe9ff518020746bf08e&chksm=fa0b44957cffa2941b796127179f46af231c71c1e11d890309687eec8c781ef3e44cb7381315#rd",
+          "published_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "title": "第二届“信力量”羽毛球友谊赛",
+      "event_type": "sports",
+      "summary": "未来信息创新学院联合院工会、学生党总支及校友分会举办师生校友羽毛球团体赛，每队6-8人，小组循环加交叉淘汰决出前四名并颁发奖状奖品。",
+      "highlights": [
+        "师生、校友及共建单位组队参赛，每队6-8人",
+        "12月7日前通过“羽录”小程序报名，12月13日江湾体育馆开赛"
+      ],
+      "start_date": "2026-12-13",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "",
+      "deadline": "2026-12-07",
+      "location": "江湾校区体育馆三楼羽毛球馆",
+      "campus": "江湾",
+      "audience": "未来信息创新学院师生、校友及共建单位",
+      "source_name": "复旦信院人",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNTY3MDczMw==&mid=2247495895&idx=1&sn=216a3b51904e4648c93844247d3e1181&chksm=c08681c527c6e3de0e542852250b6fb206949b666a5f55e7509e0dae1c517e7fdd30af245a5d#rd",
+      "published_at": "2026-11-26",
+      "sources": [
+        {
+          "name": "复旦信院人",
+          "category": "综合其他",
+          "title": "复旦大学未来信息创新学院 第二届“信力量”羽毛球友谊赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTY3MDczMw==&mid=2247495895&idx=1&sn=216a3b51904e4648c93844247d3e1181&chksm=c08681c527c6e3de0e542852250b6fb206949b666a5f55e7509e0dae1c517e7fdd30af245a5d#rd",
           "published_at": "2026-11-26"
         }
       ]
