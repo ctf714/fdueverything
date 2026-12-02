@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-01 21:08:56",
+  "generated_at": "2026-12-02 21:09:48",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动密集，学术讲座、就业招募与校园文化体验并行。AI与数字技术、医学与环境前沿、人文社科讲座构成高频主题，新华社、广东选调生等招聘及医保缴费进入关键期。最值得关注的时间节点：12月4日广东选调生报名截止、12月10日新华社校招截止、12月11日医保缴费截止、12月14日兴青计划申报截止。",
+    "overview": "近期复旦校园活动密集，就业招募、学术讲座与校园文化并行。新华社校招、上海医保缴费、管理学院“兴青计划”等报名节点集中在12月10日至14日，广东选调生12月4日截止，需优先关注。学术方面能源材料论坛、航天微电子年会及多场人文讲座值得留意。",
     "highlights": [
-      "12月1日当天讲座与活动集中爆发：马克思历史观、脑科学多光子成像、情感基础设施与平台监管、数字经济法治论坛、集成电路大赛经验分享、图书馆AI文献获取培训、星空讲坛短视频认知等十余场学术活动在邯郸、江湾校区同步举行。",
-      "就业与招募机会密集：新华社2027届校招（12月10日18:00截止）、广东省2027年度选调生（12月4日16:00截止）、中国银联校招宣讲会（12月1日）以及管理学院“兴青计划”社会实践立项（12月14日12:00截止）值得毕业生重点关注。",
-      "校园文化与体验活动丰富：第二届“史哲明辨”辩论赛、上海布艺画非遗手工坊、袖珍典籍特展、RoboMaster校内赛、金色江湾光影征集等，覆盖艺术、科技、公益与心理成长多个维度。",
-      "即将截止提醒：广东选调生报名12月4日16:00截止；新华社校招12月10日18:00截止；上海市大学生医保缴费12月11日8:00截止；管院“兴青计划”申报12月14日12:00截止。"
+      "12月4日，首届复旦能源材料前沿论坛举行，赵东元院士等任会议主席，聚焦能源转换与高效存储材料；同日航天科技集团微电子及元器件技术专业组2026学术年会以“驭智创新，开放创芯”为主题在复旦召开。",
+      "12月3日，公共艺术课堂第154课舞蹈剧场《北斗》对谈分享会举行，导演耿子博携演员围绕星宿意象的身体转译与传统文化融合展开交流，可认证艺术实践学时。",
+      "12月3日，郑州—上海生物医药产业链对接会在复旦虹桥全球校友科创中心举办，围绕高端医疗器械、IVD、创新药开展两地企业供需对接与政企洽谈。",
+      "即将截止：广东2027年度选调生报名12月4日16:00截止；2027年度上海市大学生居民医保缴费12月11日8:00截止；新华社2027届校园招聘12月10日18:00截止；管理学院“兴青计划”立项申请12月14日12:00截止。"
     ],
-    "generated_at": "2026-12-01 21:08:56"
+    "generated_at": "2026-12-02 21:09:48"
   },
   "event_types": {
     "lecture": {
@@ -554,6 +554,37 @@
       ]
     },
     {
+      "id": 131,
+      "title": "本篮星途篮球赛",
+      "event_type": "sports",
+      "summary": "复旦团委校园文化中心举办本篮星途篮球赛，13:00开赛，现场可参与并有机会获得键盘周边奖品。",
+      "highlights": [
+        "篮球比赛，13:00开始",
+        "现场互动可赢键盘周边"
+      ],
+      "start_date": "2026-11-29",
+      "end_date": "",
+      "start_time": "13:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "全校师生",
+      "source_name": "复旦团委校园文化中心",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzY4NzE5MzIzMw==&mid=2247485197&idx=1&sn=4c82e1bd13e2b293cb5b48a695b0b760&chksm=f21a4f0a1eb1a84cc797aa406934dbf16dc699038c61398e0f12baae642cc042bef548f5e32f#rd",
+      "published_at": "2026-11-29",
+      "sources": [
+        {
+          "name": "复旦团委校园文化中心",
+          "category": "学校部门",
+          "title": "13：00本篮星途篮球赛！键盘周边等你来拿！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY4NzE5MzIzMw==&mid=2247485197&idx=1&sn=4c82e1bd13e2b293cb5b48a695b0b760&chksm=f21a4f0a1eb1a84cc797aa406934dbf16dc699038c61398e0f12baae642cc042bef548f5e32f#rd",
+          "published_at": "2026-11-29"
+        }
+      ]
+    },
+    {
       "id": 39,
       "title": "IM U沉浸式剧本体验：心灵棋局第6期",
       "event_type": "activity_start",
@@ -922,6 +953,68 @@
           "title": "信息速递丨学发君陪你过期末~第13—16周辅导项目安排请查收",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU0MzQ1NTM3MQ==&mid=2247506299&idx=1&sn=6369d8e239a03a020ffa630a7eb25c35&chksm=fa07a8b85709b3149b2e0a9bf97cf7ae1e4f887ffd5920872f163ce4356a6dbed0e93cc01941#rd",
           "published_at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "银联国际2027年度校园招聘",
+      "event_type": "recruitment",
+      "summary": "银联国际启动2027年度校园招聘，面向应届毕业生开放岗位，具体招聘信息可通过推文阅读原文链接查看并投递。",
+      "highlights": [
+        "银联国际2027年度校招正式启动",
+        "点击阅读原文查看具体招聘信息"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "线上",
+      "audience": "应届毕业生",
+      "source_name": "复旦就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247514894&idx=1&sn=12f34e8ccec0a9d4e126368bd1bc8db4&chksm=cfb5558d89284951342876080656451f536643f5921af26e70db2cbb6c181251f7e4ff1b2c0b#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "复旦就业",
+          "category": "就业校友",
+          "title": "银联国际2027年度校园招聘正式启动",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247514894&idx=1&sn=12f34e8ccec0a9d4e126368bd1bc8db4&chksm=cfb5558d89284951342876080656451f536643f5921af26e70db2cbb6c181251f7e4ff1b2c0b#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "经济学院学生职业发展系统上线",
+      "event_type": "activity_start",
+      "summary": "经济学院推出学生职业发展平台，提供公告信息、标准化简历、活动报名与预约咨询四大功能，并预告本科生校友导师计划与AI生涯智能体。",
+      "highlights": [
+        "四大核心功能：公告推送、简历生成、活动报名、预约咨询",
+        "预告2025级本科生校友导师计划首轮75个名额"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "https://soecareer.fudan.edu.cn/",
+      "campus": "线上",
+      "audience": "经济学院学生",
+      "source_name": "经生经视",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552133&idx=1&sn=7ca4feb096dc4a099d41e9dcc1e54655&chksm=86669749efb0cea9453a9900978c24487aaa1498c272462f009fee0130e262330de661164d5b#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "经生经视",
+          "category": "综合其他",
+          "title": "经济学院学生职业发展系统正式上线！还有重磅预告等你解锁",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552133&idx=1&sn=7ca4feb096dc4a099d41e9dcc1e54655&chksm=86669749efb0cea9453a9900978c24487aaa1498c272462f009fee0130e262330de661164d5b#rd",
+          "published_at": "2026-12-01"
         }
       ]
     },
@@ -1735,6 +1828,68 @@
       ]
     },
     {
+      "id": 119,
+      "title": "Claudia Rapp讲座：作为社会史的宗教史第二讲",
+      "event_type": "lecture",
+      "summary": "复旦大学历史学系主办古典晚期与古代基督教史系列讲座第二讲，维也纳大学教授Claudia Rapp主讲“教会领袖”，考察公元3至7世纪主教职务的演变，由周之桓主持。",
+      "highlights": [
+        "主讲人Claudia Rapp为维也纳大学教授、国际拜占庭学联合会候任主席",
+        "聚焦制度化的教会与晚期罗马帝国城市精英阶层"
+      ],
+      "start_date": "2026-12-03",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "17:30",
+      "deadline": "",
+      "location": "光华楼西主楼2001会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学历史学系",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI3Nzc0MjU1OQ==&mid=2247492740&idx=1&sn=c4c05ebf7dc3c751374a9fd2c7c008ca&chksm=ea41ad5927e978cf4101ab8e8ff77388c01035508c42d1b6e55d2c65e8a3357d046f1e800076#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦大学历史学系",
+          "category": "院系研究",
+          "title": "讲座丨Claudia Rapp：作为社会史的宗教史——古典晚期及之后 第二讲 教会领袖",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3Nzc0MjU1OQ==&mid=2247492740&idx=1&sn=c4c05ebf7dc3c751374a9fd2c7c008ca&chksm=ea41ad5927e978cf4101ab8e8ff77388c01035508c42d1b6e55d2c65e8a3357d046f1e800076#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "浙大党政管理及辅导员岗位校招宣讲会",
+      "event_type": "activity_start",
+      "summary": "浙大来复旦开展党政管理人员、专职辅导员、行政专员和技术专员校招宣讲，介绍岗位情况，需填写问卷报名参与。",
+      "highlights": [
+        "浙大党政管理、辅导员等岗位宣讲",
+        "12月3日15:30光华楼东辅楼101，需问卷报名"
+      ],
+      "start_date": "2026-12-03",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "光华楼东辅楼101",
+      "campus": "邯郸",
+      "audience": "复旦学生",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530810&idx=1&sn=8de1829403ce98b6136fabb94a661c09&chksm=c1c1082a209920ba8a305e988ffc1a0aa6f9520f5bd9dcdb4131c2ade5ce9c73622baad16604#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月3日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530810&idx=1&sn=8de1829403ce98b6136fabb94a661c09&chksm=c1c1082a209920ba8a305e988ffc1a0aa6f9520f5bd9dcdb4131c2ade5ce9c73622baad16604#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": 100,
       "title": "公共艺术课堂第154课《北斗》对谈分享会",
       "event_type": "lecture",
@@ -1814,7 +1969,7 @@
       "deadline": "2026-11-27 18:00",
       "location": "复旦大学艺术馆中庭大台阶",
       "campus": "邯郸",
-      "audience": "复旦在校师生及校友",
+      "audience": "全校师生及校友",
       "source_name": "公共艺术课堂",
       "source_category": "讲座平台",
       "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAyMDM3NQ==&mid=2650772847&idx=1&sn=b18d9024c7629fe56a945f11b5df8775&chksm=bf8da915a9ed5a429b201da2b69df858023b64b808e795e5b68a266aa0001bf101c34a9510d4#rd",
@@ -1826,6 +1981,13 @@
           "title": "【活动预告】公共艺术课堂第154课·梦落九天——舞蹈剧场《北斗》对谈分享会",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAyMDM3NQ==&mid=2650772847&idx=1&sn=b18d9024c7629fe56a945f11b5df8775&chksm=bf8da915a9ed5a429b201da2b69df858023b64b808e795e5b68a266aa0001bf101c34a9510d4#rd",
           "published_at": "2026-11-27"
+        },
+        {
+          "name": "公共艺术课堂",
+          "category": "讲座平台",
+          "title": "【明日活动】公共艺术课堂第154课·梦落九天——舞蹈剧场《北斗》对谈分享会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAyMDM3NQ==&mid=2650772960&idx=1&sn=ef8518f2bd728e09ad653147b927f2e8&chksm=bfc954ea5bd8f76983feb6d49404c22d5b0d00f4d50533d10cd28632ec9b7c9c9f965b27c00a#rd",
+          "published_at": "2026-12-02"
         }
       ]
     },
@@ -2048,6 +2210,37 @@
       ]
     },
     {
+      "id": 128,
+      "title": "王璞讲本雅明《拱廊街计划》思想现场",
+      "event_type": "lecture",
+      "summary": "复旦大学艺术、哲学与科技人文系列讲座邀请布兰代斯大学王璞副教授主讲，围绕本雅明《拱廊街计划J卷波德莱尔》中的“凝定躁动”思想图象展开，孙斌主持，李双志、王凡柯与谈。",
+      "highlights": [
+        "主讲人：王璞（布兰代斯大学长聘副教授）",
+        "时间地点：12月4日19:00 复旦大学艺术馆中庭大台阶"
+      ],
+      "start_date": "2026-12-04",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "复旦大学艺术馆中庭大台阶",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学艺术研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495564&idx=1&sn=00522e38f3b272dc5977c9f984f8bbe6&chksm=c3ec169d0dfbb4cf507ddc495ec74452704da9d55531523f63f2016b156ff19e197e4155292b#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "复旦大学艺术研究院",
+          "category": "院系研究",
+          "title": "FAM大讲堂｜王璞：凝定躁动：本雅明《拱廊街计划J卷波德莱尔》的思想现场",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495564&idx=1&sn=00522e38f3b272dc5977c9f984f8bbe6&chksm=c3ec169d0dfbb4cf507ddc495ec74452704da9d55531523f63f2016b156ff19e197e4155292b#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
       "id": 114,
       "title": "王璞谈本雅明《拱廊街计划》讲座",
       "event_type": "lecture",
@@ -2075,6 +2268,37 @@
           "title": "讲座预告｜王璞：凝定躁动：本雅明《拱廊街计划J卷波德莱尔》的思想现场",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597608&idx=1&sn=7dc88fdc3875bd627919aa6bf3677908&chksm=85870d50f7af73d31d5246b21ea63fdba8300d9fbe24ded6fe9efedbc98df2190de3801ea622#rd",
           "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "《四行1937》复旦校友专场内部试演",
+      "event_type": "performance",
+      "summary": "复旦校友服务平台组织《四行1937》复旦校友专场内部试演，面向校友开放报名参与，可提前观看该剧目的内部演出。",
+      "highlights": [
+        "复旦校友专场内部试演",
+        "12月5日周六举行，需报名"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "复旦校友",
+      "source_name": "复旦校友服务平台",
+      "source_category": "就业校友",
+      "article_url": "weread://MP_WXS_3007288831/MP_WXS_3007288831_9hGxPAIFeuOpgNVwLg7bhg",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦校友服务平台",
+          "category": "就业校友",
+          "title": "报名 |《四行 1937》复旦校友专场内部试演（12月5日周六）",
+          "url": "weread://MP_WXS_3007288831/MP_WXS_3007288831_9hGxPAIFeuOpgNVwLg7bhg",
+          "published_at": "2026-12-02"
         }
       ]
     },
@@ -2297,6 +2521,37 @@
       ]
     },
     {
+      "id": 124,
+      "title": "希德书院拾叶识草植物手作与科普导览",
+      "event_type": "activity_start",
+      "summary": "希德文创联合本草心社在光草举办拾叶识草活动，设银杏圣诞树、落叶压花书签等创意手作与植物科普导览两大板块，全体复旦同学无需报名随到随玩。",
+      "highlights": [
+        "拾叶创意手作与识草植物导览两个独立板块",
+        "无需报名，12月5日12:30-15:00光草西南侧随到随玩"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "",
+      "start_time": "12:30",
+      "end_time": "15:00",
+      "deadline": "",
+      "location": "光草西南侧",
+      "campus": "邯郸",
+      "audience": "全体复旦同学",
+      "source_name": "复旦大学希德书院",
+      "source_category": "书院",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MDgxMDA4NA==&mid=2651914293&idx=1&sn=d145d35999e2e9b0863aa37816a69e87&chksm=bcbb862bdeabdce2a47927209a49b97bd7109815ff98061ab033a0cc7f6282860219a7084c1f#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦大学希德书院",
+          "category": "书院",
+          "title": "拾叶识草丨拾落秋一叶，识草木千般",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDgxMDA4NA==&mid=2651914293&idx=1&sn=d145d35999e2e9b0863aa37816a69e87&chksm=bcbb862bdeabdce2a47927209a49b97bd7109815ff98061ab033a0cc7f6282860219a7084c1f#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": 80,
       "title": "江湾刑事法博士论坛：AI时代刑事法的挑战与应对",
       "event_type": "lecture",
@@ -2483,6 +2738,38 @@
       ]
     },
     {
+      "id": 118,
+      "title": "AI在工业场景落地的技术路径与边界讲座",
+      "event_type": "lecture",
+      "summary": "复旦MBA人工智能俱乐部主办专题讲座，邀请复旦管院副教授胥正川、百工汇智执行董事章杰艺及头部AI企业创始人，从学术、产线交付与商业回报三视角探讨AI工业落地路径与边界。",
+      "highlights": [
+        "主讲嘉宾：胥正川、章杰艺及神秘企业创始人",
+        "时间地点：12月5日18:30 管院政立院区A315",
+        "需扫描二维码报名"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "复旦大学管理学院政立院区A315教室",
+      "campus": "校外",
+      "audience": "全校师生及业界人士",
+      "source_name": "复旦MBA项目",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553048&idx=1&sn=1a4a3af804637f8f6bbb13b90bd1ecf0&chksm=be9e5a5d935e1661bd3464ad1c51cd9983973c9d43d9c61e1a2a3277e391b82d150f18c632fe#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦MBA项目",
+          "category": "院系研究",
+          "title": "【活动报名】从实验室到工业一线，AI落地先做哪道工序最见效？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553048&idx=1&sn=1a4a3af804637f8f6bbb13b90bd1ecf0&chksm=be9e5a5d935e1661bd3464ad1c51cd9983973c9d43d9c61e1a2a3277e391b82d150f18c632fe#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": 99,
       "title": "第60期沿海地区选调生校友沙龙",
       "event_type": "lecture",
@@ -2577,6 +2864,37 @@
       ]
     },
     {
+      "id": 120,
+      "title": "任重书院传统文化工作坊：錾刻锡纸画体验",
+      "event_type": "activity_start",
+      "summary": "任重书院文化发展中心主办第二十一期传统文化工作坊，以仿錾刻锡纸浮雕画为载体，讲解錾刻工艺脉络并指导学员亲手完成一幅锡纸錾刻画，限20人，可获艺术实践活动认证。",
+      "highlights": [
+        "零基础可上手，亲手完成仿錾刻锡纸浮雕画",
+        "需通过复旦智慧书院小程序报名，限20人"
+      ],
+      "start_date": "2026-12-06",
+      "end_date": "",
+      "start_time": "09:30",
+      "end_time": "11:30",
+      "deadline": "2026-12-05 20:00",
+      "location": "本部7号楼115活动室、经典书屋",
+      "campus": "邯郸",
+      "audience": "全校学生",
+      "source_name": "复旦大学任重书院",
+      "source_category": "书院",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5ODMxOTQ3OQ==&mid=2651529007&idx=1&sn=ed4715738877fc1497bcd82b9bb68a01&chksm=bca273ea024989ae26131bea205939a770b7fff0e84cfdb95bc2b8548dceb3ee6f656ce159ff#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦大学任重书院",
+          "category": "书院",
+          "title": "传统文化工作坊第二十一期 | “錾影流光，压刻生花”——錾刻锡纸画体验",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODMxOTQ3OQ==&mid=2651529007&idx=1&sn=ed4715738877fc1497bcd82b9bb68a01&chksm=bca273ea024989ae26131bea205939a770b7fff0e84cfdb95bc2b8548dceb3ee6f656ce159ff#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": 93,
       "title": "宋敏生命终章工作坊",
       "event_type": "activity_start",
@@ -2636,6 +2954,37 @@
           "title": "腾飞趣玩丨绘趣成饰",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAzODg3MA==&mid=2651376303&idx=1&sn=3f3cf0c81ddafeef913fb3615e4bb9ca&chksm=bc89b6314712d38e52fa7175bd6bef912a16748bf1ff221b6c49795372bdfd0e625e0ff85c3e#rd",
           "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "明道讲堂高数进阶系列讲座（双场）",
+      "event_type": "lecture",
+      "summary": "克卿书院举办明道讲堂高数专场，谢锡麟教授分两场讲授一元与多元微积分及级数，线下在邯郸校区H3108并同步B站直播，面向大一克卿书院学生，需问卷报名。",
+      "highlights": [
+        "谢锡麟教授主讲，12月6日与13日14:00-17:30",
+        "线下讲座+B站直播，需填写报名问卷选择场次"
+      ],
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-13",
+      "start_time": "14:00",
+      "end_time": "17:30",
+      "deadline": "",
+      "location": "邯郸校区H3108教室及B站直播",
+      "campus": "邯郸",
+      "audience": "全体大一克卿书院学生",
+      "source_name": "复旦大学克卿书院",
+      "source_category": "书院",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAyNTEwNw==&mid=2651828345&idx=1&sn=fa8b17fe70a446185bd5b994f7e81e44&chksm=bc4091ee7814e8143751b3b58dcd447c47abc50af524e07c4af926172b10ba28ee2c8d66a7a3#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦大学克卿书院",
+          "category": "书院",
+          "title": "明道讲堂丨高数专场：谢锡麟教授双场连击，硬核通关期末！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAyNTEwNw==&mid=2651828345&idx=1&sn=fa8b17fe70a446185bd5b994f7e81e44&chksm=bc4091ee7814e8143751b3b58dcd447c47abc50af524e07c4af926172b10ba28ee2c8d66a7a3#rd",
+          "published_at": "2026-12-02"
         }
       ]
     },
@@ -2760,6 +3109,37 @@
           "title": "集智创芯·科创周丨从竞赛分享到工程实践，满满一周活动等你来！",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247508982&idx=1&sn=c4c60d2e756d92a1f2263205e5e87d05&chksm=ea6ef8089ef122e6c8ae3f590bc3f1947c5210dccb402cb7b03eb14ab29bbdf72e19ba3eba02#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "江湾校区12月便民服务活动",
+      "event_type": "activity_start",
+      "summary": "江湾校区管委会联合总务部门在12月开展多场便民服务，提供自行车与小电器维修、衣物缝补、血压测量、游泳技术指导及银行业务咨询等，师生可直接前往各服务点参与。",
+      "highlights": [
+        "12月7日游泳馆蛙泳及自由泳技术指导",
+        "12月11日起老食堂门口等多次维修缝补服务"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-29",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "江湾校区游泳馆、老食堂门口、学生公寓3号楼前、生活园区一号岗旁、体育馆一楼大厅",
+      "campus": "江湾",
+      "audience": "全校师生",
+      "source_name": "复旦江湾",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521495&idx=1&sn=7b143cc11b1a8315e8a0626f591ea735&chksm=c221710bbdb241ae3e3328c64cb4483b3359fca575a907d66b7fedd88df9bb66549a853a6112#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦江湾",
+          "category": "学校部门",
+          "title": "便民信息｜12月江湾校区便民服务预告",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521495&idx=1&sn=7b143cc11b1a8315e8a0626f591ea735&chksm=c221710bbdb241ae3e3328c64cb4483b3359fca575a907d66b7fedd88df9bb66549a853a6112#rd",
+          "published_at": "2026-12-02"
         }
       ]
     },
@@ -3107,6 +3487,37 @@
       ]
     },
     {
+      "id": 122,
+      "title": "2026秋季日常化社会实践结项材料提交",
+      "event_type": "signup_deadline",
+      "summary": "校团委实践部通知各实践项目负责人通过eHall系统提交结项报告书、汇总表、照片、成果报告册等材料，须在12月13日18:00前完成提交，院系审核截止12月15日18:00。",
+      "highlights": [
+        "项目负责人提交截止12月13日18:00",
+        "院系学工负责人审核截止12月15日18:00"
+      ],
+      "start_date": "2026-12-13",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-13 18:00",
+      "location": "eHall系统",
+      "campus": "线上",
+      "audience": "秋季社会实践项目负责人及院系",
+      "source_name": "复旦大学团委实践部",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457267&idx=1&sn=88be4b5ef3caae7f206f0b4efe55f624&chksm=8a3552199799c5b36e6b5d0cdeaf23312da3953a5981423d179686643debaea65d2539014763#rd",
+      "published_at": "2026-12-02",
+      "sources": [
+        {
+          "name": "复旦大学团委实践部",
+          "category": "学校部门",
+          "title": "关于开展2026年“逐梦强国建设，勇当青春先锋” 秋季日常化社会实践活动结项的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457267&idx=1&sn=88be4b5ef3caae7f206f0b4efe55f624&chksm=8a3552199799c5b36e6b5d0cdeaf23312da3953a5981423d179686643debaea65d2539014763#rd",
+          "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": 58,
       "title": "临床科学研究院生物样本库岗位招聘",
       "event_type": "recruitment",
@@ -3134,6 +3545,37 @@
           "title": "复旦人事近期招聘信息",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU1MTA2NTEwNg==&mid=2247491554&idx=1&sn=845e395516155fe9ff518020746bf08e&chksm=fa0b44957cffa2941b796127179f46af231c71c1e11d890309687eec8c781ef3e44cb7381315#rd",
           "published_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "title": "弘毅团校×君弘团校红色剧本杀课程",
+      "event_type": "activity_start",
+      "summary": "弘毅团校与君弘团校联合开设红色剧本杀课程，通过角色扮演、线索研讨与协作推理走进历史情境，体会革命先辈的信仰与担当。",
+      "highlights": [
+        "沉浸式红色剧本研学，融合角色扮演与协作推理",
+        "12月13日9:00-11:30于南区学生活动中心W305"
+      ],
+      "start_date": "2026-12-13",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "11:30",
+      "deadline": "",
+      "location": "南区学生活动中心W305",
+      "campus": "邯郸",
+      "audience": "团校学员",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534648&idx=1&sn=04fb759124fb9634b6f4141ea372c4b6&chksm=fde15e565ae1e74b6f8d401ec32bc6a54eedf9aeed659afda1ed07f8968bb5c852410660b09b#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "活动预热 | 「弘毅团校×君弘团校」红色剧本杀",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534648&idx=1&sn=04fb759124fb9634b6f4141ea372c4b6&chksm=fde15e565ae1e74b6f8d401ec32bc6a54eedf9aeed659afda1ed07f8968bb5c852410660b09b#rd",
+          "published_at": "2026-12-01"
         }
       ]
     },
@@ -3195,6 +3637,37 @@
           "category": "院系研究",
           "title": "復旦金融MBA圓桌會：AI時代的品牌行銷丨FMBA",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707031&idx=1&sn=d97ae25a5a6185efe728e3fc615bb766&chksm=eb6a0960ce1f50e3bc64660530d2860ac021a92bc073d745a247240da042d03399f1fe6da831#rd",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "英文原版音乐剧《梦断花都》上海站演出",
+      "event_type": "performance",
+      "summary": "改编自电影《红磨坊》的百老汇音乐剧《梦断花都》首度来华，上海站于交通银行前滩31演艺中心大剧场上演24场，保留红风车、蓝大象等原版舞美，并提供学生票优惠。",
+      "highlights": [
+        "演出时间：2026年12月15日至2027年1月3日",
+        "学生票：平日场280元、周末场380元"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-03",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "上海·交通银行前滩31演艺中心·大剧场",
+      "campus": "校外",
+      "audience": "全校师生",
+      "source_name": "公共艺术课堂",
+      "source_category": "讲座平台",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAyMDM3NQ==&mid=2650772959&idx=1&sn=046be355c4ce46df28cf7e0d153bc9ba&chksm=bf9b39b1f4fe1da619c8a83875e6f0773e01577a4800e43afe9f1c075a328cad1bd5eabb5901#rd",
+      "published_at": "2026-12-01",
+      "sources": [
+        {
+          "name": "公共艺术课堂",
+          "category": "讲座平台",
+          "title": "良眸｜英文原版音乐剧《梦断花都》首度来华！（内含学生票信息）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAyMDM3NQ==&mid=2650772959&idx=1&sn=046be355c4ce46df28cf7e0d153bc9ba&chksm=bf9b39b1f4fe1da619c8a83875e6f0773e01577a4800e43afe9f1c075a328cad1bd5eabb5901#rd",
           "published_at": "2026-12-01"
         }
       ]
@@ -3413,6 +3886,37 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "登协西双版纳跨年轻装徒步线报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学登山探险协会组织12月31日至1月5日西双版纳轻装长线，含温泉跨年、南糯山采茶制茶、雨林露营与南腊河漂流，费用2500元，报名12月10日20:00截止。",
+      "highlights": [
+        "活动时间：12.31-1.5，费用2500元/人",
+        "报名截止：12月10日20:00，需转发推送并填写问卷"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-05",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-10 20:00",
+      "location": "西双版纳（景洪、南糯山、纳卡雨林、勐腊）",
+      "campus": "校外",
+      "audience": "全校学生",
+      "source_name": "复旦大学登山探险协会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506662&idx=1&sn=ac14aa02f1b10b714fd797330abaf562&chksm=cf2397b0c9f0f154c7e6e266d44ed0d3b22e3e301e9e57c9a94a4ac88e8c60ed037b5d8e6af6#rd",
+      "published_at": "2026-11-29",
+      "sources": [
+        {
+          "name": "复旦大学登山探险协会",
+          "category": "学生社团",
+          "title": "12.31-1.4 版纳跨年｜在永恒的夏季里",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506662&idx=1&sn=ac14aa02f1b10b714fd797330abaf562&chksm=cf2397b0c9f0f154c7e6e266d44ed0d3b22e3e301e9e57c9a94a4ac88e8c60ed037b5d8e6af6#rd",
+          "published_at": "2026-11-29"
         }
       ]
     },
