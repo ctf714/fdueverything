@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-05 21:09:34",
+  "generated_at": "2026-12-06 21:09:07",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动密集，学术讲座、校友返校、文体赛事与招新招募并行，科创与人文主题突出。12月5日管院2026校友返校日暨科创校友联合会主题活动日集中登场，涵盖主论坛、年度校友表彰、五大主题论坛及机器人舞台剧。值得关注的时间节点：12月7日上医百年标识投票截止、12月10日新华社校招报名截止、12月11日医保缴费截止、12月14日兴青计划申报截止、12月15日西藏定向选调报名截止。",
+    "overview": "近期复旦校园活动密集，就业招聘、学术讲座与人文体验构成三大主线：新华社、西藏选调等校招进入冲刺期，人类学系列讲座与AI教育对话集中登场，书院手作与生命教育工作坊亦受关注。最紧迫的时间节点为12月7日上医百年标识投票截止、12月10日新华社校招报名截止及12月11日医保缴费截止。",
     "highlights": [
-      "12月5日，复旦管院在政立院区举办2026校友返校日暨科创校友联合会主题活动日，设主论坛、年度校友颁奖、陆雄文教授主持的科创圆桌对话、具身智能/AI/生命科学/商业航天/创投五大主题论坛及机器人舞台剧《巨物之城》，并配套“政立漫游”打卡集章活动。",
-      "12月5日至6日，第二届中国古代玺印研究国际学术研讨会举行，汇聚国内外学者围绕古代玺印展开学术交流；同日还有出土文献与古文字研究优秀成果奖颁奖典礼、胡敕瑞教授讲座“与其及其相关标记的语义底色”等古文字系列学术活动。",
-      "12月5日，多场跨学科讲座与活动同步开展：江湾刑事法博士论坛聚焦AI时代刑事法挑战，复旦人类学推出善终照护与瑞士安乐死调研两场讲座，希德书院在光草举办拾叶识草植物手作与科普导览，复旦芯青年开展Cadence使用教程与运放设计讲解。",
-      "即将截止提醒：12月7日24:00上医创建100周年主题标识线上投票截止；12月10日18:00新华社2027届校园招聘报名截止；12月11日8:00上海市大学生居民医保参保缴费截止；12月14日12:00管理学院“兴青计划”立项申请截止；12月15日18:30西藏自治区定向选调报名截止。"
+      "12月6日复旦人类学推出庄孔韶“视觉的灵魂之旅”与景军“中国人的死亡叙事”两场讲座，同日哈佛柯伟林教授《大学之道》新书分享会举行，均需扫码预约且限额80人。",
+      "12月7日“云栖对话：AI教师与大学教育走向”在相辉学堂举行，陈思明、朱联璧、叶婧婷三位学者围绕AI与教学融合展开对谈；同日江湾校区启动12月便民服务。",
+      "12月6日任重书院錾刻锡纸画、腾飞书院热缩片手作及克卿书院AI与宫颈癌科研分享等多场书院活动同日举办，多数限额20-40人，需提前报名。",
+      "即将截止：上医创建100周年主题标识投票12月7日24:00截止；新华社2027届校招报名12月10日18:00截止；2027年度上海大学生医保缴费12月11日8:00截止；管理学院“兴青计划”立项申请12月14日12:00截止。"
     ],
-    "generated_at": "2026-12-05 21:09:34"
+    "generated_at": "2026-12-06 21:09:07"
   },
   "event_types": {
     "lecture": {
@@ -55,6 +55,38 @@
     }
   },
   "events": [
+    {
+      "id": 177,
+      "title": "“将死亡带回生活”展览无障碍观展",
+      "event_type": "exhibition",
+      "summary": "复旦大学拓客科技教育协会与上海多伦现代美术馆合作开展无障碍观展活动，视障伙伴在志愿者陪伴下通过触摸、聆听体验展览作品，探索生命教育。展览免费开放至12月6日。",
+      "highlights": [
+        "展览2026年10月23日至12月6日",
+        "上海多伦现代美术馆，免费观展",
+        "无障碍导览含触摸互动与语音描述"
+      ],
+      "start_date": "2026-10-23",
+      "end_date": "2026-12-06",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "deadline": "",
+      "location": "上海多伦现代美术馆",
+      "campus": "校外",
+      "audience": "社会公众",
+      "source_name": "旦复旦兮TECC",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MzAxNDQyMQ==&mid=2651262077&idx=1&sn=b2aee60d290cd654f138ae11ad36ddda&chksm=bcf27367322d61e15f0fd1c901a7a283c81fee93c5fdc1632c26f3bbf168e33af617f7607109#rd",
+      "published_at": "2026-12-05",
+      "sources": [
+        {
+          "name": "旦复旦兮TECC",
+          "category": "学生社团",
+          "title": "无障碍观展特辑｜将死亡带回生活，将彼此带回现场",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzAxNDQyMQ==&mid=2651262077&idx=1&sn=b2aee60d290cd654f138ae11ad36ddda&chksm=bcf27367322d61e15f0fd1c901a7a283c81fee93c5fdc1632c26f3bbf168e33af617f7607109#rd",
+          "published_at": "2026-12-05"
+        }
+      ]
+    },
     {
       "id": 11,
       "title": "新声诵诗会观众报名与表演赛题解“桥”",
@@ -2153,16 +2185,17 @@
       "summary": "复旦大学在江湾校区李兆基图书馆举办“和光同尘”李兆基博士纪念展，分四个篇章展出其珍贵藏品与影像史料，面向社会公众免费开放，校外人员需扫码报名。",
       "highlights": [
         "展览时间2026年12月4日至12月31日",
-        "校内师生刷卡进入，校外人员扫码报名每日限额"
+        "江湾校区李兆基图书馆一层，免费开放",
+        "校外参观需扫码报名，每日名额有限"
       ],
       "start_date": "2026-12-04",
       "end_date": "2026-12-31",
       "start_time": "",
       "end_time": "",
       "deadline": "",
-      "location": "复旦大学江湾校区李兆基图书馆一层",
+      "location": "江湾校区李兆基图书馆一层",
       "campus": "江湾",
-      "audience": "社会公众及全校师生",
+      "audience": "社会公众",
       "source_name": "复旦大学",
       "source_category": "综合其他",
       "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651549192&idx=1&sn=bccbd220f1c00a1550e9e5bb9af39179&chksm=bdcc8e348a7f011dd2a4fc03d921b21b672d73c1b2799f39f82d04d207d20d6fa01df35af693#rd",
@@ -2174,6 +2207,20 @@
           "title": "“和光同尘”李兆基博士纪念展在复旦开幕！",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651549192&idx=1&sn=bccbd220f1c00a1550e9e5bb9af39179&chksm=bdcc8e348a7f011dd2a4fc03d921b21b672d73c1b2799f39f82d04d207d20d6fa01df35af693#rd",
           "published_at": "2026-12-05"
+        },
+        {
+          "name": "复旦江湾",
+          "category": "学校部门",
+          "title": "“和光同尘”李兆基博士纪念展在复旦江湾开幕！",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NTM0NDczOQ==&mid=2247521559&idx=1&sn=0585a437a442c086a7fab3d45e94942b&chksm=c26064eb27d6a0222ef5e95c2056a23c2ab46a675c9e71d633c81f4cd1e55f7dee230365a7d1#rd",
+          "published_at": "2026-12-06"
+        },
+        {
+          "name": "复旦大学图书馆",
+          "category": "学校部门",
+          "title": "“和光同尘”李兆基博士纪念展在复旦开幕！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NjQ2MjUzMQ==&mid=2650652433&idx=1&sn=f41ed123f2d6215057b4d2352ebb0a40&chksm=89eed87bbc9290edbd835844188b35a8078fb49126c89eda4b9a6ef5e6896c9347a90639c63f#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -3719,6 +3766,37 @@
       ]
     },
     {
+      "id": 173,
+      "title": "广西绿城水务集团校招宣讲会",
+      "event_type": "activity_start",
+      "summary": "广西绿城水务集团（上交所上市水务企业）在复旦叶耀珍楼举办校招宣讲，介绍公司供排水一体化业务及招聘详情，面向求职毕业生。",
+      "highlights": [
+        "宣讲时间2026年12月7日10:00-10:30",
+        "地点叶耀珍楼202"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "10:30",
+      "deadline": "",
+      "location": "叶耀珍楼202",
+      "campus": "邯郸",
+      "audience": "全校求职毕业生",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月7日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 88,
       "title": "走进字节跳动企业参访与校招分享",
       "event_type": "activity_start",
@@ -3746,6 +3824,68 @@
           "title": "史途引航｜走进字节跳动，探索技术与人文的融合实践",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534564&idx=1&sn=ddd9a51ccd26ee92beac5f1402189afc&chksm=fdffb20572b914f1dd260cd733671d6408b13d9b0b02f5406635b7f1d59f59a1474a756fd350#rd",
           "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "title": "卓越教育集团2027秋季校园招聘宣讲会",
+      "event_type": "activity_start",
+      "summary": "大湾区综合性教育科技集团卓越教育在复旦举办2027秋季校招宣讲，介绍其素质教育、职业教育与全日制学校教育战略体系及岗位机会。",
+      "highlights": [
+        "宣讲时间2026年12月7日14:00-17:00",
+        "地点叶耀珍楼202"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "叶耀珍楼202",
+      "campus": "邯郸",
+      "audience": "全校求职毕业生",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月7日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "title": "中国国际问题研究院宣讲会",
+      "event_type": "activity_start",
+      "summary": "外交部直属研究机构中国国际问题研究院在复旦举办宣讲会，介绍国家高端智库的研究方向与招聘情况，面向有志于外交与国际问题研究的毕业生。",
+      "highlights": [
+        "宣讲时间2026年12月7日15:00-16:30",
+        "地点文科楼434"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "deadline": "",
+      "location": "文科楼434",
+      "campus": "邯郸",
+      "audience": "全校求职毕业生",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月7日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247530916&idx=1&sn=bd65b21f80b8242e3a1d6c1fb7129a67&chksm=c185f634db3a82df16739edcee8d8375ff8d2ee28f0f9d2de580b06880dd5213531715dbea2e#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -3846,6 +3986,37 @@
       ]
     },
     {
+      "id": 176,
+      "title": "李集雅讲座：中国哲学向欧洲的引介",
+      "event_type": "lecture",
+      "summary": "威尼斯大学李集雅教授主讲，探讨耶稣会士如何以亚里士多德与经院哲学范畴翻译《中庸》《大学》，并分析适应策略与跨文化对话的翻译限度。",
+      "highlights": [
+        "主讲人威尼斯大学李集雅教授，主持人才清华副教授",
+        "时间2026年12月8日10:30-12:00，地点光华楼西主楼2501"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "deadline": "",
+      "location": "光华楼西主楼2501",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学哲学学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597682&idx=1&sn=4a43222f2c6e3d87f443e2906afb5944&chksm=85db5e55bc15410e37ce01fe962888db06d6b3ac103d91c296aa236136ece8696b1b72cdc500#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦大学哲学学院",
+          "category": "院系研究",
+          "title": "讲座预告｜Tiziana Lippiello：The Introduction of Chinese Philosophy to Europe",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597682&idx=1&sn=4a43222f2c6e3d87f443e2906afb5944&chksm=85db5e55bc15410e37ce01fe962888db06d6b3ac103d91c296aa236136ece8696b1b72cdc500#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 170,
       "title": "AI垂直大模型在区域国别研究的应用讲座",
       "event_type": "lecture",
@@ -3877,6 +4048,37 @@
       ]
     },
     {
+      "id": 179,
+      "title": "生成式AI在小型企业中的采用：中巴比较研究讲座",
+      "event_type": "lecture",
+      "summary": "复旦发展研究院与全球人工智能创新治理中心主办的第118期访问学者研讨会，由巴西圣保罗大学教授Cesar Alexandre de Souza主讲，基于TOE框架比较中国与巴西中小企业生成式AI采用情况，需扫码报名。",
+      "highlights": [
+        "主讲人Cesar Alexandre de Souza（圣保罗大学教授、FDDI访问学者）",
+        "2026年12月8日14:00-15:30，智库楼203室，需扫码报名"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "复旦大学智库楼203室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦发展研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NjI2MDQ5MA==&mid=2654138960&idx=1&sn=a50f7f38a2dde7632d981605b9cd34b9&chksm=bc21578035e737c8fbe8b94a21dc026659bbcc1160337844e664481a69290052c696f6f62a73#rd",
+      "published_at": "2026-12-05",
+      "sources": [
+        {
+          "name": "复旦发展研究院",
+          "category": "院系研究",
+          "title": "FDDI Overseas Visiting Scholar Seminar (118)丨生成式人工智能在小型企业中的采用：中国与巴西的比较研究",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjI2MDQ5MA==&mid=2654138960&idx=1&sn=a50f7f38a2dde7632d981605b9cd34b9&chksm=bc21578035e737c8fbe8b94a21dc026659bbcc1160337844e664481a69290052c696f6f62a73#rd",
+          "published_at": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": 70,
       "title": "腾飞书院科创沙龙：探索科研方向",
       "event_type": "lecture",
@@ -3904,6 +4106,37 @@
           "title": "学发上新 | 腾飞书院科创沙龙，与你一同探索科研方向",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU0MzQ1NTM3MQ==&mid=2247506316&idx=1&sn=c7e472b7c2f991fe0cf4d1f0dd9425f2&chksm=fafa96d4f165cdf6ec62f7cc0a12948160212e118d05e84d9f310272790fe06bccc0932ee2d6#rd",
           "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "title": "星空讲坛：大模型冲击下数学基础研究何去何从",
+      "event_type": "lecture",
+      "summary": "复旦大学学生会星空讲坛邀请数学科学学院杨翎教授主讲，梳理数学史上三次危机，结合OpenAI数学手稿与Claude证明黎曼猜想等事件，探讨AI介入基础研究的变局及青年科研定位，需扫码报名。",
+      "highlights": [
+        "主讲人杨翎（复旦大学数学科学学院教授）",
+        "2026年12月8日18:30-20:15，邯郸校区第三教学楼H3108，需扫码报名"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:15",
+      "deadline": "",
+      "location": "复旦大学邯郸校区第三教学楼H3108",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学学生会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344721&idx=1&sn=c9711ad7ec0b7545466189255862be69&chksm=bf057bae68f2a9505d0cca5b0328a1b415e6f9459a8e7a6816721bf12e100a9f5eafd55cb8aa#rd",
+      "published_at": "2026-12-04",
+      "sources": [
+        {
+          "name": "复旦大学学生会",
+          "category": "学生社团",
+          "title": "星空讲坛丨从OpenAI到AI for Math：大模型冲击下数学基础研究何去何从",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344721&idx=1&sn=c9711ad7ec0b7545466189255862be69&chksm=bf057bae68f2a9505d0cca5b0328a1b415e6f9459a8e7a6816721bf12e100a9f5eafd55cb8aa#rd",
+          "published_at": "2026-12-04"
         }
       ]
     },
@@ -4343,6 +4576,37 @@
       ]
     },
     {
+      "id": 178,
+      "title": "艺术、哲学与科技人文论坛暨张晴新书分享会",
+      "event_type": "lecture",
+      "summary": "复旦大学艺术研究院主办论坛，围绕“策展人在中国”主题，张晴、徐震、杨福东等艺术家与学者对谈，并分享新书《中国当代艺术：一个策展人的实践》，探讨策展人在中国当代艺术进程中的角色与挑战。",
+      "highlights": [
+        "主讲人张晴（中国美术馆原副馆长）及徐震、杨福东等艺术家与谈",
+        "2026年12月12日14:00-17:00，复旦大学艺术馆中庭"
+      ],
+      "start_date": "2026-12-12",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "复旦大学艺术馆中庭",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学艺术研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495588&idx=1&sn=f5cb70a88b8b694cb173ef88d09a2d12&chksm=c36880b80f92f52f01f4506f71ac2e96b8d1d273b88514b4f64de6dbe44409982b7000d5161e#rd",
+      "published_at": "2026-12-05",
+      "sources": [
+        {
+          "name": "复旦大学艺术研究院",
+          "category": "院系研究",
+          "title": "活动预告 | 复旦大学艺术、哲学与科技人文系列论坛暨《中国当代艺术：一个策展人的实践》新书分享会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495588&idx=1&sn=f5cb70a88b8b694cb173ef88d09a2d12&chksm=c36880b80f92f52f01f4506f71ac2e96b8d1d273b88514b4f64de6dbe44409982b7000d5161e#rd",
+          "published_at": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": 148,
       "title": "复旦港澳校友学术沙龙与MPA招生推介会（香港场）",
       "event_type": "activity_start",
@@ -4680,6 +4944,37 @@
           "title": "关于留学生公寓在住留学生2027年寒假和春季学期住宿安排的通知",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDIzMjUwMA==&mid=2650309989&idx=1&sn=f1c30a8965615d0534304324cdcf0fbb&chksm=862f07f24be67171041c5e85249080c44dcee3c5d65140b2b93b53d64f44f142f1fbaa6bf17d#rd",
           "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "title": "上海中医药大学医古文教研室博士后招聘",
+      "event_type": "recruitment",
+      "summary": "上海中医药大学科技人文研究院医古文教研室急聘项目博士后，在站2年，出站考核合格者优先聘为教研室教师，研究方向为出土医学简帛与敦煌吐鲁番医学文献。",
+      "highlights": [
+        "合作导师张如青教授，方向为出土简帛与敦煌吐鲁番医学文献",
+        "申报截止2026年12月15日，材料发送至ykh1980@126.com"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-15",
+      "location": "线上投递",
+      "campus": "校外",
+      "audience": "有古文字、简帛、古代汉语、敦煌文献、医古文背景的青年学者",
+      "source_name": "古文字微刊",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3MzU4NTMwNQ==&mid=2654053972&idx=1&sn=a1d8c8a27916cd9b91853a35616d19cf&chksm=85694f42e6ca1254e53cccd790c0828aca6c8f3f611526c1db5c263e331b9ebba12dc220b5cc#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "古文字微刊",
+          "category": "学术出版",
+          "title": "招聘丨上海中医药大学科技人文研究院医古文教研室急聘博士后（12.15截止）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzU4NTMwNQ==&mid=2654053972&idx=1&sn=a1d8c8a27916cd9b91853a35616d19cf&chksm=85694f42e6ca1254e53cccd790c0828aca6c8f3f611526c1db5c263e331b9ebba12dc220b5cc#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
