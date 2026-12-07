@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-06 21:09:07",
+  "generated_at": "2026-12-07 21:08:31",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动密集，就业招聘、学术讲座与人文体验构成三大主线：新华社、西藏选调等校招进入冲刺期，人类学系列讲座与AI教育对话集中登场，书院手作与生命教育工作坊亦受关注。最紧迫的时间节点为12月7日上医百年标识投票截止、12月10日新华社校招报名截止及12月11日医保缴费截止。",
+    "overview": "近期复旦校园活动以人工智能与跨学科对话为高频主题，丘成桐奖得主讲座、AI时代大学教育对谈、AI赋能司法与区域国别研究等密集登场；同时校招宣讲、选调报名与医保缴费等事务性节点集中。最值得关注的是12月10日新华社校招报名截止、12月11日医保缴费截止、12月14日兴青计划申报截止，以及12月15日西藏定向选调报名截止。",
     "highlights": [
-      "12月6日复旦人类学推出庄孔韶“视觉的灵魂之旅”与景军“中国人的死亡叙事”两场讲座，同日哈佛柯伟林教授《大学之道》新书分享会举行，均需扫码预约且限额80人。",
-      "12月7日“云栖对话：AI教师与大学教育走向”在相辉学堂举行，陈思明、朱联璧、叶婧婷三位学者围绕AI与教学融合展开对谈；同日江湾校区启动12月便民服务。",
-      "12月6日任重书院錾刻锡纸画、腾飞书院热缩片手作及克卿书院AI与宫颈癌科研分享等多场书院活动同日举办，多数限额20-40人，需提前报名。",
-      "即将截止：上医创建100周年主题标识投票12月7日24:00截止；新华社2027届校招报名12月10日18:00截止；2027年度上海大学生医保缴费12月11日8:00截止；管理学院“兴青计划”立项申请12月14日12:00截止。"
+      "12月7日相辉研究院高端学术讲坛邀请菲尔兹奖得主考切尔·比尔卡尔主讲“Mathematics in the age of AI”，同日“云栖对话”汇聚三位学者探讨教师被炼化成Skills后大学教育何去何从。",
+      "12月8日多场讲座聚焦AI与人文社科交叉：上海市高院陆诚主讲AI赋能数字法院建设，蜜度科技团队解析AI垂直大模型在区域国别研究的应用，威尼斯大学李集雅教授则谈中国哲学向欧洲的引介。",
+      "12月7日江湾校区便民服务活动提供自行车维修、衣物缝补、血压测量等；12月8日腾飞书院“校园副本闯关游园”设投壶、DIY吧唧与食堂竞猜，可抽奖赢文创礼品。",
+      "即将截止提醒：新华社2027届校招报名12月10日18:00截止；2027年度上海大学生医保缴费12月11日8:00截止；管院“兴青计划”立项申请12月14日12:00截止；西藏定向选调报名12月15日18:30截止。"
     ],
-    "generated_at": "2026-12-06 21:09:07"
+    "generated_at": "2026-12-07 21:08:31"
   },
   "event_types": {
     "lecture": {
@@ -115,6 +115,37 @@
           "title": "新声诵诗会｜观众报名×表演赛题解：桥",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTQ1MDMxMg==&mid=2247497334&idx=1&sn=5c1b742514c9fce74254aa1923b85108&chksm=c5d9f722b13d7698ed6d437619b3de61e7436fb9dd8c2da0f6e617ff0eb3b4c6452875191015#rd",
           "published_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "title": "生物学功能哲学读书会（六期）",
+      "event_type": "activity_start",
+      "summary": "复旦哲学学院张明君老师指导的研究生读书会，围绕Garson《What Biological Functions Are and Why They Matter》系统研读生物学功能理论，每周二下午举行，共六期。",
+      "highlights": [
+        "核心书目：Garson 2019 功能理论专著",
+        "每周二13:30-14:30，光华楼西辅楼705室"
+      ],
+      "start_date": "2026-11-24",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "deadline": "",
+      "location": "光华楼西辅楼705室",
+      "campus": "邯郸",
+      "audience": "研究生及感兴趣师生",
+      "source_name": "复旦哲学青年",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652974983&idx=1&sn=d2e9df18730b5cb12756af05799eec74&chksm=f22aa0b41cad610ed4a9e49e33c9a1374ff2dac5d75725e8fe347b80d791214380d2434a6a8c#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦哲学青年",
+          "category": "学生社团",
+          "title": "读书活动｜生物学功能是什么及其为何重要",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652974983&idx=1&sn=d2e9df18730b5cb12756af05799eec74&chksm=f22aa0b41cad610ed4a9e49e33c9a1374ff2dac5d75725e8fe347b80d791214380d2434a6a8c#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
@@ -3766,6 +3797,37 @@
       ]
     },
     {
+      "id": 187,
+      "title": "绿色低碳发展法治论坛：检察环境公益诉讼理论与实务",
+      "event_type": "lecture",
+      "summary": "复旦大学法学院主办绿色低碳发展法治论坛，山东大学张式军教授主讲两法衔接视域下检察环境公益诉讼的理论与实务，华东政法张璐、上海社科院彭峰与谈，李传轩主持。",
+      "highlights": [
+        "主讲人：张式军（山东大学法学院教授）",
+        "时间地点：12月7日9:30-12:00，江湾校区法学楼301会议室"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "09:30",
+      "end_time": "12:00",
+      "deadline": "",
+      "location": "江湾校区法学楼301会议室",
+      "campus": "江湾",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 173,
       "title": "广西绿城水务集团校招宣讲会",
       "event_type": "activity_start",
@@ -3824,6 +3886,68 @@
           "title": "史途引航｜走进字节跳动，探索技术与人文的融合实践",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534564&idx=1&sn=ddd9a51ccd26ee92beac5f1402189afc&chksm=fdffb20572b914f1dd260cd733671d6408b13d9b0b02f5406635b7f1d59f59a1474a756fd350#rd",
           "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "title": "复旦金融论坛：Sudden Stops and Financial Fragility",
+      "event_type": "lecture",
+      "summary": "复旦金融论坛邀请上海财经大学高嘉宏主讲突然停止与金融脆弱性，探讨国际金融领域前沿问题，面向师生开放。",
+      "highlights": [
+        "主讲人：高嘉宏（上海财经大学）",
+        "时间地点：12月7日14:00-15:30，经济学院新楼1311室"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "经济学院新楼1311室（国权路579号A栋）",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "title": "博享沙龙：全球南方校园中的人工智能——智利高校机遇与挑战",
+      "event_type": "lecture",
+      "summary": "复旦发展研究院国际智库中心博享沙龙，邀请UNESCO教席执行主任Sergio Andrés Celis Guzmán主讲智利高校人工智能的机遇与挑战，姚旭主持。",
+      "highlights": [
+        "主讲人：Sergio Andrés Celis Guzmán（智利大学副教授）",
+        "时间地点：12月7日14:00-15:30，智库楼210"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "智库楼210",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -3922,6 +4046,68 @@
       ]
     },
     {
+      "id": 190,
+      "title": "相辉研究院高端学术讲坛：Mathematics in the age of AI",
+      "event_type": "lecture",
+      "summary": "相辉研究院高端学术讲坛邀请菲尔兹奖得主、清华大学丘成桐数学科学中心教授考切尔·比尔卡尔，探讨AI时代的数学，机会难得。",
+      "highlights": [
+        "嘉宾：考切尔·比尔卡尔（菲尔兹奖得主）",
+        "时间地点：12月7日16:00-17:00，光华楼东辅102袁天凡报告厅"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "光华楼东辅102袁天凡报告厅",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "title": "云栖对话：如果老师被炼化成Skills，大学教育何去何从",
+      "event_type": "lecture",
+      "summary": "云栖对话邀请大数据学院陈思明、历史学系朱联璧、中文系叶婧婷三位老师，围绕AI时代大学教育走向展开对谈，范俊翔主持。",
+      "highlights": [
+        "嘉宾：陈思明、朱联璧、叶婧婷",
+        "时间地点：12月7日18:30-20:00，元·创中心303未来学习中心"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:00",
+      "deadline": "",
+      "location": "元·创中心303未来学习中心",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 109,
       "title": "云栖对话：AI教师与大学教育走向",
       "event_type": "lecture",
@@ -3986,6 +4172,37 @@
       ]
     },
     {
+      "id": 192,
+      "title": "向法论道：人工智能等新技术赋能数字法院建设",
+      "event_type": "lecture",
+      "summary": "复旦大学法学院向法论道讲座，邀请上海市高级人民法院信息管理处处长陆诚主讲AI等新技术赋能数字法院建设的实践与探索，王志强主持。",
+      "highlights": [
+        "主讲人：陆诚（上海高院信息管理处处长）",
+        "时间地点：12月8日9:30-11:30，江湾校区法学楼202会议室"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "09:30",
+      "end_time": "11:30",
+      "deadline": "",
+      "location": "江湾校区法学楼202会议室",
+      "campus": "江湾",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 176,
       "title": "李集雅讲座：中国哲学向欧洲的引介",
       "event_type": "lecture",
@@ -4012,6 +4229,37 @@
           "category": "院系研究",
           "title": "讲座预告｜Tiziana Lippiello：The Introduction of Chinese Philosophy to Europe",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597682&idx=1&sn=4a43222f2c6e3d87f443e2906afb5944&chksm=85db5e55bc15410e37ce01fe962888db06d6b3ac103d91c296aa236136ece8696b1b72cdc500#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "title": "复旦国研沙龙：AI垂直大模型应用于区域国别研究",
+      "event_type": "lecture",
+      "summary": "复旦国研沙龙邀请蜜度科技CTO刘益东、总经理卢建祥主讲AI垂直大模型在区域国别研究的现状与前景，蔡翠红评论，祁怀高主持。",
+      "highlights": [
+        "主讲人：刘益东、卢建祥（蜜度科技）",
+        "时间地点：12月8日11:45-13:15，文科楼324室"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "11:45",
+      "end_time": "13:15",
+      "deadline": "",
+      "location": "文科楼324室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
           "published_at": "2026-12-06"
         }
       ]
@@ -4044,6 +4292,192 @@
           "title": "讲座预告|AI垂直大模型应用于区域国别研究的现状与前景（12月8日）",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjIzNzc3OA==&mid=2247493531&idx=1&sn=895ae1b53716c3022189769488a3439c&chksm=e801840aac6f0b4bdac37e70bae1fb6f300179c975ffee0a2ce2e16ed055f11fc286498e59e3#rd",
           "published_at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "title": "腾飞玩家：校园副本闯关游园活动",
+      "event_type": "activity_start",
+      "summary": "腾飞书院在南区食堂门口举办腾飞玩家校园闯关活动，设投壶挑战、DIY吧唧制作、食堂窗口竞猜三关，参与可抽奖赢文创礼品。",
+      "highlights": [
+        "三关卡：投壶、DIY吧唧、食堂竞猜",
+        "时间地点：12月8日12:00-15:00，南区食堂门口，积分超50可再抽奖"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "15:00",
+      "deadline": "",
+      "location": "南区食堂门口",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学腾飞书院",
+      "source_category": "书院",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAzODg3MA==&mid=2651376361&idx=1&sn=54157cd0047a05f364cb361dff55818c&chksm=bcaa41009e7ddf03ea2719a28afd5602b7954bbdd760588eba91d97614d287cc1398603e81da#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦大学腾飞书院",
+          "category": "书院",
+          "title": "活动预告丨腾飞玩家：校园副本加载中！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAzODg3MA==&mid=2651376361&idx=1&sn=54157cd0047a05f364cb361dff55818c&chksm=bcaa41009e7ddf03ea2719a28afd5602b7954bbdd760588eba91d97614d287cc1398603e81da#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "title": "古籍保护讲座：明刻本中的割补书叶现象探析",
+      "event_type": "lecture",
+      "summary": "古籍保护学自主知识体系系列讲座，复旦大学图书馆古籍部曹鑫研究馆员主讲明刻本割补书叶现象，张良点评，陈熙主持。",
+      "highlights": [
+        "主讲人：曹鑫（复旦图书馆古籍部研究馆员）",
+        "时间地点：12月8日13:30，光华楼西主楼1601"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "",
+      "deadline": "",
+      "location": "光华楼西主楼1601",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "title": "复旦文博：城市考古的上海实践——从田野到展厅",
+      "event_type": "lecture",
+      "summary": "复旦文博讲座邀请上海博物馆考古研究部主任黄翔研究馆员主讲城市考古的上海实践，从田野到展厅，吴敬教授主持。",
+      "highlights": [
+        "主讲人：黄翔（上海博物馆考古研究部主任）",
+        "时间地点：12月8日13:30-15:30，蔡冠深人文馆一楼颖琴厅"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "蔡冠深人文馆（博物馆300号）一楼颖琴厅",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "title": "现代经济学讲座：母亲收入与子女发展——中国农村证据",
+      "event_type": "lecture",
+      "summary": "现代经济学系列讲座邀请上海纽约大学柴晴圆主讲母亲收入对子女生育、人力资本与性别构成的影响，基于中国农村证据。",
+      "highlights": [
+        "主讲人：柴晴圆（上海纽约大学）",
+        "时间地点：12月8日14:00-15:15，经济学院1211会议室"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:15",
+      "deadline": "",
+      "location": "经济学院1211会议室（国权路579号A栋）",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "title": "博享沙龙：生成式AI在小型企业中的采用——中国与巴西比较",
+      "event_type": "lecture",
+      "summary": "国际智库中心博享沙龙邀请巴西圣保罗大学Cesar Alexandre de Souza教授主讲生成式AI在小型企业采用的中巴比较研究，邵翔对谈，姚旭主持。",
+      "highlights": [
+        "主讲人：Cesar Alexandre de Souza（圣保罗大学教授）",
+        "时间地点：12月8日14:00-15:30，智库楼203"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "智库楼203",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "title": "国护实弹射击体验活动招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学国旗护卫队在邯郸校区武装部靶场举办实弹射击体验活动，免费开放25个名额，设初赛、复赛、决赛三轮晋级赛制，优胜者可获国护文创奖品。",
+      "highlights": [
+        "5发自由试射+5发正式计分打靶",
+        "限25个名额，先到先得，扫码报名"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "邯郸校区武装部一楼靶场",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦国护",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU4MDU0NjEwMQ==&mid=2247489847&idx=1&sn=265141447472298535e2fdcc35447b95&chksm=fc23fca23aeb2c4dc2d81124fafddd965c1961162f3e47a7fa5000f5229344d8b4d25a1ff775#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦国护",
+          "category": "学生社团",
+          "title": "国护实弹射击活动招募开启",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MDU0NjEwMQ==&mid=2247489847&idx=1&sn=265141447472298535e2fdcc35447b95&chksm=fc23fca23aeb2c4dc2d81124fafddd965c1961162f3e47a7fa5000f5229344d8b4d25a1ff775#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
@@ -4106,6 +4540,161 @@
           "title": "学发上新 | 腾飞书院科创沙龙，与你一同探索科研方向",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU0MzQ1NTM3MQ==&mid=2247506316&idx=1&sn=c7e472b7c2f991fe0cf4d1f0dd9425f2&chksm=fafa96d4f165cdf6ec62f7cc0a12948160212e118d05e84d9f310272790fe06bccc0932ee2d6#rd",
           "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "title": "古籍保护讲座：少数民族古典文献的科学保护与修复",
+      "event_type": "lecture",
+      "summary": "古籍保护学系列讲座邀请复旦大学中华古籍保护研究院古籍修复师杨雪珂主讲少数民族古典文献的科学保护与修复，喻融与谈，陈熙主持。",
+      "highlights": [
+        "主讲人：杨雪珂（复旦古籍修复师）",
+        "时间地点：12月8日14:30，光华楼西主楼1601"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "14:30",
+      "end_time": "",
+      "deadline": "",
+      "location": "光华楼西主楼1601",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "title": "古籍所前沿讲座：篆隸異派與讀寫同科",
+      "event_type": "lecture",
+      "summary": "复旦大学古籍所前沿讲座邀请南京师范大学文学院副教授吴新江主讲早期汉字书写相关问题，苏杰研究员主持。",
+      "highlights": [
+        "主讲人：吴新江（南京师范大学副教授）",
+        "时间地点：12月8日15:30，光华楼西主楼1714"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "",
+      "deadline": "",
+      "location": "光华楼西主楼1714",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "title": "作为社会史的宗教史：基督教教徒与社群",
+      "event_type": "lecture",
+      "summary": "复旦大学历史学系讲座邀请维也纳大学Claudia Rapp教授主讲基督教教徒与社群，从社会史视角切入宗教史研究，周之桓主持。",
+      "highlights": [
+        "主讲人：Claudia Rapp（维也纳大学教授、多国学术院院士）",
+        "时间地点：12月8日15:30-17:30，光华楼西主楼2001"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "17:30",
+      "deadline": "",
+      "location": "光华楼西主楼2001会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "title": "星空讲坛：音符的边界，音乐的起点",
+      "event_type": "lecture",
+      "summary": "星空讲坛邀请伯克利桂冠学者江存潇主讲音符的边界与音乐的起点，从音乐创作与欣赏角度带来分享。",
+      "highlights": [
+        "嘉宾：江存潇（伯克利桂冠学者）",
+        "时间地点：12月8日18:30-20:30，南区公会靳以剧场"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "deadline": "",
+      "location": "南区公会靳以剧场（第六教学楼旁）",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "title": "星空讲坛：从OpenAI到AI for Math——大模型冲击下数学基础研究",
+      "event_type": "lecture",
+      "summary": "星空讲坛邀请复旦大学数学科学学院杨翎教授主讲从OpenAI到AI for Math，探讨大模型冲击下数学基础研究的走向。",
+      "highlights": [
+        "嘉宾：杨翎（复旦数学科学学院教授）",
+        "时间地点：12月8日18:30-20:15，第三教学楼H3108"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:15",
+      "deadline": "",
+      "location": "第三教学楼H3108",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -4199,6 +4788,37 @@
           "title": "光华多厅 × 网安协会丨Coffee Chat Vol.4: 当AI学会骗人——深度伪造、AI钓鱼与我们的信任",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344695&idx=1&sn=1e7c70b1b8a02cfc8305fc97c3f55ec3&chksm=bf6b09ee5f0c532f71e17d23d5ed365eaf332d54c04265bbb88779834dc9b52951afb8e52ae7#rd",
           "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "title": "中国哲学讲座：王阳明的心外无物说新探",
+      "event_type": "lecture",
+      "summary": "中国哲学国际研究中心系列讲座邀请香港中文大学郑泽绵副教授主讲王阳明心外无物说新探，复旦大学黄勇教授主持。",
+      "highlights": [
+        "主讲人：郑泽绵（香港中文大学副教授）",
+        "时间地点：12月9日15:00-17:00，光华楼西主楼2501"
+      ],
+      "start_date": "2026-12-09",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "光华楼西主楼2501",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -4327,6 +4947,69 @@
       ]
     },
     {
+      "id": 185,
+      "title": "经济学院2027年博士研究生“申请-考核”制报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学经济学院2027年普通招考博士生采用“申请-考核”制，考生须在复旦大学研究生报考服务系统完成网上报名并上传申请材料，通过资格审查、材料审核、笔试与面试后择优录取。",
+      "highlights": [
+        "报名时间：2026年12月10日10:00至2027年1月20日17:00",
+        "需提交成绩单、外语成绩、科研成果清单、科研计划书及两封正高职称专家推荐信",
+        "复试暂定2027年3月，含基本能力笔试与面试"
+      ],
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-20",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "deadline": "2027-01-20 17:00",
+      "location": "复旦大学研究生报考服务系统（线上）",
+      "campus": "线上",
+      "audience": "符合报考条件的博士考生",
+      "source_name": "复旦大学经济学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU0MjU4NQ==&mid=2650812776&idx=1&sn=8f102fdd02a178bbe558ecdf87fec76d&chksm=857e41bdb38c7d3b6067d5145a44d524080acae01b9351a8e5adb1912539661f660a01836cb7#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦大学经济学院",
+          "category": "院系研究",
+          "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU0MjU4NQ==&mid=2650812776&idx=1&sn=8f102fdd02a178bbe558ecdf87fec76d&chksm=857e41bdb38c7d3b6067d5145a44d524080acae01b9351a8e5adb1912539661f660a01836cb7#rd",
+          "published_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "title": "谭其骧历史地理讲座：新文化地理的研究范式与实证",
+      "event_type": "lecture",
+      "summary": "谭其骧历史地理讲座邀请广州大学朱竑教授主讲新文化地理的研究范式与实证，基于自我民族志视角，张晓虹教授主持。",
+      "highlights": [
+        "主讲人：朱竑（广州大学教授）",
+        "时间地点：12月10日15:00-17:00，光华楼西主楼2201"
+      ],
+      "start_date": "2026-12-10",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "光华楼西主楼2201会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦通识教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦通识教育",
+          "category": "学校部门",
+          "title": "【讲座】第十四周校园讲座信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTA2NTQ1MA==&mid=2650543540&idx=1&sn=996b0ac978d53a3cd8d7a5fa0684fce7&chksm=8283607e973faa96457ceff3ee2b81cd4ded8800fe2720e5e3c3861e00f783b2e73e07db6a9f#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 145,
       "title": "留学生寒假不续住延期退宿登记",
       "event_type": "signup_deadline",
@@ -4386,6 +5069,37 @@
           "title": "Model-theoretic methods for Presburger expansions #FSLSeminar",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU0Nzc5NDAzMg==&mid=2247485944&idx=1&sn=d45ebfc1f3c0fec2b2a7a9f2e7863f94&chksm=fa746613935ed34be4860304f8f44cb6ad2d6fc71fa4092459454617e1ae38408b0a4c074a1d#rd",
           "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "title": "第五届上海校园戏剧展演闭幕式",
+      "event_type": "performance",
+      "summary": "第五届上海校园戏剧展演闭幕式在复旦大学相辉堂举行，含证书颁发、联盟授牌仪式及多部入围剧目精彩返场演出，需通过复旦文化校历小程序报名。",
+      "highlights": [
+        "返场剧目包括《疯狂星期五》《眼》《阿Q》等",
+        "12月11日18:30-21:00，相辉堂郑裕彤剧场（北堂）"
+      ],
+      "start_date": "2026-12-11",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "相辉堂郑裕彤剧场（北堂）",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦团委校园文化中心",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzY4NzE5MzIzMw==&mid=2247485218&idx=1&sn=2ab65cd0d444495d22fdf625a5f3ebf1&chksm=f2249755b93d8cab98205095cb5041202ba12260870269337d8ba2d1eedc447f69a1719e31fa#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦团委校园文化中心",
+          "category": "学校部门",
+          "title": "剧耀新光丨第五届上海校园戏剧展演闭幕式观众招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY4NzE5MzIzMw==&mid=2247485218&idx=1&sn=2ab65cd0d444495d22fdf625a5f3ebf1&chksm=f2249755b93d8cab98205095cb5041202ba12260870269337d8ba2d1eedc447f69a1719e31fa#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
@@ -4948,6 +5662,37 @@
       ]
     },
     {
+      "id": 186,
+      "title": "周言、殷沐春伉俪中国近代史系列讲座讲席捐赠仪式暨近代学术史四讲",
+      "event_type": "lecture",
+      "summary": "复旦大学中华文明国际研究中心主办讲席捐赠仪式及近代学术史四讲，由亚利桑那州立大学陈怀宇教授主讲，围绕王国维、陈寅恪等近代学人学术脉络展开，师生可前往智库楼106室参与。",
+      "highlights": [
+        "主讲人陈怀宇教授（亚利桑那州立大学）",
+        "四讲分别于12月14日至17日在智库楼106室举行"
+      ],
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-17",
+      "start_time": "09:30",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学智库楼106会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦发展研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NjI2MDQ5MA==&mid=2654138968&idx=1&sn=457374791ad501e7081297db7678a9db&chksm=bc18e6f380f8863bb06fcd71165afaa8983593d2a03ad66da2ff8a8440446acae15e4d771a51#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复旦发展研究院",
+          "category": "院系研究",
+          "title": "预告｜“周言、殷沐春伉俪中国近代史系列讲座”讲席捐赠仪式暨“近代学术史四讲”",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjI2MDQ5MA==&mid=2654138968&idx=1&sn=457374791ad501e7081297db7678a9db&chksm=bc18e6f380f8863bb06fcd71165afaa8983593d2a03ad66da2ff8a8440446acae15e4d771a51#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 172,
       "title": "上海中医药大学医古文教研室博士后招聘",
       "event_type": "recruitment",
@@ -5472,6 +6217,37 @@
           "title": "寒假支教招募丨跨越三千公里，做一束照亮陇把的光",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAxMTUwNTMyMg==&mid=2650619283&idx=1&sn=985d3085da255a943136763083ac13ba&chksm=82b9792edd56866b44bc0de3391fd9f3f2de2aef785f76ae0e97b18737a14b6d99a7c9015ae5#rd",
           "published_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "title": "阿杰噜冬令营支教志愿者招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学阿杰噜乡村教育项目招募2027冬令营线下支教志愿者12-15名，赴四川雅安王岗坪中心小学开展美育、心理、科普课程教学及调研家访，提供志愿服务认定与部分路费报销。",
+      "highlights": [
+        "服务时间2027年1月19日-28日，地点四川雅安石棉县",
+        "报名问卷截止12月10日，需参加行前培训与线上磨课"
+      ],
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-28",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-10",
+      "location": "四川省雅安市石棉县王岗坪乡",
+      "campus": "校外",
+      "audience": "全校学生",
+      "source_name": "复旦团委青志",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497588&idx=1&sn=415145eede56993ca16651051133faaa&chksm=c054a01aaf85abf80b9102ac0a25e335b4b53f0836107cfd87390f2ed64bb459862661f3d317#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦团委青志",
+          "category": "学校部门",
+          "title": "志愿招募| “阿杰噜”支教团队 | 筑梦山野，心系远方",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497588&idx=1&sn=415145eede56993ca16651051133faaa&chksm=c054a01aaf85abf80b9102ac0a25e335b4b53f0836107cfd87390f2ed64bb459862661f3d317#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
