@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-07 21:08:31",
+  "generated_at": "2026-12-08 21:08:35",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动以人工智能与跨学科对话为高频主题，丘成桐奖得主讲座、AI时代大学教育对谈、AI赋能司法与区域国别研究等密集登场；同时校招宣讲、选调报名与医保缴费等事务性节点集中。最值得关注的是12月10日新华社校招报名截止、12月11日医保缴费截止、12月14日兴青计划申报截止，以及12月15日西藏定向选调报名截止。",
+    "overview": "近期复旦校园活动以讲座报告为绝对主力，12月8日单日密集推出十余场讲座，涵盖AI与数字法院、区域国别研究、古籍保护、城市考古、经济学等前沿议题；同时招聘招募与报名截止类信息集中，新华社校招、上海医保缴费、西藏定向选调等时间节点临近，需重点关注12月10日至15日间的截止事项。",
     "highlights": [
-      "12月7日相辉研究院高端学术讲坛邀请菲尔兹奖得主考切尔·比尔卡尔主讲“Mathematics in the age of AI”，同日“云栖对话”汇聚三位学者探讨教师被炼化成Skills后大学教育何去何从。",
-      "12月8日多场讲座聚焦AI与人文社科交叉：上海市高院陆诚主讲AI赋能数字法院建设，蜜度科技团队解析AI垂直大模型在区域国别研究的应用，威尼斯大学李集雅教授则谈中国哲学向欧洲的引介。",
-      "12月7日江湾校区便民服务活动提供自行车维修、衣物缝补、血压测量等；12月8日腾飞书院“校园副本闯关游园”设投壶、DIY吧唧与食堂竞猜，可抽奖赢文创礼品。",
-      "即将截止提醒：新华社2027届校招报名12月10日18:00截止；2027年度上海大学生医保缴费12月11日8:00截止；管院“兴青计划”立项申请12月14日12:00截止；西藏定向选调报名12月15日18:30截止。"
+      "12月8日讲座井喷：AI赋能数字法院、垂直大模型区域国别研究、古籍保护与城市考古等多场讲座同日举行，学术密度极高",
+      "12月8日校园互动丰富：腾飞玩家闯关游园、光华多厅Coffee Chat“当AI学会骗人”、国护实弹射击体验招募，兼顾趣味与安全教育",
+      "12月8日招新与竞赛：瓦克化学2027校招宣讲会走进管院，全国大学生作文竞赛当晚23:59截止报名",
+      "即将截止提醒：新华社2027校招12月10日18:00截止；上海大学生医保缴费12月11日8:00截止；管院“兴青计划”12月14日12:00截止；西藏定向选调12月15日18:30截止"
     ],
-    "generated_at": "2026-12-07 21:08:31"
+    "generated_at": "2026-12-08 21:08:35"
   },
   "event_types": {
     "lecture": {
@@ -3797,6 +3797,37 @@
       ]
     },
     {
+      "id": 206,
+      "title": "医科馆期末延长开放至23点并消除预约违约",
+      "event_type": "activity_start",
+      "summary": "复旦大学图书馆医科馆开启期末模式，自第14周起至2027年1月8日延长开放时间，除B1自修室保持24小时开放外，其他楼层开放至23:00，同时系统已消除所有用户的预约违约记录，方便同学安心复习。",
+      "highlights": [
+        "延长开放至2027年1月8日，其他楼层7:00—23:00",
+        "B1自修室保持24小时开放，预约违约记录已消除"
+      ],
+      "start_date": "2026-12-07",
+      "end_date": "2027-01-08",
+      "start_time": "07:00",
+      "end_time": "23:00",
+      "deadline": "",
+      "location": "复旦大学图书馆医科馆",
+      "campus": "枫林",
+      "audience": "全校师生",
+      "source_name": "复旦大学图书馆医科馆",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkwMzc0NjA3OQ==&mid=2247504851&idx=1&sn=6020d297b393c0697262e05298488f4a&chksm=c14080ad0b7c608d7517131a1293f19cb3cc94e67881802a30c826379fb67c0adcc1f60986f5#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦大学图书馆医科馆",
+          "category": "学校部门",
+          "title": "期末模式开启｜医科馆延长开放+消违约",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkwMzc0NjA3OQ==&mid=2247504851&idx=1&sn=6020d297b393c0697262e05298488f4a&chksm=c14080ad0b7c608d7517131a1293f19cb3cc94e67881802a30c826379fb67c0adcc1f60986f5#rd",
+          "published_at": "2026-12-07"
+        }
+      ]
+    },
+    {
       "id": 187,
       "title": "绿色低碳发展法治论坛：检察环境公益诉讼理论与实务",
       "event_type": "lecture",
@@ -4168,6 +4199,37 @@
           "title": "云栖对话预告 | 如果老师被炼化成Skills，还需要大学教育吗？",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAwMTIwNDg3Ng==&mid=2650597202&idx=1&sn=0dc38e38039b44ddc09438c54849b047&chksm=835d5d450c2e615c195bb4af71804e4c224c8d4a7bc8dfe9d0b37affc70a069b2ea1b0b23a06#rd",
           "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "title": "2026年全国大学生作文竞赛报名",
+      "event_type": "signup_deadline",
+      "summary": "面向全国高校在读学生（含研究生组）的作文竞赛，个人免费报名，需在截止前完成报名并于12月13日提交手写扫描及电子文档作品。",
+      "highlights": [
+        "个人赛，可填1名指导教师",
+        "报名截止12月8日23:59，作品提交截止12月13日14:00"
+      ],
+      "start_date": "2026-12-08",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-08 23:59",
+      "location": "线上（官网 saikr.com）",
+      "campus": "线上",
+      "audience": "全国高校在读研究生、本科生及专科生",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
         }
       ]
     },
@@ -4854,6 +4916,37 @@
       ]
     },
     {
+      "id": 210,
+      "title": "CIC职业嘉年华：AI转型中的FDE实践讲座",
+      "event_type": "lecture",
+      "summary": "复旦管院CDO与MBA项目邀请珀莱雅首席数字官胡宁波等，解析AI转型中前线部署工程师FDE的价值与用人变化，面向在校生及管院预录取学生开放报名。",
+      "highlights": [
+        "主讲人：珀莱雅CDO胡宁波、首席数字化顾问蒋逸明",
+        "12月9日18:30政立院区A302"
+      ],
+      "start_date": "2026-12-09",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "deadline": "",
+      "location": "复旦管院政立院区A302教室",
+      "campus": "校外",
+      "audience": "复旦在校学生及管院预录取学生",
+      "source_name": "复旦MBA项目",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553089&idx=1&sn=d75c310c38df2a96b8c42205a3d5ffe4&chksm=bea3fe05b91b3188cd3a2ecf0e5d4ee0ab3f1574fa2ea1d34a77a4b862b899be989d7266fa00#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦MBA项目",
+          "category": "院系研究",
+          "title": "【活动报名】CIC Career Carnival：AI转型中的“人”与“场”——从组织进化到FDE实践的前沿观察",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553089&idx=1&sn=d75c310c38df2a96b8c42205a3d5ffe4&chksm=bea3fe05b91b3188cd3a2ecf0e5d4ee0ab3f1574fa2ea1d34a77a4b862b899be989d7266fa00#rd",
+          "published_at": "2026-12-07"
+        }
+      ]
+    },
+    {
       "id": 68,
       "title": "CIC职业嘉年华：AI转型中的FDE实践",
       "event_type": "lecture",
@@ -5010,6 +5103,37 @@
       ]
     },
     {
+      "id": 212,
+      "title": "全国大学生英语翻译大赛报名",
+      "event_type": "signup_deadline",
+      "summary": "个人线上笔译竞赛，设研究生A类组，需缴纳39元参赛费，报名后于12月16日前提交PDF及DOCX译文作品。",
+      "highlights": [
+        "分汉译英、英译汉，A类研究生组独立评审",
+        "报名截止12月11日23:59"
+      ],
+      "start_date": "2026-12-11",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-11 23:59",
+      "location": "线上（官网 netccs.saikr.com）",
+      "campus": "线上",
+      "audience": "全国高校全日制在校研究生、本科生及高职高专学生",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 145,
       "title": "留学生寒假不续住延期退宿登记",
       "event_type": "signup_deadline",
@@ -5069,6 +5193,37 @@
           "title": "Model-theoretic methods for Presburger expansions #FSLSeminar",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU0Nzc5NDAzMg==&mid=2247485944&idx=1&sn=d45ebfc1f3c0fec2b2a7a9f2e7863f94&chksm=fa746613935ed34be4860304f8f44cb6ad2d6fc71fa4092459454617e1ae38408b0a4c074a1d#rd",
           "published_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "title": "第五届上海校园戏剧展演闭幕式观众招募",
+      "event_type": "performance",
+      "summary": "复旦大学与上海话剧艺术中心承办的第五届上海校园戏剧展演闭幕式，含证书颁发、联盟授牌及多部入围剧目返场演出，需通过复旦文化校历小程序报名。",
+      "highlights": [
+        "12月11日18:30相辉堂郑裕彤剧场（北堂）",
+        "《阿Q》《眼》等六部剧目返场"
+      ],
+      "start_date": "2026-12-11",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "复旦大学相辉堂郑裕彤剧场（北堂）",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦文创",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk0Mzg2OTY0Nw==&mid=2247487214&idx=1&sn=fc27d4830a63720e5eb322f47b3fb2c2&chksm=c276fc53d1a1834ca5b46625c52977c85f699559b4e32dc1f94b51f4e34ade9ff08dc9e0e2de#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦文创",
+          "category": "学校部门",
+          "title": "剧耀新光 | 第五届上海校园戏剧展演闭幕式观众招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0Mzg2OTY0Nw==&mid=2247487214&idx=1&sn=fc27d4830a63720e5eb322f47b3fb2c2&chksm=c276fc53d1a1834ca5b46625c52977c85f699559b4e32dc1f94b51f4e34ade9ff08dc9e0e2de#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
@@ -5383,6 +5538,37 @@
       ]
     },
     {
+      "id": 213,
+      "title": "全国大学生信息安全竞赛报名",
+      "event_type": "signup_deadline",
+      "summary": "第二十届全国大学生信息安全竞赛暨“长城杯”防护赛，4人以内组队免费参赛，初赛拟于12月27日线上举行，设双赛晋级通道。",
+      "highlights": [
+        "每队不超过4人，可跨年级跨专业不可跨校",
+        "报名截止12月13日24:00，初赛12月27日线上"
+      ],
+      "start_date": "2026-12-13",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-13 24:00",
+      "location": "线上（官网 ciscn.cn）",
+      "campus": "线上",
+      "audience": "全日制在校学生（含高职高专、本科生、研究生）",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 166,
       "title": "哲学学院秋季社会实践结项材料提交",
       "event_type": "signup_deadline",
@@ -5627,6 +5813,37 @@
           "title": "关于开展2026年“逐梦强国建设，勇当青春先锋” 秋季日常化社会实践活动结项的通知",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552167&idx=1&sn=5501ca75d70b4ea72bf4539faa79b7e2&chksm=86060a69ab3937ed853babf86836e5a4724683850c3f5c123ce741498db8827b04ed24e2de12#rd",
           "published_at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "title": "史途之约·职场半月谈第3期：互联网行业非技术岗位",
+      "event_type": "lecture",
+      "summary": "历史学科职场对话栏目“史途之约·职场半月谈”第3期邀请毕业两年左右的年轻校友线上分享互联网商务服务行业的岗位、能力要求、薪酬与求职成长经验，面向历史学系等相关院系本硕博学生，需完成UIS企业认证并填写问卷入会。",
+      "highlights": [
+        "12月13日19:00线上分享，聊满一小时",
+        "需校园UIS企业认证并填写问卷，禁止录屏外传"
+      ],
+      "start_date": "2026-12-13",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "线上",
+      "campus": "线上",
+      "audience": "历史学系、文博系、旅游学系等相关院系本硕博学生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534762&idx=1&sn=89748196102bab81bee78215d5936f8f&chksm=fd9d0476c8ae52ffad1a0cd21b3b305c83d6ca8c3314bad2af4289c5a09e46cdc7c87e49c800#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "史途之约·职场半月谈丨第3期：互联网行业（非技术岗位）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534762&idx=1&sn=89748196102bab81bee78215d5936f8f&chksm=fd9d0476c8ae52ffad1a0cd21b3b305c83d6ca8c3314bad2af4289c5a09e46cdc7c87e49c800#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
@@ -5910,6 +6127,37 @@
       ]
     },
     {
+      "id": 214,
+      "title": "全国大学生英语阅读竞赛第二场报名",
+      "event_type": "signup_deadline",
+      "summary": "个人线上闭卷英语阅读竞赛，按学历分组，初赛12月20日举行，晋级者可参加2027年1月决赛评选国家级奖项。",
+      "highlights": [
+        "个人线上闭卷作答",
+        "报名截止12月19日，初赛12月20日"
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-19",
+      "location": "线上（官网 read.52jingsai.com）",
+      "campus": "线上",
+      "audience": "全国高等院校在读研究生、本科生及专科生",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 105,
       "title": "第八届整合心理学论坛",
       "event_type": "lecture",
@@ -6003,6 +6251,37 @@
       ]
     },
     {
+      "id": 215,
+      "title": "计算机系统能力大赛操作系统设计赛报名",
+      "event_type": "signup_deadline",
+      "summary": "分区域赛的团队赛，设OS原理赛与鸿蒙专项赛，免费参赛，需提交源代码与设计文档，优秀队伍可获企业实习绿色通道。",
+      "highlights": [
+        "分OS原理赛与鸿蒙OpenHarmony专项赛",
+        "报名及作品提交截止12月24日23:59"
+      ],
+      "start_date": "2026-12-24",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-24 23:59",
+      "location": "线上（官网 os.xtnl.org.cn）",
+      "campus": "线上",
+      "audience": "全日制在校本科生、专科生及硕士研究生",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": 23,
       "title": "广东选调生笔试",
       "event_type": "activity_start",
@@ -6030,6 +6309,68 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "title": "“中译国青杯”国际组织文件翻译大赛报名",
+      "event_type": "signup_deadline",
+      "summary": "面向16—45周岁在校学生的国际组织文件翻译大赛，设7种语言双向互译共14个项目，学生组50元/项目，需独立完成原创译文。",
+      "highlights": [
+        "7种语言与中文双向互译共14个项目",
+        "报名截止12月30日23:59，译文提交截止12月31日23:59"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-30 23:59",
+      "location": "线上（官网 youthcup.ctpc.com.cn）",
+      "campus": "线上",
+      "audience": "16—45周岁全日制硕士、本科、高职在校学生及在职人士",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+      "published_at": "2026-12-06",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "小研创未来｜年末冲刺！12月赛讯速递",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "title": "元旦河南嵩山老君山轻装徒步跨年线",
+      "event_type": "activity_start",
+      "summary": "复旦登协组织12.31-1.3元旦河南轻装徒步，登嵩山、访少林、上老君山看雪跨年，费用999元/人，需转发推送并填写报名问卷。",
+      "highlights": [
+        "嵩山徒步+少林寺+老君山金顶雪景",
+        "12月13日20:00报名截止，可能提前"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-03",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-13 20:00",
+      "location": "河南郑州、登封、洛阳",
+      "campus": "校外",
+      "audience": "全校师生（本校及本社成员优先）",
+      "source_name": "复旦大学登山探险协会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506677&idx=1&sn=f0072cbd60122675efc93595cde2586a&chksm=cf3698a11b916768123bd6d34449df56b275d1aa3047a18160d4fee0bbd0d8a217a946051233#rd",
+      "published_at": "2026-12-07",
+      "sources": [
+        {
+          "name": "复旦大学登山探险协会",
+          "category": "学生社团",
+          "title": "12.31-1.3 元旦河南｜去中原看雪跨年吧",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506677&idx=1&sn=f0072cbd60122675efc93595cde2586a&chksm=cf3698a11b916768123bd6d34449df56b275d1aa3047a18160d4fee0bbd0d8a217a946051233#rd",
+          "published_at": "2026-12-07"
         }
       ]
     },
