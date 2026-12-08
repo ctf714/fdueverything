@@ -42,3 +42,6 @@ node_modules/
 
 # CodeBuddy 工具数据
 .codebuddy/
+
+# 本地比赛提交打包目录（含高分辨率海报/PDF/PPTX成品）
+competition_materials/

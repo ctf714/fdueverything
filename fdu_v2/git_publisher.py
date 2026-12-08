@@ -71,7 +71,7 @@ def _run_git(
 
 def _get_current_branch() -> str:
     r = _run_git(["rev-parse", "--abbrev-ref", "HEAD"])
-    return (r.stdout or "").strip() if r.returncode == 0 else "v2"
+    return (r.stdout or "").strip() if r.returncode == 0 else "main"
 
 
 def _get_repo_slug(remote: str = "origin") -> str:
@@ -166,7 +166,7 @@ def mount_github_action(remote: str = "origin", branch: str = "") -> Dict[str, A
     提交并推送 .github/workflows/deploy-pages.yml，并将 GitHub Pages 切换为 GitHub Actions 模式。
     需要本地 Git/gh 令牌具备 workflow 权限（可执行 `gh auth refresh -h github.com -s workflow` 授权）。
     """
-    cur_branch = (branch or _get_current_branch() or "v2").strip()
+    cur_branch = (branch or _get_current_branch() or "main").strip()
     wf_abs = os.path.join(ROOT_DIR, WORKFLOW_REL_PATH)
     if not os.path.exists(wf_abs):
         return {"ok": False, "message": f"未找到工作流文件 {WORKFLOW_REL_PATH}"}
@@ -201,6 +201,18 @@ def mount_github_action(remote: str = "origin", branch: str = "") -> Dict[str, A
         return sw
 
     if repo:
+        try:
+            _run_cmd(
+                [
+                    "gh", "api", "-X", "POST",
+                    f"repos/{repo}/environments/github-pages/deployment-branch-policies",
+                    "-f", f"name={cur_branch}", "-f", "type=branch",
+                ],
+                clean_proxy=True,
+                timeout=20,
+            )
+        except Exception:
+            pass
         try:
             _run_cmd(
                 ["gh", "workflow", "run", "deploy-pages.yml", "--ref", cur_branch],
@@ -249,7 +261,7 @@ def publish_to_github(
     并自动触发 GitHub Actions 或 gh-pages 部署更新线上看板。
     """
     log = progress_cb or (lambda _m: None)
-    cur_branch = (branch or _get_current_branch() or "v2").strip()
+    cur_branch = (branch or _get_current_branch() or "main").strip()
     pages_info = get_pages_status(remote=remote)
     repo = pages_info.get("repo", "")
 

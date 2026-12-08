@@ -2,7 +2,7 @@ name: Deploy FDU Everything to GitHub Pages
 
 on:
   push:
-    branches: ["v2"]
+    branches: ["main"]
     paths:
       - "site/**"
       - ".github/workflows/deploy-pages.yml"
