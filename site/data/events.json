@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-10 21:08:51",
+  "generated_at": "2026-12-11 21:08:32",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动以博士招生、就业招聘和学术讲座为主，多个院系2027年博士“申请-考核”制报名集中在2027年1月截止，就业类项目则多在12月中旬前收尾。最值得关注的时间节点是12月11日医保缴费与AI编程挑战赛作品提交、12月14日“兴青计划”立项申请，以及12月15日西藏选调和国家移民管理局招聘报名截止。",
+    "overview": "近期复旦校园活动以2027年博士研究生“申请-考核”制招生报名为最大热点，多院系集中发布简章，报名截止集中在2027年1月中下旬；同时就业选调、医保缴费、评优申请等事务进入收尾阶段。12月11日至15日有多项报名与材料提交截止，需重点关注。",
     "highlights": [
-      "2026-12-11：第五届上海校园戏剧展演闭幕式在相辉堂举行，含证书颁发、联盟授牌及入围剧目返场演出，需通过复旦文化校历小程序报名。",
-      "2026-12-11：政治学大讲堂第十九期邀请华中师范大学陈军亚教授主讲“现代国家的秩序逻辑”，由国务学院政治学系与陈树渠比较政治发展研究中心主办。",
-      "2026-12-11：诗里照见——诗歌疗愈工作坊由艺术研究院主办，艺术哲学博士生池冬琤带领，通过诗句、彩墨与感官联想引导情绪表达与自我整合。",
-      "即将截止提醒：2027年度上海市大学生居民医保参保缴费12月11日8:00截止；“智汇复旦”AI编程挑战赛作品提交12月11日截止；全国大学生英语翻译大赛报名12月11日23:59截止；管理学院“兴青计划”立项申请12月14日12:00截止；西藏定向选调报名12月15日18:30截止；国家移民管理局直属事业单位招聘报名12月15日17:00截止。"
+      "2026年12月11日当天多场讲座与活动并行：政治学大讲堂两期连讲、FSLSeminar逻辑学讨论班、全球南方比较发展系列讲座，以及第五届上海校园戏剧展演闭幕式在相辉堂举行。",
+      "2027年博士研究生招生全面启动：复旦研招及新闻、经济、法学、外文、未来信息创新、国际文化交流等学院均采用“申请-考核”制，网上报名截止2027年1月20日17:00，报名费250元。",
+      "就业与选拔机会密集：西藏定向选调（12月15日18:30截止）、国家移民管理局事业单位招聘（12月15日17:00截止）均面向2027届毕业生，需经院系推荐或网上报名。",
+      "即将截止提醒：上海市大学生居民医保缴费12月11日8:00截止；全国大学生英语翻译大赛报名12月11日23:59截止；留学生延期退宿登记12月11日17:00截止；学生会期末评优申请12月13日24:00截止；外文学院社会实践结项材料12月13日18:00截止；管院“兴青计划”立项申请12月14日12:00截止。"
     ],
-    "generated_at": "2026-12-10 21:08:51"
+    "generated_at": "2026-12-11 21:08:32"
   },
   "event_types": {
     "lecture": {
@@ -5071,6 +5071,69 @@
       ]
     },
     {
+      "id": 252,
+      "title": "复旦大学学生会2026-2027学年第一学期期末评优申请",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学学生会启动2026-2027学年第一学期期末评优，评选优秀志愿活动组组长、优秀志愿者及特色评优志愿者，参评者需填写自评问卷，由组织建设部按量化评分制确定名单。",
+      "highlights": [
+        "评优项目：优秀志愿活动组组长、优秀志愿者、特色评优（最佳文案/视觉/联络/场务）",
+        "申请截止：12月13日24:00前扫描二维码填写自评问卷"
+      ],
+      "start_date": "2026-12-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-13 24:00",
+      "location": "线上问卷",
+      "campus": "线上",
+      "audience": "复旦大学学生会志愿活动组组长及全体志愿者",
+      "source_name": "复旦大学学生会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344767&idx=1&sn=b330ee12ff3a2ef720d02742677e4d5c&chksm=bf11439d7b7f5a9c646e208597031239a1fbcfb35457aa318e5b5347fa53ef28ce8339abc99f#rd",
+      "published_at": "2026-12-10",
+      "sources": [
+        {
+          "name": "复旦大学学生会",
+          "category": "学生社团",
+          "title": "期末评优丨冬日拾光 启程新章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344767&idx=1&sn=b330ee12ff3a2ef720d02742677e4d5c&chksm=bf11439d7b7f5a9c646e208597031239a1fbcfb35457aa318e5b5347fa53ef28ce8339abc99f#rd",
+          "published_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "title": "未来信息创新学院2027年博士研究生“申请-考核”制网上报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学未来信息创新学院启动2027年博士研究生“申请-考核”制招生，考生需在复旦大学研究生报考服务系统完成网上报名并提交申请材料，通过材料审核后进入复试考核。",
+      "highlights": [
+        "报名时间：2026年12月10日至2027年1月20日",
+        "报名平台：复旦大学研究生报考服务系统（https://gsas.fudan.edu.cn）",
+        "复试暂定2027年3月现场面试"
+      ],
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-20",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-20",
+      "location": "复旦大学研究生报考服务系统（线上）",
+      "campus": "线上",
+      "audience": "符合报考条件的博士研究生考生",
+      "source_name": "复旦大学未来信息创新学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxODc1ODU5Ng==&mid=2247534688&idx=1&sn=e1204bf453da355418ff554b6f124e6c&chksm=f8e1fa2ffddf87cb98d79b3ff5a8ab64c71ca487c18f7200ebb3b850f31acd75f7357a1eff33#rd",
+      "published_at": "2026-12-10",
+      "sources": [
+        {
+          "name": "复旦大学未来信息创新学院",
+          "category": "院系研究",
+          "title": "关注！未来信息创新学院2027年博士研究生招生“申请-考核”制选拔办法",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODc1ODU5Ng==&mid=2247534688&idx=1&sn=e1204bf453da355418ff554b6f124e6c&chksm=f8e1fa2ffddf87cb98d79b3ff5a8ab64c71ca487c18f7200ebb3b850f31acd75f7357a1eff33#rd",
+          "published_at": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": 242,
       "title": "国际中文教育专业博士2027年“申请-考核”制报名",
       "event_type": "signup_deadline",
@@ -5254,6 +5317,37 @@
           "title": "学无止境，步履不停——校内学习资源一周集锦1208 | 终身学习",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510710&idx=1&sn=da6bd5cfbef991fcf1e299b5c229efb2&chksm=ce95d0fde5ae0c583a871dd0c085a9362a9e1a23470e955663a639d6ce2404ff26d89eeae75d#rd",
           "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "title": "复旦大学2027年博士研究生网上报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦研招发布2027年博士研究生网上报名须知，考生需通过研究生报考服务系统完成报名、缴费并上传申请材料，报名费250元。",
+      "highlights": [
+        "报名时间2026年12月10日至2027年1月20日",
+        "上海医学院报名时间为2026年12月25日至2027年1月31日"
+      ],
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-20",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "deadline": "2027-01-20 17:00",
+      "location": "复旦大学研究生招生网研究生报考服务系统",
+      "campus": "线上",
+      "audience": "博士研究生考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490059&idx=1&sn=91bdea2d2ac3dffb245272415fd024cc&chksm=c38bda3e0ddcc9f2d83f8cde007ae3ecd771cb8229fa5ead551cf05244a147c90f423c58764f#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学2027年博士研究生招生网上报名须知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490059&idx=1&sn=91bdea2d2ac3dffb245272415fd024cc&chksm=c38bda3e0ddcc9f2d83f8cde007ae3ecd771cb8229fa5ead551cf05244a147c90f423c58764f#rd",
+          "published_at": "2026-12-11"
         }
       ]
     },
@@ -5598,6 +5692,37 @@
           "title": "全球南方比较发展系列讲座 | 扎赫兰和唐敏：桑给巴尔建筑遗产保护与中国援坦“建筑交往”",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451719&idx=1&sn=166536928f5dc377c07f9b2d10ce91b4&chksm=819afe6b4cce0c6db315411467620bb1fb66233d804f1d5b4abba893373ab7c34186e4c82148#rd",
           "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "title": "政治学大讲堂第二十期：微观政治研究单位再定位",
+      "event_type": "lecture",
+      "summary": "复旦大学国际关系与公共事务学院政治学系与陈树渠比较政治发展研究中心主办政治学大讲堂第二十期，邀请华中师范大学徐勇教授主讲“超越国家和个体：微观政治研究单位再定位”，陈周旺教授主持。",
+      "highlights": [
+        "主讲人：徐勇（华中师范大学资深教授、教育部“长江学者”特聘教授）",
+        "时间：2026年12月11日15:30-17:30，地点：文科楼615"
+      ],
+      "start_date": "2026-12-11",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "17:30",
+      "deadline": "",
+      "location": "文科楼615",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦国务学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451726&idx=1&sn=2178fd56d36bc47ae9c7eb5483b6fe8f&chksm=81a44a83f4f12d72ecb8cba590bd2e7b1aca7a4fc742d49bb6212499781055eb154e630eb99c#rd",
+      "published_at": "2026-12-10",
+      "sources": [
+        {
+          "name": "复旦国务学院",
+          "category": "院系研究",
+          "title": "讲座预告 | 超越国家和个体：微观政治研究单位再定位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451726&idx=1&sn=2178fd56d36bc47ae9c7eb5483b6fe8f&chksm=81a44a83f4f12d72ecb8cba590bd2e7b1aca7a4fc742d49bb6212499781055eb154e630eb99c#rd",
+          "published_at": "2026-12-10"
         }
       ]
     },
@@ -6838,6 +6963,38 @@
           "category": "院系研究",
           "title": "双选会 | 2027年复旦大学「卓越杯」创新创业大赛项目双选会等你来！",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTcxMzczNA==&mid=2247516436&idx=1&sn=eb486aec5ba6efdc39f5f911bbf25454&chksm=c01a118d3a8094637b918e409a2944bbf483d9e39835e338a5e8c0d6c864db8c68b70413177b#rd",
+          "published_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "title": "孙凝晖院士：人工智能技术与应用讲座",
+      "event_type": "lecture",
+      "summary": "集成电路与微纳电子创新学院举办“荣昶·无界讲堂”，邀请中国工程院院士孙凝晖主讲人工智能技术与应用，分享高性能计算机与智能计算领域的前沿见解。校内师生可通过复旦文化校历小程序报名，凭一卡通入场。",
+      "highlights": [
+        "主讲人：中国工程院院士孙凝晖",
+        "时间：2026年12月15日14:30-16:00，地点：邯郸校区逸夫楼一楼报告厅",
+        "扫码登录复旦文化校历小程序报名，席位有限先到先得"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "",
+      "start_time": "14:30",
+      "end_time": "16:00",
+      "deadline": "",
+      "location": "复旦大学邯郸校区逸夫楼一楼报告厅",
+      "campus": "邯郸",
+      "audience": "校内师生",
+      "source_name": "集成电路与微纳电子创新学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzNTc5NDA0MQ==&mid=2247485247&idx=1&sn=1e995cf1f21158ce1f8da31323a0a461&chksm=c3a7e84dd77f243bb147781476c4aa59585399b2c13a83c70dce0ec26e67dc2a43c6b9edf97c#rd",
+      "published_at": "2026-12-10",
+      "sources": [
+        {
+          "name": "集成电路与微纳电子创新学院",
+          "category": "院系研究",
+          "title": "荣昶·无界讲堂报名丨孙凝晖：人工智能技术与应用",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTc5NDA0MQ==&mid=2247485247&idx=1&sn=1e995cf1f21158ce1f8da31323a0a461&chksm=c3a7e84dd77f243bb147781476c4aa59585399b2c13a83c70dce0ec26e67dc2a43c6b9edf97c#rd",
           "published_at": "2026-12-10"
         }
       ]
