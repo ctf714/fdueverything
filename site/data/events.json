@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-11 21:08:32",
+  "generated_at": "2026-12-12 21:08:57",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园活动以2027年博士研究生“申请-考核”制招生报名为最大热点，多院系集中发布简章，报名截止集中在2027年1月中下旬；同时就业选调、医保缴费、评优申请等事务进入收尾阶段。12月11日至15日有多项报名与材料提交截止，需重点关注。",
+    "overview": "近期复旦校园活动密集，博士招生“申请-考核”制报名成为高频主题，多院系截止日期集中在2027年1月；学术讲座与论坛同样活跃，12月12日当天脑机接口、思想史、艺术哲学等多场论坛集中举行。最值得关注的时间节点是12月13日至15日多项报名与材料提交截止，以及2027年1月20日博士报名统一截止。",
     "highlights": [
-      "2026年12月11日当天多场讲座与活动并行：政治学大讲堂两期连讲、FSLSeminar逻辑学讨论班、全球南方比较发展系列讲座，以及第五届上海校园戏剧展演闭幕式在相辉堂举行。",
-      "2027年博士研究生招生全面启动：复旦研招及新闻、经济、法学、外文、未来信息创新、国际文化交流等学院均采用“申请-考核”制，网上报名截止2027年1月20日17:00，报名费250元。",
-      "就业与选拔机会密集：西藏定向选调（12月15日18:30截止）、国家移民管理局事业单位招聘（12月15日17:00截止）均面向2027届毕业生，需经院系推荐或网上报名。",
-      "即将截止提醒：上海市大学生居民医保缴费12月11日8:00截止；全国大学生英语翻译大赛报名12月11日23:59截止；留学生延期退宿登记12月11日17:00截止；学生会期末评优申请12月13日24:00截止；外文学院社会实践结项材料12月13日18:00截止；管院“兴青计划”立项申请12月14日12:00截止。"
+      "12月12日，第十四届长三角青年传播学者论坛、首届中国保险创新与投资CEO论坛、脑机接口科创先锋论坛及第六届中国思想史研讨会等多场学术活动同日举行，覆盖智能传播、保险投资、类脑智能与知识史等前沿议题。",
+      "12月12日，复旦港澳校友学术沙龙与MPA招生推介会（香港场）、国金EMF北京招生宣讲会同步开展，招生推介与校友网络活动跨地域联动。",
+      "12月12日，艺术、哲学与科技人文论坛暨张晴新书分享会举办，围绕“策展人在中国”展开艺术家与学者对谈，并分享《中国当代艺术：一个策展人的实践》。",
+      "即将截止提醒：复旦大学学生会期末评优申请12月13日24:00截止；外文学院秋季社会实践结项材料12月13日18:00截止；管理学院“兴青计划”立项申请12月14日12:00截止；西藏定向选调报名12月15日18:30截止；国家移民管理局事业单位招聘报名12月15日17:00截止。"
     ],
-    "generated_at": "2026-12-11 21:08:32"
+    "generated_at": "2026-12-12 21:08:57"
   },
   "event_types": {
     "lecture": {
@@ -6689,6 +6689,37 @@
       ]
     },
     {
+      "id": 253,
+      "title": "武汉大学2027年辅导员及管理人员招聘宣讲会",
+      "event_type": "activity_start",
+      "summary": "武汉大学面向复旦学子举办2027年学生辅导员和专职管理人员招聘宣讲会，介绍招聘岗位与政策，有意向的毕业生可到场了解并咨询。",
+      "highlights": [
+        "武汉大学2027年辅导员及专职管理人员招聘",
+        "12月14日10:00-11:30于叶耀珍楼202"
+      ],
+      "start_date": "2026-12-14",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "deadline": "",
+      "location": "叶耀珍楼202",
+      "campus": "邯郸",
+      "audience": "全校师生（尤其毕业生）",
+      "source_name": "复旦iJob协会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247531024&idx=1&sn=18ac640bfc178bc1e2f77a9d709d7342&chksm=c196f147fc1bc329f78a78fefd2cf6f34cff9a2a43e6e6b236a458b4653618e77f63ab5cc75f#rd",
+      "published_at": "2026-12-12",
+      "sources": [
+        {
+          "name": "复旦iJob协会",
+          "category": "就业校友",
+          "title": "每日宣讲预告丨12月14日校招宣讲会信息汇总",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Nzk2ODUwNw==&mid=2247531024&idx=1&sn=18ac640bfc178bc1e2f77a9d709d7342&chksm=c196f147fc1bc329f78a78fefd2cf6f34cff9a2a43e6e6b236a458b4653618e77f63ab5cc75f#rd",
+          "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": 238,
       "title": "乌云毕力格讲座：16世纪蒙古政教二道建构",
       "event_type": "lecture",
@@ -6747,6 +6778,37 @@
           "title": "讲座预告｜王歌：出生作为开端——母性伦理的哲学奠基",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597742&idx=1&sn=4e5c2cf4582c21ba665aee4894614f93&chksm=85c48a1a5a5360517f816bd1b39430c2587edc2e4a27c0aa0a9b9fd224b62a3dd2228dd8d646#rd",
           "published_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "title": "上海市气象局实践参访招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学地方发展研究促进会组织赴上海市气象局参访，通过实地参观、业务介绍和座谈交流了解气象公共服务与地方发展，名额有限先到先得。",
+      "highlights": [
+        "座谈涵盖农业气象服务、防灾减灾、太湖流域区域协作",
+        "12月15日下午从江湾校区出发，扫码入群报名"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "上海市气象局",
+      "campus": "江湾",
+      "audience": "高校学生",
+      "source_name": "复旦大学学生社团",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTQ1MDMxMg==&mid=2247497349&idx=1&sn=a5f5021c3693195dba8c1157d83bf3e0&chksm=c52228d1af172c04de526d10b0f3fc0d792fb5626599e08ae7ff2674e623ad49dbc5796f4dd4#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦大学学生社团",
+          "category": "学生社团",
+          "title": "2026年秋季上海市气象局实践参访招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTQ1MDMxMg==&mid=2247497349&idx=1&sn=a5f5021c3693195dba8c1157d83bf3e0&chksm=c52228d1af172c04de526d10b0f3fc0d792fb5626599e08ae7ff2674e623ad49dbc5796f4dd4#rd",
+          "published_at": "2026-12-11"
         }
       ]
     },
@@ -6906,6 +6968,37 @@
       ]
     },
     {
+      "id": 257,
+      "title": "冬日健康咨询与体检报告解读",
+      "event_type": "activity_start",
+      "summary": "总务处联合医管处邀请华山、中山等多家附属医院专家走进校园，提供健康咨询和体检报告解读服务，师生可携带病历或体检报告现场参与。",
+      "highlights": [
+        "多科室专家现场坐诊",
+        "提供体检报告解读服务"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "",
+      "start_time": "12:30",
+      "end_time": "14:30",
+      "deadline": "",
+      "location": "邯郸校区光华楼一楼学生活动广场",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦总务",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MTg1MjgyOA==&mid=2451850424&idx=1&sn=90d8aac84630c57699f8af3af8da1a2a&chksm=b042822005c6c1b2643ed40b3e806f18c723b133eb5601f78225391150b8d758d529c9e3584c#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦总务",
+          "category": "学校部门",
+          "title": "@FDUers：冬日里的一份健康关怀，请查收",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTg1MjgyOA==&mid=2451850424&idx=1&sn=90d8aac84630c57699f8af3af8da1a2a&chksm=b042822005c6c1b2643ed40b3e806f18c723b133eb5601f78225391150b8d758d529c9e3584c#rd",
+          "published_at": "2026-12-11"
+        }
+      ]
+    },
+    {
       "id": 165,
       "title": "华为练秋湖研发中心企业参访",
       "event_type": "activity_start",
@@ -7058,6 +7151,37 @@
           "title": "「信启未来 产业洞察」·互联网技术篇（五）| 腾讯（上海滨江大厦）企业参访报名开启",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534458&idx=1&sn=e2cc5cacfb2bfe98150ff1ec6008a834&chksm=ced64f1fb7dda96a99cf97e6cee3229f6913afc26ffc0f204d3473c2e4da9c8ec19dba94bca4#rd",
           "published_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "title": "国家外汇管理局中央外汇业务中心2027校园招聘宣讲",
+      "event_type": "recruitment",
+      "summary": "国家外汇管理局中央外汇业务中心面向复旦学生开展2027届校园招聘宣讲，介绍岗位与招聘流程，有意向的同学可到场了解并投递。",
+      "highlights": [
+        "国家外汇管理局中央外汇业务中心2027校招",
+        "12月16日18:30，提前半小时签到"
+      ],
+      "start_date": "2026-12-16",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "deadline": "",
+      "location": "叶耀珍楼202",
+      "campus": "邯郸",
+      "audience": "全校学生",
+      "source_name": "复旦就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247514994&idx=1&sn=bd25a3b74ce4ff96c67a065835388156&chksm=cf4161e61b1885431f9888affba926faaa1480d45b06bf9418c661279fe2b51a90cb614d91de#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦就业",
+          "category": "就业校友",
+          "title": "国家外汇管理局中央外汇业务中心2027校园招聘",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247514994&idx=1&sn=bd25a3b74ce4ff96c67a065835388156&chksm=cf4161e61b1885431f9888affba926faaa1480d45b06bf9418c661279fe2b51a90cb614d91de#rd",
+          "published_at": "2026-12-11"
         }
       ]
     },
@@ -7244,6 +7368,37 @@
           "title": "12.19-20 重装卖柴岙｜水杉林下的夜晚",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506655&idx=1&sn=c1059cac5b83b00d4f1bf2117d4d32e1&chksm=cf496c148051e9b832710ab62350eb29721f5c8873a40c81afe669fedc50d21d5e0c3a7dee92#rd",
           "published_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "title": "复旦管理大视野走进宁波暨宁波校友联络处2026年会",
+      "event_type": "lecture",
+      "summary": "复旦管院在宁波举办管理大视野论坛与校友年会，围绕跨境融资、企业出海与汽车产业链智能化展开主题演讲和圆桌对话，并设项目巡展与报考咨询，需报名参加。",
+      "highlights": [
+        "张付强、卫田、叶凯等主讲，聚焦企业出海与汽车产业链",
+        "12月19日13:30论坛、18:15年会，需报名"
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "20:00",
+      "deadline": "",
+      "location": "宁波东钱湖华茂希尔顿酒店",
+      "campus": "校外",
+      "audience": "校友及外部嘉宾",
+      "source_name": "复旦管院校友中心",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyMzUxNTQ3Mw==&mid=2247605325&idx=1&sn=4189f3cde41c75b8fd3db5695330c2b7&chksm=c0bab429296c0f4f804e57b6ad22f7efe2bfd33ed1e7ee2e04fb0b3bfc1e08080db6e5bfcd69#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦管院校友中心",
+          "category": "学校部门",
+          "title": "12月19日·宁波 | 复旦管理大视野走进宁波暨复旦大学管理学院宁波校友联络处",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzUxNTQ3Mw==&mid=2247605325&idx=1&sn=4189f3cde41c75b8fd3db5695330c2b7&chksm=c0bab429296c0f4f804e57b6ad22f7efe2bfd33ed1e7ee2e04fb0b3bfc1e08080db6e5bfcd69#rd",
+          "published_at": "2026-12-11"
         }
       ]
     },
@@ -7554,6 +7709,37 @@
           "title": "招生简章 | 复旦大学“未来学者体验计划”·2027全国高中生AI+新工科冬令营",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkyOA==&mid=2247488214&idx=1&sn=05d7c889bd0e2dbd55ed02425181e2a9&chksm=fd73c292103dbd6311a21b4d624d4a55d17efaf725ba38848fef33fc72faec024943e81c19e1#rd",
           "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "title": "元旦重装千八穿越徒步",
+      "event_type": "activity_start",
+      "summary": "复旦大学登山探险协会组织12.31-1.3重装穿越浙江千八线路，全程约45公里、爬升超3000米，难度极大，需通过小程序报名并加入预报名群。",
+      "highlights": [
+        "华东第一虐重装线路，领队爆米花",
+        "费用540元/人，限24+3人"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-03",
+      "start_time": "18:30",
+      "end_time": "",
+      "deadline": "2026-12-22 20:00",
+      "location": "浙江龙泉、庆元千八线路（复旦正门集合出发）",
+      "campus": "邯郸",
+      "audience": "全校师生（本校及本社成员优先）",
+      "source_name": "复旦大学登山探险协会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf8af83911f4338b81ad3d65bf47c13ba3f5c349a1d132e27c476db3d1cb99b2e7bf940e4e77#rd",
+      "published_at": "2026-12-11",
+      "sources": [
+        {
+          "name": "复旦大学登山探险协会",
+          "category": "学生社团",
+          "title": "12.31-1.3重装千八｜新的一年继续拉练！",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf8af83911f4338b81ad3d65bf47c13ba3f5c349a1d132e27c476db3d1cb99b2e7bf940e4e77#rd",
+          "published_at": "2026-12-11"
         }
       ]
     },
