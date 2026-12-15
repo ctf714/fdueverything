@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-14 21:08:27",
+  "generated_at": "2026-12-15 21:08:29",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，多数截止2027年1月20日；同时就业选调、寒假续住缴费等事务性节点密集，12月15日西藏选调、国家移民管理局招聘及12月17日留学生续住缴费为最紧迫提醒。学术讲座、音乐剧演出与AI编程挑战赛路演等活动在12月14—15日集中登场，期末复习保障同步跟进。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为最集中主题，研招及各院系报名多截止于2027年1月10日至20日；同时基层就业选调、事业单位招聘进入冲刺期，西藏定向选调、国家移民管理局招聘均于今日（12月15日）截止，喀什招才引智明日截止。校园活动方面，AI编程挑战赛路演颁奖、华为练秋湖参访、脑科学前沿讲座、冬日健康咨询及音乐剧《梦断花都》学生票等集中在本周，另有“荣昶学者”公示至12月21日。",
     "highlights": [
-      "12月14日当天多场学术活动：生命科学学院植物表观遗传前沿报告、历史学系乌云毕力格“16世纪蒙古政教二道建构”讲座、哲学学院王歌“出生作为开端：母性伦理的哲学奠基”讲座，以及中华文明国际研究中心近代学术史四讲捐赠仪式。",
-      "12月15日“智汇复旦”AI编程挑战赛线下路演与颁奖在收官环节集中展示优秀作品；同日上海市气象局实践参访招募、英文原版音乐剧《梦断花都》上海站演出及学生票信息同步开放。",
-      "2027年博士招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制须知，报名费250元，多数截止2027年1月20日17:00，外文学院为1月10日。",
-      "即将截止提醒：12月15日18:30西藏自治区2027年度定向选调报名（需院系与学校就业部门审核推荐）、12月15日17:00国家移民管理局直属事业单位招聘27名事业编制人民警察报名；12月17日自费留学生2027年寒假春季学期续住缴费截止，逾期视为放弃住宿资格。"
+      "【今日截止】西藏自治区2027年度定向选调（12月15日18:30）与国家移民管理局直属事业单位招聘（12月15日17:00）均于今日截止，喀什地区招才引智12月16日18:00截止，有意赴基层或事业单位就业的应届生须抓紧完成网上报名。",
+      "【博士招生】复旦大学2027年博士研究生网上报名及各院系“申请-考核”制招生同步启动，研招统一报名截止2027年1月20日17:00，外文学院较早截止于2027年1月10日，报名费250元，考生须提前联系导师并准备申请材料。",
+      "【校园活动】12月15日“智汇复旦”AI编程挑战赛线下路演与颁奖、孙凝晖院士人工智能技术与应用讲座、脑科学前沿讲座、冬日健康咨询与体检报告解读同日举行；华为练秋湖研发中心参访限40人，需江湾校区统一乘车。",
+      "【即将截止提醒】外国留学生2027年寒假春季学期续住缴费12月17日截止，逾期视为放弃住宿资格；国务学院“荣昶学者”奖学金55人拟推荐名单公示至12月21日，公示期内可实名反映异议。"
     ],
-    "generated_at": "2026-12-14 21:08:27"
+    "generated_at": "2026-12-15 21:08:29"
   },
   "event_types": {
     "lecture": {
@@ -3106,6 +3106,37 @@
           "title": "集智创芯·科创周丨从竞赛分享到工程实践，满满一周活动等你来！",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247508982&idx=1&sn=c4c60d2e756d92a1f2263205e5e87d05&chksm=ea6ef8089ef122e6c8ae3f590bc3f1947c5210dccb402cb7b03eb14ab29bbdf72e19ba3eba02#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "title": "喀什地区2026年招才引智报名",
+      "event_type": "signup_deadline",
+      "summary": "喀什地区面向全国引进企事业单位急需紧缺人才214人（事业单位206人、企业8人），硕士研究生及以上应届毕业生可网上报名，每人限报1个岗位，报名截止12月16日18:00。",
+      "highlights": [
+        "引进214人，事业单位206人、企业8人",
+        "网上报名截止2026-12-16 18:00，每人限报1个岗位"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "",
+      "start_time": "10:30",
+      "end_time": "18:00",
+      "deadline": "2026-12-16 18:00",
+      "location": "线上报名系统（https://ces.kstalent.cn/kashi/zcyz.php）",
+      "campus": "线上",
+      "audience": "硕士研究生及以上应届毕业生（2025-2027届）",
+      "source_name": "复旦基层就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562973&idx=1&sn=59159a5b629001498f7cd67db02ad2fd&chksm=f8f6b48bf128d8c9c9dfc7c4c46ebc61041601889bbeed8d8a63daefdc951e70da794c7472b2#rd",
+      "published_at": "2026-12-14",
+      "sources": [
+        {
+          "name": "复旦基层就业",
+          "category": "就业校友",
+          "title": "招聘公告｜喀什地区2026年“才聚喀什·智惠丝路”招才引智公告",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562973&idx=1&sn=59159a5b629001498f7cd67db02ad2fd&chksm=f8f6b48bf128d8c9c9dfc7c4c46ebc61041601889bbeed8d8a63daefdc951e70da794c7472b2#rd",
+          "published_at": "2026-12-14"
         }
       ]
     },
@@ -6844,6 +6875,37 @@
       ]
     },
     {
+      "id": 272,
+      "title": "2027年度“荣昶学者”奖学金拟推荐名单公示",
+      "event_type": "vote_deadline",
+      "summary": "复旦国务学院公示2027年度“荣昶学者”全球治理人才培养项目奖学金55名拟推荐学生名单，公示期内可实名邮件反映异议。",
+      "highlights": [
+        "公示55名拟推荐学生名单",
+        "公示期2026年12月15日至12月21日，异议邮箱fdu_rongchang@163.com"
+      ],
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-21",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-21",
+      "location": "线上",
+      "campus": "线上",
+      "audience": "全校师生",
+      "source_name": "复旦国务学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=1&sn=deaf15435be81513f82771f45e5111aa&chksm=81e89aa347e6d57a80ae8b1559d078ab0acf4a269e840ed36b18c9656c7d6b0aece2dee42d12#rd",
+      "published_at": "2026-12-15",
+      "sources": [
+        {
+          "name": "复旦国务学院",
+          "category": "院系研究",
+          "title": "公示 | 2027年度复旦大学“荣昶学者”全球治理人才培养项目奖学金拟推荐名单",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=1&sn=deaf15435be81513f82771f45e5111aa&chksm=81e89aa347e6d57a80ae8b1559d078ab0acf4a269e840ed36b18c9656c7d6b0aece2dee42d12#rd",
+          "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
       "id": 258,
       "title": "上海市气象局实践参访招募",
       "event_type": "recruitment",
@@ -7275,6 +7337,37 @@
           "title": "美育课堂｜在指尖，遇见一只毛茸茸的小狗",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534475&idx=1&sn=328b21c05d6d34be6191fb25335be694&chksm=ce67554769fa645de5827c31d255f103df27b80acea408dbfff5c0ea9745c8a2833049664bcf#rd",
           "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "title": "话剧九人《春逝》复旦专场演出",
+      "event_type": "performance",
+      "summary": "公共艺术课堂第155课联合上海银行文化之夜，邀请话剧九人带来《春逝》复旦专场演出，为师生呈现一场高质量话剧艺术体验。",
+      "highlights": [
+        "话剧九人《春逝》复旦专场",
+        "公共艺术课堂第155课·上海银行文化之夜"
+      ],
+      "start_date": "2026-12-16",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "全校师生",
+      "source_name": "公共艺术课堂",
+      "source_category": "讲座平台",
+      "article_url": "weread://MP_WXS_2395020375/MP_WXS_2395020375_2N4OJVeFHSxXB-MKtLiYJw",
+      "published_at": "2026-12-15",
+      "sources": [
+        {
+          "name": "公共艺术课堂",
+          "category": "讲座平台",
+          "title": "【明日活动】上海银行·文化之夜｜公共艺术课堂第155课·雪中春信——话剧九人《春逝》复旦专场",
+          "url": "weread://MP_WXS_2395020375/MP_WXS_2395020375_2N4OJVeFHSxXB-MKtLiYJw",
+          "published_at": "2026-12-15"
         }
       ]
     },
@@ -7740,6 +7833,68 @@
           "title": "12.20 轻装米堆山半日线｜把冬至前的最后一抹橘子海，装进半天里",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506697&idx=1&sn=554bb97267734ce0cfdb94d314e883dc&chksm=cfadda644a69e87416736362fd182690f2940ec8aefdaac91bbbfc328b88c78abb965cde91b2#rd",
           "published_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "title": "运动江湾快闪挑战赛第四期",
+      "event_type": "sports",
+      "summary": "复旦大学学生社团在江湾校区举办快闪挑战赛第四期，以撑、卷等趣味运动项目鼓励师生参与锻炼，展现活力。",
+      "highlights": [
+        "运动江湾快闪挑战赛第四期",
+        "撑起活力、卷出精彩趣味挑战"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "江湾校区",
+      "campus": "江湾",
+      "audience": "全校师生",
+      "source_name": "复旦大学学生社团",
+      "source_category": "学生社团",
+      "article_url": "weread://MP_WXS_3975450312/MP_WXS_3975450312_H1~TG3vHuLKMtm5LRGtfEA",
+      "published_at": "2026-12-15",
+      "sources": [
+        {
+          "name": "复旦大学学生社团",
+          "category": "学生社团",
+          "title": "121，向前进丨 运动江湾，“撑” 起活力 “卷” 出精彩，快闪挑战赛第四期来啦",
+          "url": "weread://MP_WXS_3975450312/MP_WXS_3975450312_H1~TG3vHuLKMtm5LRGtfEA",
+          "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "title": "脑科学前沿学术讲座（12月22日）",
+      "event_type": "lecture",
+      "summary": "复旦大学脑科学研究院举办脑科学前沿学术讲座，聚焦脑科学领域最新研究进展，面向师生开放，具体主题与主讲人详见原文。",
+      "highlights": [
+        "主办：复旦大学脑科学研究院",
+        "时间：12月22日"
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "",
+      "source_name": "复旦大学脑科学研究院",
+      "source_category": "院系研究",
+      "article_url": "weread://MP_WXS_3294656782/MP_WXS_3294656782_LjcnXiAn-gKJ1~zSewRBQQ",
+      "published_at": "2026-12-15",
+      "sources": [
+        {
+          "name": "复旦大学脑科学研究院",
+          "category": "院系研究",
+          "title": "【讲座】脑科学前沿学术讲座（12月22日）",
+          "url": "weread://MP_WXS_3294656782/MP_WXS_3294656782_LjcnXiAn-gKJ1~zSewRBQQ",
+          "published_at": "2026-12-15"
         }
       ]
     },
