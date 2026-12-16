@@ -525,14 +525,16 @@
 
         const colStart = sKey <= wStartKey ? 0 : Math.max(0, Math.min(6, daysDiff(wStartKey, sKey)));
         const colEnd = eKey >= wEndKey ? 6 : Math.max(colStart, Math.min(6, daysDiff(wStartKey, eKey)));
+        const totalDays = Math.max(1, daysDiff(sKey, eKey) + 1);
         segs.push({
           event: e,
           colStart,
           colEnd,
           span: colEnd - colStart + 1,
+          totalDays,
           contLeft: sKey < wStartKey,
           contRight: eKey > wEndKey,
-          isMulti: eKey > sKey,
+          isMulti: totalDays > 1,
         });
 
         for (let c = colStart; c <= colEnd; c++) {
@@ -542,7 +544,14 @@
         }
       }
 
-      segs.sort((a, b) => (b.span - a.span) || (a.colStart - b.colStart) || a.event.title.localeCompare(b.event.title));
+      // 优先展示当天独有（单日）活动，其次短周期跨天活动，最后长期持续活动，避免被长期活动占满整周
+      segs.sort((a, b) =>
+        (a.totalDays - b.totalDays) ||
+        (a.span - b.span) ||
+        (a.colStart - b.colStart) ||
+        (a.event.start_time || "99:99").localeCompare(b.event.start_time || "99:99") ||
+        a.event.title.localeCompare(b.event.title)
+      );
 
       const laneOccupied = [];
       const placed = [];
@@ -618,7 +627,17 @@
     });
     $("calGrid").querySelectorAll(".cal-more-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const list = dayEventsMap.get(btn.dataset.day) || [];
+        const rawList = dayEventsMap.get(btn.dataset.day) || [];
+        const durOf = (ev) => {
+          const s = ev.start_date;
+          const en = (ev.end_date && ev.end_date >= s) ? ev.end_date : s;
+          return Math.max(1, daysDiff(s, en) + 1);
+        };
+        const list = [...rawList].sort((a, b) =>
+          (durOf(a) - durOf(b)) ||
+          (a.start_time || "99:99").localeCompare(b.start_time || "99:99") ||
+          a.title.localeCompare(b.title)
+        );
         if (list.length) openDayList(btn.dataset.day, list);
       });
     });
