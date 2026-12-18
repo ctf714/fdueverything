@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-17 21:08:54",
+  "generated_at": "2026-12-18 21:08:46",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为最大热点，研招及各院系集中发布报名须知，多数院系截止2027年1月20日17:00，外文学院为1月10日；同时，定向选调生报名、寒假续住缴费、海外讲习班与志愿讲解员招募等事务性节点密集，12月17日当天还有多场讲座与招聘活动，值得关注。",
+    "overview": "近期复旦校园资讯以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系多批次报名集中在2027年1月10日至20日截止；同时，2027届定向选调生与“青选计划”报名进入倒计时，12月21日至24日陆续截止。学术讲座、论坛与演出密集，12月18日至19日有俄国史讲座、纪录片放映、现代舞首演、整合心理学论坛及国际金融高峰论坛等，2027年全国硕士研究生招生考试于12月19日至20日举行。",
     "highlights": [
-      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招及经济、新闻、法学、外文、国际文化交流、未来信息创新等院系均已发布报名须知，多数院系截止2027年1月20日17:00，外文学院截止2027年1月10日，报名费250元，需通过研究生报考服务系统提交材料。",
-      "2026年12月17日当天活动密集：陕西省2027年度定向选调宣讲会10:00在邯郸校区叶耀珍楼202举行；上海市2027届高校毕业生冬季招聘会（临港专场）提供7000+岗位；另有“青年陈望道的专业选择与婚恋观”江湾思想汇、李忠伟“神经电子与感知行动论”讲座、黄效文“我的探险生涯”讲座及UNDP《2026年人类发展报告》校园分享会。",
-      "多项事务性截止临近：自费留学生2027年寒假春季学期续住缴费12月17日截止；国务学院“荣昶学者”奖学金拟推荐名单公示12月21日截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；山西省2027届定向选调生报名12月21日18:00截止；河南省定向选调生报名12月23日18:00截止；国务学院“比较治理”海外讲习班报名12月25日24:00截止。",
-      "就业与招聘持续升温：中核海洋、上海票据交易所2027年校园招聘于12月17日启动；军事科学院2027年直接引进文职人员报名截止2027年1月31日18:00，面向“双一流”高校全日制博士等人才。"
+      "12月18日，历史学系俄国史系列讲座第6讲“列宁格勒案件再审视（1941-1951）”开讲；同日江湾四季影院放映纪录片《里斯本丸沉没》，桑吉加现代舞《空间间析》在上海国际舞蹈中心首演。",
+      "12月19日，第二届世界哲学日线上学生论坛、第八届整合心理学论坛、首届复旦国际金融高峰论坛（聚焦数字人民币）及“世界大变局中新兴国际组织”研讨会同日举行，学术氛围浓厚。",
+      "2027年博士研究生“申请-考核”制报名已全面启动，复旦研招及未来信息创新学院、国际文化交流学院、法学院、新闻学院、经济学院等院系报名多截止于2027年1月20日17:00，外文学院截止2027年1月10日，报名费250元。",
+      "即将截止提醒：山西省2027届定向选调生报名12月21日18:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；河南省定向选调生报名12月23日18:00截止；青岛市“青选计划”选聘12月24日18:00截止；国务学院“比较治理”海外讲习班报名12月25日24:00截止。"
     ],
-    "generated_at": "2026-12-17 21:08:54"
+    "generated_at": "2026-12-18 21:08:46"
   },
   "event_types": {
     "lecture": {
@@ -7527,6 +7527,38 @@
       ]
     },
     {
+      "id": 310,
+      "title": "青岛市2027年“青选计划”选聘报名",
+      "event_type": "signup_deadline",
+      "summary": "青岛市面向复旦大学等高校选聘2027年全日制应届毕业生300名，含市级机关直属事业单位100名及七区三市事业单位200名，需网上报名并上传院系及就业部门盖章的登记表，12月24日18:00截止。",
+      "highlights": [
+        "选聘300名，面向2027届全日制应届毕业生",
+        "报名及资料上传截止12月24日18:00",
+        "笔试拟于2027年1月下旬在青岛进行"
+      ],
+      "start_date": "2026-12-16",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "18:00",
+      "deadline": "2026-12-24 18:00",
+      "location": "灯塔-青岛组工网站报名系统",
+      "campus": "线上",
+      "audience": "复旦大学2027届全日制应届毕业生",
+      "source_name": "复旦基层就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563005&idx=1&sn=54e1843ee13fde6c1b4b014c36f61b2a&chksm=f8ee10801212bf390aedddab523bce069a09ac803b95e868611c30233ee146843511dbc0fc60#rd",
+      "published_at": "2026-12-17",
+      "sources": [
+        {
+          "name": "复旦基层就业",
+          "category": "就业校友",
+          "title": "选调公告｜青岛市2027年“青选计划”公告",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563005&idx=1&sn=54e1843ee13fde6c1b4b014c36f61b2a&chksm=f8ee10801212bf390aedddab523bce069a09ac803b95e868611c30233ee146843511dbc0fc60#rd",
+          "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": 286,
       "title": "山西省2027届定向选调生报名",
       "event_type": "signup_deadline",
@@ -8241,6 +8273,69 @@
       ]
     },
     {
+      "id": 309,
+      "title": "第二届世界哲学日线上学生论坛",
+      "event_type": "lecture",
+      "summary": "复旦大学哲学学院研究生会学术部主办，以“生命，他者与共栖”为主题，35篇入选论文在八个分论坛汇报，覆盖马克思主义哲学、外国哲学、中国哲学、科学技术哲学、美学与伦理学六大领域，线上腾讯会议开放参与。",
+      "highlights": [
+        "2026年12月19日至20日线上腾讯会议举行",
+        "八个分论坛、35篇入选论文汇报",
+        "多所高校学生参与，会议号与密码已公布"
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "线上（腾讯会议）",
+      "campus": "线上",
+      "audience": "各高校学生",
+      "source_name": "复旦哲学青年",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652975025&idx=1&sn=547b577ba6caf614d0f884aa7002f861&chksm=f2741723c284d532c2c2d0cdf528ce5b5e90d6f669ad2c514d4b9678d103b3fa4a6b1a74d2eb#rd",
+      "published_at": "2026-12-17",
+      "sources": [
+        {
+          "name": "复旦哲学青年",
+          "category": "学生社团",
+          "title": "生命，他者与共栖 | 第二届世哲日线上学生论坛预告",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652975025&idx=1&sn=547b577ba6caf614d0f884aa7002f861&chksm=f2741723c284d532c2c2d0cdf528ce5b5e90d6f669ad2c514d4b9678d103b3fa4a6b1a74d2eb#rd",
+          "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "title": "2027年全国硕士研究生招生考试",
+      "event_type": "activity_start",
+      "summary": "教育部部署2027年全国硕士研究生招生考试，考试于2026年12月19日至20日举行。考生须提前核实考试时间地点、备齐证件文具，严禁携带智能设备进入考场。",
+      "highlights": [
+        "考试时间：2026年12月19日至20日",
+        "教育部提醒诚信应考，严禁AI作弊与替考"
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "2027年研考考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490075&idx=1&sn=d2ad305b515fe05b683bb928ceb3ae82&chksm=c3cf9784ee188dcde1ac43dddc6206d3a863b16a5627434d3d16256501cf9ba1e8284b213fb8#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490075&idx=1&sn=d2ad305b515fe05b683bb928ceb3ae82&chksm=c3cf9784ee188dcde1ac43dddc6206d3a863b16a5627434d3d16256501cf9ba1e8284b213fb8#rd",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": 214,
       "title": "全国大学生英语阅读竞赛第二场报名",
       "event_type": "signup_deadline",
@@ -8365,6 +8460,37 @@
       ]
     },
     {
+      "id": 311,
+      "title": "第八届整合心理学学术研讨会",
+      "event_type": "lecture",
+      "summary": "复旦大学心理研究中心主办第八届整合心理学学术研讨会，主题为“和·合·创·生”，由孙时进任学术主席，全天议程涵盖上午与下午多场报告，采用申请加推荐人审核制，现场签到入场。",
+      "highlights": [
+        "学术主席孙时进，主题“和·合·创·生”",
+        "12月19日全天，8:00-8:30签到，需审核通过后凭票入场"
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "18:00",
+      "deadline": "",
+      "location": "复旦大学（具体会场见活动行通知）",
+      "campus": "邯郸",
+      "audience": "已通过审核的报名参会者",
+      "source_name": "复旦大学心理研究中心",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYyOTQ0NQ==&mid=2247486304&idx=1&sn=482e567fa3a27bb19be9284fe2703659&chksm=c0b17785d8108f69974ea51182d2153939ace53d9281065eb13336b1a062a69bae745fd4ded9#rd",
+      "published_at": "2026-12-17",
+      "sources": [
+        {
+          "name": "复旦大学心理研究中心",
+          "category": "院系研究",
+          "title": "和·合·创·生——第八届整合心理学学术研讨会议程（第三轮通知）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYyOTQ0NQ==&mid=2247486304&idx=1&sn=482e567fa3a27bb19be9284fe2703659&chksm=c0b17785d8108f69974ea51182d2153939ace53d9281065eb13336b1a062a69bae745fd4ded9#rd",
+          "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": 268,
       "title": "腾飞书院期末辅导（数学分析等四门）",
       "event_type": "activity_start",
@@ -8454,6 +8580,38 @@
           "title": "12月19日·宁波 | 复旦管理大视野走进宁波暨复旦大学管理学院宁波校友联络处",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzUxNTQ3Mw==&mid=2247605325&idx=1&sn=4189f3cde41c75b8fd3db5695330c2b7&chksm=c0bab429296c0f4f804e57b6ad22f7efe2bfd33ed1e7ee2e04fb0b3bfc1e08080db6e5bfcd69#rd",
           "published_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "title": "2026复旦“TEL·芯智协同”集成电路博士生论坛开幕式",
+      "event_type": "lecture",
+      "summary": "复旦大学集成电路与微纳电子创新学院主办，以“后摩尔时代集成电路的系统级协同”为主题，设三场主题报告，涵盖光电感知芯片、半导体产业技术路线与具身智能芯片架构，面向校内本科生、研究生开放观众报名。",
+      "highlights": [
+        "主题报告嘉宾：王建禄、川内拓男、朱浩哲",
+        "2026年12月20日（周日）逸夫科技楼二楼报告厅",
+        "扫码报名并进群，席位有限额满即止"
+      ],
+      "start_date": "2026-12-20",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学邯郸校区逸夫科技楼二楼报告厅",
+      "campus": "邯郸",
+      "audience": "校内本科生、研究生",
+      "source_name": "复旦芯青年",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247509074&idx=1&sn=0ece208e0add4513c72d8faac0dee7ba&chksm=ea3afad5dd6a966e725b1cba5ce99ef46f7051dfbc280a58d393085abe2ae60b0157776fb5fc#rd",
+      "published_at": "2026-12-17",
+      "sources": [
+        {
+          "name": "复旦芯青年",
+          "category": "学生社团",
+          "title": "观众报名丨2026年复旦“TEL·芯智协同”集成电路学科博士生论坛议程发布",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI4MjkyMjY2NQ==&mid=2247509074&idx=1&sn=0ece208e0add4513c72d8faac0dee7ba&chksm=ea3afad5dd6a966e725b1cba5ce99ef46f7051dfbc280a58d393085abe2ae60b0157776fb5fc#rd",
+          "published_at": "2026-12-17"
         }
       ]
     },
@@ -8802,7 +8960,7 @@
       "id": 277,
       "title": "云栖对话：徐家汇藏书楼与近代中西交流",
       "event_type": "lecture",
-      "summary": "复旦大学教务处、图书馆与徐家汇藏书楼联合主办“云栖对话”讲座，从书籍物质文化史视角探讨徐家汇藏书楼西文藏书与近代中西交流，限20个名额，需扫码报名。",
+      "summary": "复旦大学教务处、图书馆与徐家汇藏书楼联合主办“云栖对话×复圕江湾思想汇”，从书籍物质文化史视角探讨徐家汇藏书楼西文藏书的传递、收藏与使用，活动前安排藏书楼参访。",
       "highlights": [
         "嘉宾：潘致远、吴虹、徐锦华，主持王启元",
         "12月24日14:00–16:00，邯郸校区正门12:15集合统一包车"
@@ -8826,6 +8984,13 @@
           "title": "活动预告｜云栖对话 X 复圕江湾思想汇 ：徐家汇藏书楼与近代中西交流",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAwMTIwNDg3Ng==&mid=2650597257&idx=1&sn=b092f49e6f49a4bd403100475bc665ea&chksm=8389dc7562625bdb539f9621fb01789328083d8b14dd554ef7890d62dee4aaea1e0c8b0def0a#rd",
           "published_at": "2026-12-16"
+        },
+        {
+          "name": "复旦相辉学堂",
+          "category": "讲座平台",
+          "title": "活动预告｜云栖对话 X 复圕江湾思想汇 ：徐家汇藏书楼与近代中西交流",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkwMDc0NTc3Mw==&mid=2247492835&idx=1&sn=fae4f0261d1e3efb1d38a4ea5c40b78b&chksm=c1f368ac6beb971a371a0dc813cc4afe4ab4bdaf9f2ce08a4fd6fb585d9c3fd1914972db235b#rd",
+          "published_at": "2026-12-17"
         }
       ]
     },
@@ -8888,6 +9053,37 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "title": "2027年寒假社会实践项目申报立项",
+      "event_type": "signup_deadline",
+      "summary": "校团委开展2027年寒假社会实践，围绕“逐梦强国建设，勇当青春先锋”主题，设“千企百巷”科创、返校宣讲、强国之路先锋实践团等专题，项目负责人须在eHall系统完成申报。",
+      "highlights": [
+        "主题：逐梦强国建设，勇当青春先锋",
+        "项目负责人12月28日24:00前在eHall申报，院系12月31日18:00前审核"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-28 24:00",
+      "location": "eHall系统（线上）",
+      "campus": "线上",
+      "audience": "全校学生",
+      "source_name": "团团在复旦",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925907&idx=1&sn=3c8065fccb4112857e5b302a17c23e2d&chksm=81dd5570b553d4d17f6bb394e513e31b05dc16dce4b057f9b4a66a81a3dc8b8edb8b84a33905#rd",
+      "published_at": "2026-12-17",
+      "sources": [
+        {
+          "name": "团团在复旦",
+          "category": "学校部门",
+          "title": "关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925907&idx=1&sn=3c8065fccb4112857e5b302a17c23e2d&chksm=81dd5570b553d4d17f6bb394e513e31b05dc16dce4b057f9b4a66a81a3dc8b8edb8b84a33905#rd",
+          "published_at": "2026-12-17"
         }
       ]
     },
