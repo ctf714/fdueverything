@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-18 21:08:46",
+  "generated_at": "2026-12-19 21:08:45",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园资讯以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系多批次报名集中在2027年1月10日至20日截止；同时，2027届定向选调生与“青选计划”报名进入倒计时，12月21日至24日陆续截止。学术讲座、论坛与演出密集，12月18日至19日有俄国史讲座、纪录片放映、现代舞首演、整合心理学论坛及国际金融高峰论坛等，2027年全国硕士研究生招生考试于12月19日至20日举行。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，截止时间多集中在2027年1月10日至20日；同时，定向选调生、海外讲习班、志愿讲解员等报名进入倒计时，12月19日至20日全国硕士研究生招生考试举行，哲学、心理学、国际金融等多场学术论坛密集登场。",
     "highlights": [
-      "12月18日，历史学系俄国史系列讲座第6讲“列宁格勒案件再审视（1941-1951）”开讲；同日江湾四季影院放映纪录片《里斯本丸沉没》，桑吉加现代舞《空间间析》在上海国际舞蹈中心首演。",
-      "12月19日，第二届世界哲学日线上学生论坛、第八届整合心理学论坛、首届复旦国际金融高峰论坛（聚焦数字人民币）及“世界大变局中新兴国际组织”研讨会同日举行，学术氛围浓厚。",
-      "2027年博士研究生“申请-考核”制报名已全面启动，复旦研招及未来信息创新学院、国际文化交流学院、法学院、新闻学院、经济学院等院系报名多截止于2027年1月20日17:00，外文学院截止2027年1月10日，报名费250元。",
-      "即将截止提醒：山西省2027届定向选调生报名12月21日18:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；河南省定向选调生报名12月23日18:00截止；青岛市“青选计划”选聘12月24日18:00截止；国务学院“比较治理”海外讲习班报名12月25日24:00截止。"
+      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布报名须知，网上报名截止时间集中在2027年1月10日至20日，报名费250元，考生须通过研究生报考服务系统提交材料。",
+      "12月19日至20日，2027年全国硕士研究生招生考试举行，考生须提前核实考试时间地点、备齐证件文具，严禁携带智能设备；同日，第二届世界哲学日线上学生论坛、第八届整合心理学论坛、首届复旦国际金融高峰论坛（数字人民币）等多场学术活动集中举办。",
+      "基层就业与海外项目报名进入倒计时：山西省2027届定向选调生12月21日18:00截止，河南省定向选调生12月23日18:00截止，青岛市“青选计划”12月24日18:00截止，国务学院“比较治理”海外讲习班12月25日24:00截止。",
+      "即将截止提醒：上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止，国务学院“荣昶学者”奖学金拟推荐名单公示12月21日截止，全国大学生英语阅读竞赛第二场报名12月19日截止。"
     ],
-    "generated_at": "2026-12-18 21:08:46"
+    "generated_at": "2026-12-19 21:08:45"
   },
   "event_types": {
     "lecture": {
@@ -8180,6 +8180,37 @@
       ]
     },
     {
+      "id": 319,
+      "title": "《管理视野》杂志订阅权益积分兑换",
+      "event_type": "activity_start",
+      "summary": "复旦管院校友可用30积分兑换一整年4期《管理视野》纸质杂志订阅权益，限量10份先到先得，兑换成功后将寄送2026冬季刊至2027秋季刊。",
+      "highlights": [
+        "限量10份，30积分兑换全年4期杂志",
+        "扫码即可兑换，先到先得"
+      ],
+      "start_date": "2026-12-18",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "线上扫码兑换",
+      "campus": "线上",
+      "audience": "复旦管院校友",
+      "source_name": "复旦管院校友中心",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyMzUxNTQ3Mw==&mid=2247605450&idx=1&sn=1348a498c8c13f9e721f432b5d59c1bb&chksm=c0d8272f75bcba105b5f077449c582c9a534254908d26fb60bc5b05cd9c086c1ac32145b63ce#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦管院校友中心",
+          "category": "学校部门",
+          "title": "积分换书｜限量10份《管理视野》杂志订阅权益，2026年第四季度兑换通道上线",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzUxNTQ3Mw==&mid=2247605450&idx=1&sn=1348a498c8c13f9e721f432b5d59c1bb&chksm=c0d8272f75bcba105b5f077449c582c9a534254908d26fb60bc5b05cd9c086c1ac32145b63ce#rd",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": 303,
       "title": "俄国史讲座：列宁格勒案件再审视（1941-1951）",
       "event_type": "lecture",
@@ -8584,6 +8615,69 @@
       ]
     },
     {
+      "id": 318,
+      "title": "“智汇复旦”AI编程创意挑战赛大众投票",
+      "event_type": "vote_deadline",
+      "summary": "复旦大学未来信息创新学院“智汇复旦”AI编程创意挑战赛进入大众投票环节，18支队伍作品涵盖科学探索、数字传承与校园服务三大赛道，邀请师生为喜爱的作品投票。",
+      "highlights": [
+        "18件AI编程作品分三大赛道展示",
+        "每个微信账号限投一次，可选1至2支队伍"
+      ],
+      "start_date": "2026-12-20",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-20 23:59",
+      "location": "问卷星线上投票",
+      "campus": "线上",
+      "audience": "全校师生",
+      "source_name": "复旦信院学生",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534492&idx=1&sn=b813c4237940870635d09896007804ba&chksm=ce36a008983de25b7c9143b2f31a3aefe9fde62791b14384aab985030e0ba8096a5061b4457d#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦信院学生",
+          "category": "学校部门",
+          "title": "投票开启丨“智汇复旦”AI编程创意挑战赛，18件作品等你来选！",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534492&idx=1&sn=b813c4237940870635d09896007804ba&chksm=ce36a008983de25b7c9143b2f31a3aefe9fde62791b14384aab985030e0ba8096a5061b4457d#rd",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "title": "复旦大学学生体育联合会成立大会",
+      "event_type": "activity_start",
+      "summary": "复旦大学学生体育联合会成立大会在邯郸校区逸夫楼报告厅举行，汇聚校园体育力量，以“人人体育，人人成长”为主题，欢迎师生共赴体育之约。",
+      "highlights": [
+        "12月20日周日上午举行",
+        "地点：邯郸校区逸夫楼报告厅",
+        "主题：人人体育，人人成长"
+      ],
+      "start_date": "2026-12-20",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "邯郸校区逸夫楼报告厅",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复小研",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592608&idx=1&sn=41f81efeba9d490fa0c3192f730eb200&chksm=c3f1851549ccebd4fb5d88adc9a9e1d04dfe35e1037cbfde02c09b8e73ff5dcf717b9105066c#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复小研",
+          "category": "综合其他",
+          "title": "就在明天，共赴体育之约｜复旦大学学生体育联合会成立大会倒计时1天",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592608&idx=1&sn=41f81efeba9d490fa0c3192f730eb200&chksm=c3f1851549ccebd4fb5d88adc9a9e1d04dfe35e1037cbfde02c09b8e73ff5dcf717b9105066c#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": 308,
       "title": "2026复旦“TEL·芯智协同”集成电路博士生论坛开幕式",
       "event_type": "lecture",
@@ -8864,6 +8958,38 @@
       ]
     },
     {
+      "id": 315,
+      "title": "勒费夫尔讲座：美好生活国家的回归",
+      "event_type": "lecture",
+      "summary": "复旦大学中国研究院主办英文讲座，悉尼大学政治学与哲学教授亚历山大·勒费夫尔主讲，张维为教授对话，探讨自由主义与文明型对手，设观众互动环节。",
+      "highlights": [
+        "主讲人：亚历山大·勒费夫尔（悉尼大学），对话人：张维为",
+        "12月23日15:00，光华楼东辅706会议室",
+        "需扫码报名，名额有限，短信通知"
+      ],
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学光华楼东辅706会议室",
+      "campus": "邯郸",
+      "audience": "感兴趣的师生及相关人员",
+      "source_name": "复旦大学中国研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI4NDYyNTE5Ng==&mid=2247537319&idx=1&sn=26efc057fc362f40614277cdfe2ccfd5&chksm=ea4ccc653ad75b0e0eed798be51bfed63b638a7c487007f2fbeb789ac12bbf83a389e6a5d905#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦大学中国研究院",
+          "category": "院系研究",
+          "title": "【讲座报名】亚历山大·勒费夫尔 | 美好生活国家的回归：自由主义和文明型对手（英文）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDYyNTE5Ng==&mid=2247537319&idx=1&sn=26efc057fc362f40614277cdfe2ccfd5&chksm=ea4ccc653ad75b0e0eed798be51bfed63b638a7c487007f2fbeb789ac12bbf83a389e6a5d905#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": 283,
       "title": "MBA熟人局×科创汇：创二代硬科技创业直播",
       "event_type": "lecture",
@@ -8922,6 +9048,38 @@
           "title": "复旦大学外国语言文学学院翻译专业博士（DTI）研究生2027年招生宣讲",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650274980&idx=1&sn=4857d45f46d984358fb6f78d47e69290&chksm=867dcf9b0a8fcb22503cdc32b6d4a54fffc2ed595190b0438dacb8fd38e38d43608f96cc12d2#rd",
           "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 317,
+      "title": "2027年寒假社会实践活动项目申报",
+      "event_type": "signup_deadline",
+      "summary": "校团委开展2027年寒假“逐梦强国建设，勇当青春先锋”社会实践，含千企百巷科创、返校宣讲、强国之路先锋实践团等专题，需在eHall系统申报并同步发送院系邮箱。",
+      "highlights": [
+        "申报截止2026年12月24日17:00",
+        "需在eHall系统“社会实践管理”提交并发送至ifdcht@163.com",
+        "含千企百巷、返校宣讲、强国之路等专题"
+      ],
+      "start_date": "2026-12-24",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-24 17:00",
+      "location": "eHall系统线上申报",
+      "campus": "线上",
+      "audience": "历史学系本科生与研究生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534904&idx=1&sn=b5b1006ec018bcc111dd2901b140dafb&chksm=fdb20e3bb4a9808c6bdcbfc5edce603c3af222b082bb2137419da9989da51cbf6dbdba876eb9#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534904&idx=1&sn=b5b1006ec018bcc111dd2901b140dafb&chksm=fdb20e3bb4a9808c6bdcbfc5edce603c3af222b082bb2137419da9989da51cbf6dbdba876eb9#rd",
+          "published_at": "2026-12-18"
         }
       ]
     },
@@ -9026,6 +9184,38 @@
       ]
     },
     {
+      "id": 314,
+      "title": "2027年寒假复旦校友走访活动报名",
+      "event_type": "recruitment",
+      "summary": "复旦大学校友总会联合学生工作部、校团委、就业指导与生涯发展处招募学生参与2027年寒假校友走访，分院系组、上海线下/海外线上组、返乡线下组三条路径，可获社会实践证书。",
+      "highlights": [
+        "A/B/C三组路径，可按假期安排自由选择",
+        "报名截止12月27日24:00，需填写腾讯文档报名表",
+        "完成走访并提交稿件可申领社会实践证书"
+      ],
+      "start_date": "2026-12-27",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-27 24:00",
+      "location": "线上报名，走访地点视校友所在地",
+      "campus": "线上",
+      "audience": "全校学生",
+      "source_name": "复旦大学校友总会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MDMzNDQzMg==&mid=2654567023&idx=1&sn=4c86becfd281623b997d00bffa865827&chksm=bcfcd4585e0f0ba14c3f45bcfc43bd34840d5f2b35e6eee9152b22f40ba3abbfb67cf1901cb4#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦大学校友总会",
+          "category": "就业校友",
+          "title": "在校生报名 | 2027年寒假复旦校友走访",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDMzNDQzMg==&mid=2654567023&idx=1&sn=4c86becfd281623b997d00bffa865827&chksm=bcfcd4585e0f0ba14c3f45bcfc43bd34840d5f2b35e6eee9152b22f40ba3abbfb67cf1901cb4#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": 23,
       "title": "广东选调生笔试",
       "event_type": "activity_start",
@@ -9053,6 +9243,39 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "title": "2027年寒假社会实践活动立项申报",
+      "event_type": "signup_deadline",
+      "summary": "校团委开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践，设“千企百巷”科创实践、返校宣讲、“强国之路”先锋实践团等专题，鼓励复旦青年结合学科特色开展社会调查与服务，项目负责人须于2026年12月28日24:00前在eHall系统完成立项申报。",
+      "highlights": [
+        "主题：逐梦强国建设，勇当青春先锋",
+        "专题包括“千企百巷”科创实践、返校宣讲、“强国之路”先锋实践团等",
+        "2026年12月28日24:00前于eHall系统完成申报",
+        "线下实践项目须提前购买保险，结项时提交截图"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-28 24:00",
+      "location": "eHall系统线上申报",
+      "campus": "线上",
+      "audience": "复旦大学全体学生",
+      "source_name": "复旦新闻青年",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU5ODQ5ODg1Mg==&mid=2247536144&idx=1&sn=30420f4052f054faeff24ac4597fe159&chksm=ff7d173ed89ba7e2778a5a745913b2ebbd76b785f3546905e376a68fb0356eadff0f7274b075#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦新闻青年",
+          "category": "学生社团",
+          "title": "关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODQ5ODg1Mg==&mid=2247536144&idx=1&sn=30420f4052f054faeff24ac4597fe159&chksm=ff7d173ed89ba7e2778a5a745913b2ebbd76b785f3546905e376a68fb0356eadff0f7274b075#rd",
+          "published_at": "2026-12-18"
         }
       ]
     },
@@ -9274,6 +9497,38 @@
       ]
     },
     {
+      "id": 313,
+      "title": "复旦国金2027元旦迎新跑报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦国金校友会主办的2027元旦迎新跑面向师生校友及家属开放，设10公里、5公里个人赛和3公里家庭亲子跑，报名截止12月21日晚20:59。",
+      "highlights": [
+        "2027年1月1日上午9:00黄浦滨江老码头开跑",
+        "含定制T恤、完赛奖牌、补给及保险",
+        "报名截止12月21日20:59"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "deadline": "2026-12-21 20:59",
+      "location": "黄浦滨江老码头",
+      "campus": "校外",
+      "audience": "复旦国金师生校友及家属",
+      "source_name": "复旦国金校友会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦国金校友会",
+          "category": "就业校友",
+          "title": "报名倒计时！祥肇新元  势起滨江——复旦国金2027元旦迎新跑",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": 143,
       "title": "复旦国金2027元旦迎新跑",
       "event_type": "sports",
@@ -9285,12 +9540,12 @@
       ],
       "start_date": "2027-01-01",
       "end_date": "",
-      "start_time": "08:30",
-      "end_time": "",
-      "deadline": "",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "deadline": "2026-12-21 20:59",
       "location": "黄浦滨江老码头",
       "campus": "校外",
-      "audience": "师生、校友及家人",
+      "audience": "复旦国金师生校友及家属",
       "source_name": "复旦国金校友会",
       "source_category": "就业校友",
       "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510702&idx=1&sn=7f60a13a118334cc9f1b3b90d12e6f6b&chksm=ce45cc421b9f558cda1dbb24e2dec0a0c3335c648120afc83a939b15b3155822acc66175f066#rd",
@@ -9316,6 +9571,13 @@
           "title": "学无止境，步履不停——校内学习资源一周集锦1215 | 终身学习",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510745&idx=1&sn=ea045b3f65098c96c3f166be205721d0&chksm=ce56b11898d33e8a33892bff3ac0af7d59378345a605b9b4a589351e0d9d538d9298d0167eba#rd",
           "published_at": "2026-12-15"
+        },
+        {
+          "name": "复旦国金校友会",
+          "category": "就业校友",
+          "title": "报名倒计时！祥肇新元  势起滨江——复旦国金2027元旦迎新跑",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
+          "published_at": "2026-12-19"
         }
       ]
     },
@@ -9545,6 +9807,39 @@
       ]
     },
     {
+      "id": 322,
+      "title": "在华留学生中文学术写作培训班（2027冬）",
+      "event_type": "activity_start",
+      "summary": "复旦大学国际关系与公共事务学院面向在华留学生举办中文学术写作培训班，2027年1月23日至25日在邯郸校区线下集中授课，涵盖写作类型、研究方法、学术伦理三大模块，结课作业由授课团队逐篇批改并出具书面修改意见，考核合格颁发结业证书。",
+      "highlights": [
+        "2027年1月23日-25日邯郸校区线下集中授课",
+        "三大模块：写作类型与范文解读、研究方法与选题意识、学术伦理与写作规范",
+        "培训费2800元/人，含资料费、场地费、证书费及午餐",
+        "表现优异者可推荐至第三届在华留学生案例分析大赛"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-25",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-31",
+      "location": "复旦大学邯郸校区",
+      "campus": "邯郸",
+      "audience": "在华高校在读留学生（以硕博为主，兼顾高年级本科生）",
+      "source_name": "复旦国务学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451907&idx=1&sn=a03642de5a54c3b4382922d1ad09b95f&chksm=818b140f5b969b0ce4dd30184560010839b719d6659e158e64636ca33fbecd94f5a175132f17#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦国务学院",
+          "category": "院系研究",
+          "title": "复旦大学国际关系与公共事务学院在华留学生中文学术写作培训班（2027冬）非学历项目招生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451907&idx=1&sn=a03642de5a54c3b4382922d1ad09b95f&chksm=818b140f5b969b0ce4dd30184560010839b719d6659e158e64636ca33fbecd94f5a175132f17#rd",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": 28,
       "title": "2027年寒假复旦文学素养研学营",
       "event_type": "activity_start",
@@ -9634,6 +9929,70 @@
           "title": "招生简章 | 复旦大学“未来学者体验计划”·2027全国高中生AI+新工科冬令营",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247497310&idx=1&sn=870574de8f048d98af863da88820df63&chksm=fd6ea31dfcbad1c46c3bfedb18f54a4d07bc9fe78a14b3bb72cb16cb88429b811e8d1eb73a50#rd",
           "published_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "title": "言育中国寒假广西宾阳支教志愿者招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学外文学院言育中国青志队招募寒假赴广西宾阳大程村支教志愿者，线下7-9名及线上若干，2月14日至19日开展课程、调研与宣传活动，可开具志愿服务与社会实践证明。",
+      "highlights": [
+        "实践时间2月14日至19日，地点广西宾阳大程小学",
+        "招募复旦全体学生，线下7-9名、线上名额不限"
+      ],
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-19",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-05 20:00",
+      "location": "广西壮族自治区南宁市宾阳县大桥镇大程村",
+      "campus": "校外",
+      "audience": "复旦大学全体学生",
+      "source_name": "复旦团委青志",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497615&idx=1&sn=0216d8209a82fa687fa1b100ea6b1d6d&chksm=c0801874b1e1e1a45f5ab251ed5fc99003ec308c3194220ba718fc9c4de8cf7f862a51b952c1#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦团委青志",
+          "category": "学校部门",
+          "title": "言育中国 · 寒假支教报名招募｜和我们一起再次来到炮龙翻腾的广西宾阳吧",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497615&idx=1&sn=0216d8209a82fa687fa1b100ea6b1d6d&chksm=c0801874b1e1e1a45f5ab251ed5fc99003ec308c3194220ba718fc9c4de8cf7f862a51b952c1#rd",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": 321,
+      "title": "ICC 2027国际万花筒创新挑战赛报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学国际金融学院EMF项目主办ICC 2027国际万花筒创新挑战赛，以“重构通往2030的资本、科技与绿色秩序”为主题，设绿色资本、大国秩序重置、AI热潮之后三大赛道，面向全球高校本科生组队参赛，获奖者可获直通EMF招生考核资格及最高6.2万元新生奖学金。",
+      "highlights": [
+        "三大赛道：绿色资本、大国秩序重置、AI热潮之后",
+        "4-5人自由组队，至少一名非经管/金融专业成员",
+        "全程英语，线上+线下结合，2027年3月举行",
+        "冠军团队可获6.2万元ICC专属新生奖学金"
+      ],
+      "start_date": "2027-03-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-18 12:00",
+      "location": "线上+线下结合",
+      "campus": "线上",
+      "audience": "中国大陆高校大一至大三在读学生及全球高校本科生",
+      "source_name": "复旦大学国际金融学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707614&idx=1&sn=dad7ad4c685a21366ad496147054a1ef&chksm=ebfd6aab4d704284021baa21e7a52c62508f3880af0dd0aee9b0a938da31bb5879746cda1bde#rd",
+      "published_at": "2026-12-18",
+      "sources": [
+        {
+          "name": "复旦大学国际金融学院",
+          "category": "院系研究",
+          "title": "重构通往2030的资本、科技与绿色秩序：ICC 2027报名启动丨EMF",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707614&idx=1&sn=dad7ad4c685a21366ad496147054a1ef&chksm=ebfd6aab4d704284021baa21e7a52c62508f3880af0dd0aee9b0a938da31bb5879746cda1bde#rd",
+          "published_at": "2026-12-18"
         }
       ]
     },
