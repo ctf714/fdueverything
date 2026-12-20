@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-19 21:08:45",
+  "generated_at": "2026-12-20 21:08:37",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，截止时间多集中在2027年1月10日至20日；同时，定向选调生、海外讲习班、志愿讲解员等报名进入倒计时，12月19日至20日全国硕士研究生招生考试举行，哲学、心理学、国际金融等多场学术论坛密集登场。",
+    "overview": "近期复旦校园资讯以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，截止时间多集中在2027年1月10日至20日；同时，基层就业选调、海外讲习班、志愿服务与学术讲座密集推进。最值得关注的是12月21日至25日集中到期的多项报名与评选，包括山西选调、小语种志愿讲解员、青岛“青选计划”和国务学院海外讲习班。",
     "highlights": [
-      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布报名须知，网上报名截止时间集中在2027年1月10日至20日，报名费250元，考生须通过研究生报考服务系统提交材料。",
-      "12月19日至20日，2027年全国硕士研究生招生考试举行，考生须提前核实考试时间地点、备齐证件文具，严禁携带智能设备；同日，第二届世界哲学日线上学生论坛、第八届整合心理学论坛、首届复旦国际金融高峰论坛（数字人民币）等多场学术活动集中举办。",
-      "基层就业与海外项目报名进入倒计时：山西省2027届定向选调生12月21日18:00截止，河南省定向选调生12月23日18:00截止，青岛市“青选计划”12月24日18:00截止，国务学院“比较治理”海外讲习班12月25日24:00截止。",
-      "即将截止提醒：上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止，国务学院“荣昶学者”奖学金拟推荐名单公示12月21日截止，全国大学生英语阅读竞赛第二场报名12月19日截止。"
+      "2027年博士研究生招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制报名须知，网上报名截止多为2027年1月20日17:00，外文学院为1月10日，报名费250元。",
+      "基层就业与选调生报名进入倒计时：山西省2027届定向选调生12月21日18:00截止，河南省定向选调生12月23日18:00截止，青岛市“青选计划”选聘12月24日18:00截止，均面向2027届应届毕业生。",
+      "12月22日学术与就业活动密集：脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、新羽计划公考面试专项课堂同日举行，华为练秋湖研发中心参访招募也于当日截止。",
+      "即将截止提醒：国务学院第六、七期“比较治理”海外讲习班报名12月25日24:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；国务学院“荣昶学者”奖学金拟推荐名单公示12月21日截止；“智汇复旦”AI编程创意挑战赛大众投票12月20日23:59截止。"
     ],
-    "generated_at": "2026-12-19 21:08:45"
+    "generated_at": "2026-12-20 21:08:37"
   },
   "event_types": {
     "lecture": {
@@ -8674,6 +8674,20 @@
           "title": "就在明天，共赴体育之约｜复旦大学学生体育联合会成立大会倒计时1天",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592608&idx=1&sn=41f81efeba9d490fa0c3192f730eb200&chksm=c3f1851549ccebd4fb5d88adc9a9e1d04dfe35e1037cbfde02c09b8e73ff5dcf717b9105066c#rd",
           "published_at": "2026-12-19"
+        },
+        {
+          "name": "复旦大学学生社团",
+          "category": "学生社团",
+          "title": "就在明天，共赴体育之约｜复旦大学学生体育联合会成立大会倒计时1天",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTQ1MDMxMg==&mid=2247497400&idx=1&sn=605771bb64d160ec9698ccca1c88ffd6&chksm=c59f2c5ebc2fde2947264457ce9406c8817e42ddbc4b6706f9f2c83a501d925f4e20321afa37#rd",
+          "published_at": "2026-12-19"
+        },
+        {
+          "name": "复旦大学学生会",
+          "category": "学生社团",
+          "title": "就在明天，共赴体育之约｜复旦大学学生体育联合会成立大会倒计时1天",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344859&idx=1&sn=53e30991d2ae6cd310719dd203d27839&chksm=bf1fab1542920ac1609bf87880ff111c2695ee90d11f2aeae50e9d650e1b452dc77ed481d758#rd",
+          "published_at": "2026-12-19"
         }
       ]
     },
@@ -8896,6 +8910,68 @@
       ]
     },
     {
+      "id": 329,
+      "title": "新羽计划公考面试专项课堂",
+      "event_type": "lecture",
+      "summary": "复旦大学基层就业服务协会联合校外机构举办2027公务员面试专项课堂，讲解面试流程、结构化与无领导小组题型，并设模拟面试环节，参与者可领面试图书等福利。",
+      "highlights": [
+        "面向复旦大学2027届毕业生",
+        "12月22日14:00-17:00于邯郸校区H5102教室，含模拟面试"
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "复旦大学邯郸校区H5102教室",
+      "campus": "邯郸",
+      "audience": "复旦大学2027届毕业生",
+      "source_name": "复旦基层就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563026&idx=1&sn=dee0f068ad396cce9ff78a563518caea&chksm=f88787fe6ff4c7184e3a637f83873e229311f2eaa22e3ac28fc0347e38e94823461970b3bb9e#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦基层就业",
+          "category": "就业校友",
+          "title": "新羽计划丨公考面试专项课堂",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563026&idx=1&sn=dee0f068ad396cce9ff78a563518caea&chksm=f88787fe6ff4c7184e3a637f83873e229311f2eaa22e3ac28fc0347e38e94823461970b3bb9e#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 324,
+      "title": "中世纪气候异常期中国东南沿海水文气候与航道资源响应讲座",
+      "event_type": "lecture",
+      "summary": "复旦大学历史地理研究中心主办，华东师范大学王张华研究员主讲，探讨中世纪气候异常期中国东南沿海的水文气候与航道资源响应，杨煜达教授主持。",
+      "highlights": [
+        "主讲人：王张华（华东师范大学河口海岸科学研究院研究员）",
+        "时间地点：12月22日14:00-16:00，光华楼西主楼2201会议室"
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "deadline": "",
+      "location": "复旦大学光华楼西主楼2201会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534916&idx=1&sn=9310ab153b38c035fc320473747a52d5&chksm=fd9013b6994a9a4bfbe64dc47bbc208cd28c764c490aa051c289f0349213312e04bf3f158c90#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.21-12.27）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534916&idx=1&sn=9310ab153b38c035fc320473747a52d5&chksm=fd9013b6994a9a4bfbe64dc47bbc208cd28c764c490aa051c289f0349213312e04bf3f158c90#rd",
+          "published_at": "2026-12-20"
+        }
+      ]
+    },
+    {
       "id": 301,
       "title": "复旦管院2027年度博士生招考线上说明会",
       "event_type": "activity_start",
@@ -8954,6 +9030,37 @@
           "title": "复旦管院2027年度博士生招考线上宣讲会 | 12月22日线上见",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490070&idx=1&sn=7ee740e57149130ab9215cd4615399d1&chksm=c3ba06895a6b91413345c3a8e2ab1495cbb15b005ff693a359e37b4f4bc43d59ec64c13d6ffa#rd",
           "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "title": "统一的基石：秦人崛起之路考古学阐释讲座",
+      "event_type": "lecture",
+      "summary": "复旦大学文物与博物馆学系主办，陕西省考古研究院院长种建荣研究员主讲，从考古学角度阐释秦人崛起之路，郑建明教授主持，王辉、秦小丽教授与谈。",
+      "highlights": [
+        "主讲人：种建荣（陕西省考古研究院党委书记、院长、研究员）",
+        "时间地点：12月23日13:30-15:30，复旦大学博物馆300号1楼颖琴厅"
+      ],
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "deadline": "",
+      "location": "复旦大学博物馆300号（蔡冠深人文馆）1楼颖琴厅",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦文博FDCHM",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI5NDczMTExOA==&mid=2247500572&idx=1&sn=6e22239c2845209de279bccc86d5b3c6&chksm=ed7d8de711951d1099a2c04556afe5e89413ff80eeb06a8dab0ca519ced6de7555fb0f3728d2#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "复旦文博FDCHM",
+          "category": "学术出版",
+          "title": "讲座预告丨统一的基石：秦人崛起之路考古学阐释",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI5NDczMTExOA==&mid=2247500572&idx=1&sn=6e22239c2845209de279bccc86d5b3c6&chksm=ed7d8de711951d1099a2c04556afe5e89413ff80eeb06a8dab0ca519ced6de7555fb0f3728d2#rd",
+          "published_at": "2026-12-20"
         }
       ]
     },
@@ -9153,6 +9260,99 @@
       ]
     },
     {
+      "id": 328,
+      "title": "寒假“共读一本书”志愿者招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学未来信息创新学院招募寒假“共读一本书”志愿者，与乌江复旦中学、向荣中学学生结对共读，线上讨论1-2次并指导读后感，可获志愿时长与证明。",
+      "highlights": [
+        "招募30-40名复旦全体学生志愿者",
+        "结对中学生线上共读，提供志愿时长与志愿者证明"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-25",
+      "location": "线上（腾讯会议/微信）",
+      "campus": "线上",
+      "audience": "复旦大学全体学生",
+      "source_name": "复旦信院学生",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534502&idx=1&sn=6169a497a48917f3d5a1d1dacccce100&chksm=cec9e3d946a8b446b9748e9160db8d258c21aa4c9f318adf9ede5f8ce89f51b240a18f0b2f33#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦信院学生",
+          "category": "学校部门",
+          "title": "书寄山海，“信”见未来｜寒假“共读一本书”志愿活动招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDE2NTEwOA==&mid=2247534502&idx=1&sn=6169a497a48917f3d5a1d1dacccce100&chksm=cec9e3d946a8b446b9748e9160db8d258c21aa4c9f318adf9ede5f8ce89f51b240a18f0b2f33#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 327,
+      "title": "艺术工坊第77期：生命叙事写作疗愈工作坊",
+      "event_type": "activity_start",
+      "summary": "复旦大学艺术馆举办艺术疗愈工作坊，由艺术哲学博士生池冬琤带领，通过生命片段写作与彩铅梦画整理个人记忆，名额30人，面向本校师生及校友。",
+      "highlights": [
+        "带领人：池冬琤（复旦大学艺术哲学博士生、注册心理师）",
+        "时间地点：12月25日，复旦大学艺术馆3F工作站，名额30人需报名"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学艺术馆3F工作站",
+      "campus": "邯郸",
+      "audience": "本校师生及校友",
+      "source_name": "复旦大学哲学学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597904&idx=1&sn=b63709c3d0658f2d92d0104e1a75a5df&chksm=8535318d64afa6e76a3530d3280aca6f09a01d9af5b87b8bfc911a9cac0be03b576e5f3f9b76#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "复旦大学哲学学院",
+          "category": "院系研究",
+          "title": "艺术工坊第77期｜此生成章：生命叙事写作疗愈工作坊",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597904&idx=1&sn=b63709c3d0658f2d92d0104e1a75a5df&chksm=8535318d64afa6e76a3530d3280aca6f09a01d9af5b87b8bfc911a9cac0be03b576e5f3f9b76#rd",
+          "published_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "title": "药学院2027级研究生招生在线宣讲会",
+      "event_type": "lecture",
+      "summary": "复旦大学药学院举办2027级研究生招生在线宣讲会，学院领导与各学科教师代表介绍学科方向与招生政策，并答疑咨询。",
+      "highlights": [
+        "2026年12月25日14:00腾讯会议举行",
+        "会议号794837107，密码261225"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "腾讯会议（794837107）",
+      "campus": "线上",
+      "audience": "研究生招生意向学生",
+      "source_name": "复旦大学药学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI3NzcxMTcyNA==&mid=2247502445&idx=1&sn=3aaeccbf89eb982f71d512293a494f3b&chksm=ea6b2216273c0225e026d98c74dc947298819398a73eec370eaacec4da1dbbcd7ebf87f3fa29#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦大学药学院",
+          "category": "院系研究",
+          "title": "复旦大学药学院2027级研究生招生在线宣讲会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzcxMTcyNA==&mid=2247502445&idx=1&sn=3aaeccbf89eb982f71d512293a494f3b&chksm=ea6b2216273c0225e026d98c74dc947298819398a73eec370eaacec4da1dbbcd7ebf87f3fa29#rd",
+          "published_at": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": 217,
       "title": "登协百丈岭轻装徒步温泉线",
       "event_type": "activity_start",
@@ -9180,6 +9380,37 @@
           "title": "12.25-27 轻装百丈岭 | 看雪景和泡温泉我都要！",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506686&idx=1&sn=7a5bdd76ec242201027326bc650cc48b&chksm=cf2660fb56e8743509c8d9a7d96d75d8e0f49ec69e3d184445fa99dcf0ced091aea1574e0cee#rd",
           "published_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "title": "2027年国际学生寒假归国返校宣讲招募",
+      "event_type": "recruitment",
+      "summary": "外国留学生工作处招募复旦国际学生寒假回国开展招生宣讲，提供统一材料、行前培训与300元补贴，优秀案例可获最高2000元奖励。",
+      "highlights": [
+        "面向复旦国际学生，可独立或组队报名",
+        "报名截止2026年12月27日23:59，寒假期间开展宣讲"
+      ],
+      "start_date": "2026-12-27",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-27 23:59",
+      "location": "线上报名",
+      "campus": "线上",
+      "audience": "复旦国际学生",
+      "source_name": "留学复旦",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NDIzMjUwMA==&mid=2650310214&idx=1&sn=1c207d45865e9c6c8b160af45e7c035b&chksm=8644776922cdbd2163bc5cf313da2eb26d04b022c73e4c66c9a12ac2dbde0802d58ee20c4b62#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "留学复旦",
+          "category": "学校部门",
+          "title": "光华跨山海，复旦向未来丨复旦大学2027年国际学生寒假归国返校宣讲招募启动",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDIzMjUwMA==&mid=2650310214&idx=1&sn=1c207d45865e9c6c8b160af45e7c035b&chksm=8644776922cdbd2163bc5cf313da2eb26d04b022c73e4c66c9a12ac2dbde0802d58ee20c4b62#rd",
+          "published_at": "2026-12-19"
         }
       ]
     },
@@ -9243,6 +9474,37 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "title": "哲学学院2027年寒假社会实践项目申报",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学哲学学院启动2027年寒假社会实践立项申报，围绕“逐梦强国建设，勇当青春先锋”主题设多个专题，需通过eHall系统提交申报书并发送至学院团委邮箱。",
+      "highlights": [
+        "主题：逐梦强国建设，勇当青春先锋，含科创、返校宣讲、乡村振兴等专题",
+        "截止时间：2026年12月28日24:00，eHall系统申报并发送至fdzxxy2026@163.com"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-28 24:00",
+      "location": "线上（eHall系统）",
+      "campus": "线上",
+      "audience": "哲学学院学生",
+      "source_name": "复旦哲学青年",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652975035&idx=1&sn=141f4a50a13bd75c59caae2cc1b7b479&chksm=f2639d7739a3715a764428f8ea66fcc9cfbf155bb1edb276c0924ccaf1510027772c4d31f260#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "复旦哲学青年",
+          "category": "学生社团",
+          "title": "复旦大学哲学学院关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA2MjA4Nw==&mid=2652975035&idx=1&sn=141f4a50a13bd75c59caae2cc1b7b479&chksm=f2639d7739a3715a764428f8ea66fcc9cfbf155bb1edb276c0924ccaf1510027772c4d31f260#rd",
+          "published_at": "2026-12-20"
         }
       ]
     },
@@ -9867,6 +10129,37 @@
           "title": "报名启动 | 经典照青春——2027年寒假复旦文学素养研学营",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535388&idx=1&sn=caeeea97a008f967fb2d928215481eb1&chksm=eb43f3d615407bd2e8db20feebe4681ed95f66dbcf105b3fb1e5b1d022a2b240f765308776c2#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 331,
+      "title": "2027全国高中生AI+新工科冬令营报名",
+      "event_type": "activity_start",
+      "summary": "复旦大学终身教育学院面向全国高中生举办AI+新工科冬令营，含前沿讲座、实验室实操与校情宣讲，完成学习可获结业证书。",
+      "highlights": [
+        "2027年1月28日至31日在邯郸校区举办",
+        "报名截止2027年1月24日24:00，早鸟价4500元"
+      ],
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-31",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-24 24:00",
+      "location": "邯郸校区",
+      "campus": "邯郸",
+      "audience": "全国高中生",
+      "source_name": "复旦大学终身教育学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247498598&idx=1&sn=d44367a54607bd68fb8a4068add8e6e9&chksm=fde7266338270e4b89737510bf9ad8314fe1510e0b911d3b9dd9dbf1b4ecabf0232076ae2e8a#rd",
+      "published_at": "2026-12-19",
+      "sources": [
+        {
+          "name": "复旦大学终身教育学院",
+          "category": "院系研究",
+          "title": "旦启新章・智筑未来｜复旦大学“未来学者体验计划”·2027全国高中生AI+新工科冬令营报名进行时",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247498598&idx=1&sn=d44367a54607bd68fb8a4068add8e6e9&chksm=fde7266338270e4b89737510bf9ad8314fe1510e0b911d3b9dd9dbf1b4ecabf0232076ae2e8a#rd",
+          "published_at": "2026-12-19"
         }
       ]
     },
