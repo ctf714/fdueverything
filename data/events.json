@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-20 21:08:37",
+  "generated_at": "2026-12-21 21:08:13",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园资讯以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，截止时间多集中在2027年1月10日至20日；同时，基层就业选调、海外讲习班、志愿服务与学术讲座密集推进。最值得关注的是12月21日至25日集中到期的多项报名与评选，包括山西选调、小语种志愿讲解员、青岛“青选计划”和国务学院海外讲习班。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，各院系集中发布报名须知，多数截止2027年1月20日17:00；同时，选调生与地方选聘、海外讲习班、志愿讲解员招募等就业实践机会密集，12月21日至23日多场讲座、宣讲与参访活动接续举行。最需留意的是12月21日18:00山西定向选调生、22:00小语种志愿讲解员报名截止，以及12月23日河南选调生、24日青岛“青选计划”、25日“比较治理”海外讲习班报名截止。",
     "highlights": [
-      "2027年博士研究生招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制报名须知，网上报名截止多为2027年1月20日17:00，外文学院为1月10日，报名费250元。",
-      "基层就业与选调生报名进入倒计时：山西省2027届定向选调生12月21日18:00截止，河南省定向选调生12月23日18:00截止，青岛市“青选计划”选聘12月24日18:00截止，均面向2027届应届毕业生。",
-      "12月22日学术与就业活动密集：脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、新羽计划公考面试专项课堂同日举行，华为练秋湖研发中心参访招募也于当日截止。",
-      "即将截止提醒：国务学院第六、七期“比较治理”海外讲习班报名12月25日24:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；国务学院“荣昶学者”奖学金拟推荐名单公示12月21日截止；“智汇复旦”AI编程创意挑战赛大众投票12月20日23:59截止。"
+      "2027年博士招生报名全面启动：复旦研招及各院系（未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等）陆续发布“申请-考核”制报名须知，多数截止2027年1月20日17:00，外文学院为2027年1月10日，报名费250元。",
+      "12月22日多场学术与招生活动集中：脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、中世纪气候异常期东南沿海水文气候讲座、秦人崛起考古学阐释讲座（12月23日），以及复旦管院2027年度博士生招考线上说明会。",
+      "就业实践机会密集：青岛市2027年“青选计划”选聘300人（12月24日18:00截止）、河南省定向选调生430名（12月23日18:00截止）、国务学院“比较治理”海外讲习班（12月25日24:00截止），华为练秋湖研发中心参访12月22日招募。",
+      "即将截止提醒：山西省2027届定向选调生报名12月21日18:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；国务学院“荣昶学者”奖学金拟推荐名单公示12月21日结束。"
     ],
-    "generated_at": "2026-12-20 21:08:37"
+    "generated_at": "2026-12-21 21:08:12"
   },
   "event_types": {
     "lecture": {
@@ -9844,6 +9844,38 @@
       ]
     },
     {
+      "id": 336,
+      "title": "陕西省2027年度定向选调报名",
+      "event_type": "signup_deadline",
+      "summary": "陕西省2027年度面向复旦大学定向选调应届优秀毕业生，报名时间为2027年1月4日至1月13日，笔试暂定3月中旬在西安举行。有意报考的2027届毕业生可添加指定微信号加入备考交流群。",
+      "highlights": [
+        "报名时间：2027年1月4日8:00至1月13日18:00",
+        "笔试暂定2027年3月中旬在西安集中举行",
+        "招录分省市职位与县乡职位，仅可选报1个职位"
+      ],
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-13",
+      "start_time": "08:00",
+      "end_time": "18:00",
+      "deadline": "2027-01-13 18:00",
+      "location": "陕西党建网（http://www.sxdyjy.cn/xds）",
+      "campus": "线上",
+      "audience": "2027届应届毕业生",
+      "source_name": "复旦基层就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563046&idx=1&sn=96dfd2d9f7509a7c1294a5cf15534aa5&chksm=f86177e308559da284126b6c2f6de31b3cc68fc27ecaabda1311e5bb15ac6080a545ee06481a#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "复旦基层就业",
+          "category": "就业校友",
+          "title": "政策解读丨27届陕西省定向选调报名提醒&25-27届陕西省选调政策分析",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563046&idx=1&sn=96dfd2d9f7509a7c1294a5cf15534aa5&chksm=f86177e308559da284126b6c2f6de31b3cc68fc27ecaabda1311e5bb15ac6080a545ee06481a#rd",
+          "published_at": "2026-12-20"
+        }
+      ]
+    },
+    {
       "id": 264,
       "title": "陕西省2027年度定向选调生报名",
       "event_type": "signup_deadline",
@@ -9871,6 +9903,38 @@
           "title": "选调公告 | 陕西省2027年度定向选调应届优秀大学毕业生公告暨复旦大学宣讲会",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562966&idx=1&sn=9a398301e133f8ec5584b3677d94cf2b&chksm=f8d3bb536a321a6102089a9e3ccc9f7ab9090b8beecb41549d2b8f65945d2a575c6ca955b847#rd",
           "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": 333,
+      "title": "2027年面向港澳台研究生招生网上报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学发布2027年面向香港、澳门、台湾地区招收研究生简章，考生须于2027年1月4日至11日登录面向港澳台招生信息网完成网上报名，逾期不再补报。",
+      "highlights": [
+        "网上报名时间2027年1月4日至1月11日",
+        "登录gatzs.com.cn报名",
+        "涵盖文理工医及交叉学科"
+      ],
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-11",
+      "start_time": "09:00",
+      "end_time": "22:00",
+      "deadline": "2027-01-11 22:00",
+      "location": "面向港澳台招生信息网（https://www.gatzs.com.cn/）",
+      "campus": "线上",
+      "audience": "港澳台地区考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学2027年面向香港、澳门、台湾地区招收研究生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+          "published_at": "2026-12-21"
         }
       ]
     },
@@ -10065,6 +10129,38 @@
           "title": "志愿招募| “阿杰噜”支教团队 | 筑梦山野，心系远方",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497588&idx=1&sn=415145eede56993ca16651051133faaa&chksm=c054a01aaf85abf80b9102ac0a25e335b4b53f0836107cfd87390f2ed64bb459862661f3d317#rd",
           "published_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "title": "港澳台研究生招生网上确认",
+      "event_type": "signup_deadline",
+      "summary": "报考复旦大学2027年港澳台研究生的考生须按报考点要求完成网上确认并缴纳报考费，网上确认工作须在2027年1月22日前完成，逾期不再补办。",
+      "highlights": [
+        "网上确认截止2027年1月22日",
+        "由各报考点组织",
+        "需缴纳报考费"
+      ],
+      "start_date": "2027-01-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-22",
+      "location": "各报考点",
+      "campus": "线上",
+      "audience": "港澳台地区考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学2027年面向香港、澳门、台湾地区招收研究生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+          "published_at": "2026-12-21"
         }
       ]
     },
@@ -10286,6 +10382,38 @@
           "title": "重构通往2030的资本、科技与绿色秩序：ICC 2027报名启动丨EMF",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707614&idx=1&sn=dad7ad4c685a21366ad496147054a1ef&chksm=ebfd6aab4d704284021baa21e7a52c62508f3880af0dd0aee9b0a938da31bb5879746cda1bde#rd",
           "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": 335,
+      "title": "港澳台研究生招生申请材料提交",
+      "event_type": "signup_deadline",
+      "summary": "完成网报和确认的考生须于2027年4月1日至15日在复旦研招网“港澳台招生”系统提交个人自述、学历学位证明、成绩单及学术成果等申请材料。",
+      "highlights": [
+        "提交时间2027年4月1日至4月15日",
+        "复旦研招网研究生报考服务系统",
+        "博士生需提交科研计划书"
+      ],
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-15",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-04-15",
+      "location": "复旦研招网（https://gsao.fudan.edu.cn/）",
+      "campus": "线上",
+      "audience": "港澳台地区考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学2027年面向香港、澳门、台湾地区招收研究生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
+          "published_at": "2026-12-21"
         }
       ]
     },
