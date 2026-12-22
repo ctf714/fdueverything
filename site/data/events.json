@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-21 21:08:13",
+  "generated_at": "2026-12-22 21:09:18",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，各院系集中发布报名须知，多数截止2027年1月20日17:00；同时，选调生与地方选聘、海外讲习班、志愿讲解员招募等就业实践机会密集，12月21日至23日多场讲座、宣讲与参访活动接续举行。最需留意的是12月21日18:00山西定向选调生、22:00小语种志愿讲解员报名截止，以及12月23日河南选调生、24日青岛“青选计划”、25日“比较治理”海外讲习班报名截止。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，多数院系报名截止2027年1月20日17:00，外文学院为1月10日；同时，基层就业与选调、海外讲习班、寒假社会实践等报名进入倒计时，河南定向选调12月23日、青岛“青选计划”12月24日、寒假社会实践12月24日17:00、国务学院海外讲习班12月25日24:00截止。学术讲座、图书馆集章打卡、管院博士招生说明会等活动密集举行。",
     "highlights": [
-      "2027年博士招生报名全面启动：复旦研招及各院系（未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等）陆续发布“申请-考核”制报名须知，多数截止2027年1月20日17:00，外文学院为2027年1月10日，报名费250元。",
-      "12月22日多场学术与招生活动集中：脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、中世纪气候异常期东南沿海水文气候讲座、秦人崛起考古学阐释讲座（12月23日），以及复旦管院2027年度博士生招考线上说明会。",
-      "就业实践机会密集：青岛市2027年“青选计划”选聘300人（12月24日18:00截止）、河南省定向选调生430名（12月23日18:00截止）、国务学院“比较治理”海外讲习班（12月25日24:00截止），华为练秋湖研发中心参访12月22日招募。",
-      "即将截止提醒：山西省2027届定向选调生报名12月21日18:00截止；上海城市规划展示馆小语种志愿讲解员招募12月21日22:00截止；国务学院“荣昶学者”奖学金拟推荐名单公示12月21日结束。"
+      "2027年博士研究生招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制报名须知，报名费250元，多数院系截止2027年1月20日17:00，外文学院截止2027年1月10日。",
+      "12月22日复旦管院举办2027年度博士生招考线上说明会/宣讲会，副院长吕长江介绍学院与博士项目，本硕博教育中心主任密凯解读招生政策新变化，在读学长姐分享经验。",
+      "12月22日脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、新羽计划公考面试专项课堂同日举行；12月23日还有秦人崛起考古学阐释讲座、勒费夫尔英文讲座及MBA科创汇直播。",
+      "即将截止提醒：河南省2027年定向选调生报名12月23日18:00截止；青岛市2027年“青选计划”选聘报名12月24日18:00截止；2027年寒假社会实践项目申报12月24日17:00截止；国务学院“比较治理”海外讲习班报名12月25日24:00截止。"
     ],
-    "generated_at": "2026-12-21 21:08:12"
+    "generated_at": "2026-12-22 21:09:18"
   },
   "event_types": {
     "lecture": {
@@ -8817,6 +8817,37 @@
       ]
     },
     {
+      "id": 340,
+      "title": "复旦图书馆十二枚专属印章集章打卡活动",
+      "event_type": "activity_start",
+      "summary": "复旦大学图书馆在各校区图书馆设置十二个印章打卡点，同学们可自行前往盖章并匹配手账本页面，集满6/9/12枚可于2027年中兑奖文创奖品并加盖特殊纪念章。",
+      "highlights": [
+        "十二枚印章分布于文科、理科、江湾、医科、张江等图书馆点位",
+        "集满6/9/12枚可兑文创奖品，预计2027年中开启兑奖"
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "各校区图书馆打卡点",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学图书馆",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5NjQ2MjUzMQ==&mid=2650652534&idx=1&sn=99ce2054cee0dc40607bf8a5c22e3d2d&chksm=89db09ff18adacae9de75aa21835b4b7b46c7a4ea1a8e80d3de6959c749ba0bbd8f47deb1e52#rd",
+      "published_at": "2026-12-22",
+      "sources": [
+        {
+          "name": "复旦大学图书馆",
+          "category": "学校部门",
+          "title": "在夜晚最长的这一天，复小兔在图书馆里悄悄留下了……（内含领取福利）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NjQ2MjUzMQ==&mid=2650652534&idx=1&sn=99ce2054cee0dc40607bf8a5c22e3d2d&chksm=89db09ff18adacae9de75aa21835b4b7b46c7a4ea1a8e80d3de6959c749ba0bbd8f47deb1e52#rd",
+          "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": 271,
       "title": "脑科学前沿学术讲座（12月22日）",
       "event_type": "lecture",
@@ -9260,6 +9291,37 @@
       ]
     },
     {
+      "id": 343,
+      "title": "复旦大学学生会2026-2027学年第二学期部门负责人竞聘",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学学生会面向全日制本科生公开竞聘各部门负责人，需下载填写申请表与汇总表并发送至学生会邮箱，通过初审后参加线下面试选拔。",
+      "highlights": [
+        "面向具有复旦学籍的全日制本科生，成绩需专业前30%",
+        "12月25日12:00前提交报名表至su@fudan.edu.cn"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-25 12:00",
+      "location": "线上提交报名，线下面试",
+      "campus": "线上",
+      "audience": "全日制本科生",
+      "source_name": "复旦大学学生会",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344872&idx=1&sn=8fdb3d94ea1d49d7014ddbe4a08b0f4a&chksm=bf1cd161d35b88ee2cfb9fe946d2303db5ab30e7804543b7fac50f8d31cee03d1712964e64bb#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "复旦大学学生会",
+          "category": "学生社团",
+          "title": "竞聘丨复旦大学学生会2026-2027学年第二学期部门负责人竞聘通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344872&idx=1&sn=8fdb3d94ea1d49d7014ddbe4a08b0f4a&chksm=bf1cd161d35b88ee2cfb9fe946d2303db5ab30e7804543b7fac50f8d31cee03d1712964e64bb#rd",
+          "published_at": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": 328,
       "title": "寒假“共读一本书”志愿者招募",
       "event_type": "recruitment",
@@ -9318,6 +9380,37 @@
           "title": "艺术工坊第77期｜此生成章：生命叙事写作疗愈工作坊",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597904&idx=1&sn=b63709c3d0658f2d92d0104e1a75a5df&chksm=8535318d64afa6e76a3530d3280aca6f09a01d9af5b87b8bfc911a9cac0be03b576e5f3f9b76#rd",
           "published_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 342,
+      "title": "复旦跨国法论坛第108期：2026年国际法院司法活动",
+      "event_type": "lecture",
+      "summary": "复旦大学法学院主办跨国法论坛，由联合国国际法院协理法律干事李珍妮主讲，回顾国际法院司法实践并聚焦2026年两份判决与一份咨询意见中的法律问题，法学院副教授朱丹主持。",
+      "highlights": [
+        "主讲人：联合国国际法院协理法律干事李珍妮",
+        "时间地点：12月25日12:00-14:00，江湾校区法学楼301室"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "14:00",
+      "deadline": "",
+      "location": "复旦大学江湾校区法学楼301室",
+      "campus": "江湾",
+      "audience": "全校师生",
+      "source_name": "复旦大学法学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510646&idx=1&sn=8d7cd5da63a6a9bc783218704663f0dd&chksm=c1d877b12158572b6ecb1594e29351ec6bd1a96e9149ff6c4dbf6e116c136685a51de7ff00ec#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "复旦大学法学院",
+          "category": "院系研究",
+          "title": "讲座预告 | 复旦跨国法论坛第一百零八期：“2026年国际法院司法活动：期待、可能性与挑战”",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510646&idx=1&sn=8d7cd5da63a6a9bc783218704663f0dd&chksm=c1d877b12158572b6ecb1594e29351ec6bd1a96e9149ff6c4dbf6e116c136685a51de7ff00ec#rd",
+          "published_at": "2026-12-21"
         }
       ]
     },
@@ -9569,6 +9662,37 @@
           "title": "关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925907&idx=1&sn=3c8065fccb4112857e5b302a17c23e2d&chksm=81dd5570b553d4d17f6bb394e513e31b05dc16dce4b057f9b4a66a81a3dc8b8edb8b84a33905#rd",
           "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": 338,
+      "title": "日本研究的理论与方法系列讲座第16讲：日本政治动态与走向",
+      "event_type": "lecture",
+      "summary": "复旦大学日本研究中心主办系列讲座第16讲，邀请记者、非虚构作家柳泽高志主讲日本政治的当前动态与未来走向，面向师生开放，可现场聆听并参与交流。",
+      "highlights": [
+        "主讲人：柳泽高志（记者、非虚构作家）",
+        "时间：2026年12月29日15:30-17:00，地点：日本研究中心一楼会议室"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "15:30",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "复旦大学日本研究中心一楼会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学日本研究中心",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU2ODg4ODQ1NA==&mid=2247492160&idx=1&sn=7c64a99af866ecacd62343e7bd8fa913&chksm=fd0966c289f54b1d08616824d3dd9634b816283fa51b326878b5e60cf20a2e3e338afa0c999f#rd",
+      "published_at": "2026-12-22",
+      "sources": [
+        {
+          "name": "复旦大学日本研究中心",
+          "category": "院系研究",
+          "title": "“日本研究的理论与方法”系列讲座 第16讲丨日本政治的当前动态与未来走向",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2ODg4ODQ1NA==&mid=2247492160&idx=1&sn=7c64a99af866ecacd62343e7bd8fa913&chksm=fd0966c289f54b1d08616824d3dd9634b816283fa51b326878b5e60cf20a2e3e338afa0c999f#rd",
+          "published_at": "2026-12-22"
         }
       ]
     },
@@ -9844,6 +9968,68 @@
       ]
     },
     {
+      "id": 341,
+      "title": "Sfuture艺术团十周年新年专场演出",
+      "event_type": "performance",
+      "summary": "Sfuture艺术团十周年新年专场演出，90分钟三大篇章，孩子与成人团员同台呈现合唱、舞蹈与舞台表演，校友可免费报名观看。",
+      "highlights": [
+        "三大篇章：初声·拾光、生长·万花、绽放·同歌",
+        "免费开放30个校友名额，可携一位同行人，先报先得"
+      ],
+      "start_date": "2027-01-02",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "deadline": "",
+      "location": "上海东方艺术中心·音乐厅（浦东新区丁香路425号）",
+      "campus": "校外",
+      "audience": "复旦校友（可携一位同行人）",
+      "source_name": "上海复旦大学校友会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MDk1NDM2MQ==&mid=2650163430&idx=1&sn=07a2f74a203a585b88239c0b25c368e5&chksm=bf77497b9b36aa402f409edc54c5e1fa17831b3afbda11462a5df81ee0fc4cc82e0c44568b01#rd",
+      "published_at": "2026-12-21",
+      "sources": [
+        {
+          "name": "上海复旦大学校友会",
+          "category": "就业校友",
+          "title": "校友福利|拾光·未来-Sfuture艺术团十周年新年专场演出",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDk1NDM2MQ==&mid=2650163430&idx=1&sn=07a2f74a203a585b88239c0b25c368e5&chksm=bf77497b9b36aa402f409edc54c5e1fa17831b3afbda11462a5df81ee0fc4cc82e0c44568b01#rd",
+          "published_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "title": "复旦全日制金融MBA港澳台招生面谈申请",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学全日制金融MBA项目面向港澳台地区招收2027年9月入学学生，需在线提交履历与学位证书申请面谈，参加线上面谈有机会获最高10万元额外奖学金。",
+      "highlights": [
+        "面向港澳台地区招收全日制金融MBA（2027年9月入学）",
+        "线上申请面谈，第五批面谈2027年1月3日、第六批1月10日"
+      ],
+      "start_date": "2027-01-03",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-10",
+      "location": "线上",
+      "campus": "线上",
+      "audience": "港澳台地区申请者",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490087&idx=1&sn=5c8c0f316332830f1c1119f9c47b885f&chksm=c34756dc49b64f03772fea58dd5ef57b8afcb2a59fe6de50d48a0372db57348d6e04f55e2a6e#rd",
+      "published_at": "2026-12-22",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学面向香港、澳门、台湾地区招收全日制金融MBA丨FMBA",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490087&idx=1&sn=5c8c0f316332830f1c1119f9c47b885f&chksm=c34756dc49b64f03772fea58dd5ef57b8afcb2a59fe6de50d48a0372db57348d6e04f55e2a6e#rd",
+          "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": 336,
       "title": "陕西省2027年度定向选调报名",
       "event_type": "signup_deadline",
@@ -9970,6 +10156,37 @@
       ]
     },
     {
+      "id": 344,
+      "title": "红石榴社寒假社会实践队员招募（新疆乌鲁木齐）",
+      "event_type": "recruitment",
+      "summary": "红石榴社招募9名队员赴新疆乌鲁木齐水磨沟区开展寒假社会实践，围绕铸牢中华民族共同体意识、AI赋能社区治理、高校招生宣传三大主题进街道进校园宣讲，提供实践证明。",
+      "highlights": [
+        "实践时间：2027年1月9日-15日，地点新疆乌鲁木齐水磨沟区",
+        "招募9人，本研学生均可报名，12月26日24:00截止"
+      ],
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-15",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-26 24:00",
+      "location": "新疆乌鲁木齐市水磨沟区",
+      "campus": "校外",
+      "audience": "全校本研学生",
+      "source_name": "复旦红石榴社",
+      "source_category": "学生社团",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUyMTczNTA1Mg==&mid=2247505006&idx=1&sn=be3339e65bb0d7620d3c3dc35fe85e61&chksm=f832aca80f300eac6195d6401d7361a7b7fe665fc891d066a171805bc31ab2f726e8513428af#rd",
+      "published_at": "2026-12-20",
+      "sources": [
+        {
+          "name": "复旦红石榴社",
+          "category": "学生社团",
+          "title": "丝路传薪火·智润石榴心|红石榴社寒假社会实践队员招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUyMTczNTA1Mg==&mid=2247505006&idx=1&sn=be3339e65bb0d7620d3c3dc35fe85e61&chksm=f832aca80f300eac6195d6401d7361a7b7fe665fc891d066a171805bc31ab2f726e8513428af#rd",
+          "published_at": "2026-12-20"
+        }
+      ]
+    },
+    {
       "id": 287,
       "title": "山西省选调生笔试（太原考点）",
       "event_type": "activity_start",
@@ -9997,6 +10214,37 @@
           "title": "选调公告丨山西省2026年面向复旦大学选调优秀高校毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562988&idx=1&sn=3ebd6591fa9fc90d6520009a943efdf5&chksm=f88626fce6dc7b4699b31e4effa9dcc7fcef73764b61feacf175fcca98449d13166a77f6499c#rd",
           "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": 337,
+      "title": "OC&C 2027暑期实习招聘",
+      "event_type": "recruitment",
+      "summary": "国际战略咨询公司OC&C面向2027年10月至2028年9月毕业的在校生招聘暑期实习生，聚焦大消费与零售领域，流程含笔试、面试及合伙人面谈，办公地点上海。",
+      "highlights": [
+        "面向2027年10月至2028年9月毕业的在校学生",
+        "中英文双语简历（标注GPA）发送至指定邮箱，截止2027年1月11日18:00"
+      ],
+      "start_date": "2027-01-11",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-11 18:00",
+      "location": "上海",
+      "campus": "校外",
+      "audience": "2027年10月至2028年9月毕业的在校学生",
+      "source_name": "复旦管院职业发展中心CDO",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNDUxMjYxMw==&mid=2247537579&idx=1&sn=19b7822c671530b380495600b29914fb&chksm=c0934ea6814011535580bff11077be769c8b977e306947c0da499ab66160f904f37597da4063#rd",
+      "published_at": "2026-12-22",
+      "sources": [
+        {
+          "name": "复旦管院职业发展中心CDO",
+          "category": "学校部门",
+          "title": "实习招聘 | OC&C 2027暑期实习招聘已启动！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDUxMjYxMw==&mid=2247537579&idx=1&sn=19b7822c671530b380495600b29914fb&chksm=c0934ea6814011535580bff11077be769c8b977e306947c0da499ab66160f904f37597da4063#rd",
+          "published_at": "2026-12-22"
         }
       ]
     },
