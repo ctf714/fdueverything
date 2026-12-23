@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-22 21:09:18",
+  "generated_at": "2026-12-23 21:08:24",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，多数院系报名截止2027年1月20日17:00，外文学院为1月10日；同时，基层就业与选调、海外讲习班、寒假社会实践等报名进入倒计时，河南定向选调12月23日、青岛“青选计划”12月24日、寒假社会实践12月24日17:00、国务学院海外讲习班12月25日24:00截止。学术讲座、图书馆集章打卡、管院博士招生说明会等活动密集举行。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系集中发布报名须知，多数院系截止2027年1月20日17:00，外文学院为1月10日；同时就业选调、寒假社会实践、学生会竞聘等多项事务在12月24日至25日密集截止，今日（12月23日）还有保险前沿、秦人崛起考古、勒费夫尔英文讲座及DTI招生宣讲等多场活动。",
     "highlights": [
-      "2027年博士研究生招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制报名须知，报名费250元，多数院系截止2027年1月20日17:00，外文学院截止2027年1月10日。",
-      "12月22日复旦管院举办2027年度博士生招考线上说明会/宣讲会，副院长吕长江介绍学院与博士项目，本硕博教育中心主任密凯解读招生政策新变化，在读学长姐分享经验。",
-      "12月22日脑科学前沿学术讲座、邹诗鹏教授“中国哲学社会科学的实践导向与国家意识”讲座、新羽计划公考面试专项课堂同日举行；12月23日还有秦人崛起考古学阐释讲座、勒费夫尔英文讲座及MBA科创汇直播。",
-      "即将截止提醒：河南省2027年定向选调生报名12月23日18:00截止；青岛市2027年“青选计划”选聘报名12月24日18:00截止；2027年寒假社会实践项目申报12月24日17:00截止；国务学院“比较治理”海外讲习班报名12月25日24:00截止。"
+      "2027年博士研究生招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布“申请-考核”制报名通知，报名费250元，多数院系截止2027年1月20日17:00，外文学院截止2027年1月10日，考生需通过研究生报考服务系统提交材料。",
+      "今日（12月23日）讲座与宣讲密集：文物与博物馆学系举办“统一的基石：秦人崛起之路考古学阐释”讲座，陕西省考古研究院院长种建荣主讲；中国研究院举办勒费夫尔英文讲座“美好生活国家的回归”，张维为教授对话；外文学院举行翻译专业博士（DTI）2027年招生宣讲；复旦风保举办保险与经济前沿讲座。",
+      "就业与选调提醒：河南省2027年定向选调生报名今日18:00截止，青岛市“青选计划”选聘12月24日18:00截止，中国航空工业集团2027届职能类岗位校园招聘今日发布，26家单位提供90个岗位。",
+      "即将截止提醒：国务学院“比较治理”海外讲习班12月25日24:00截止；2027年寒假社会实践项目申报12月24日17:00截止；计算机系统能力大赛操作系统设计赛12月24日23:59截止；复旦大学学生会部门负责人竞聘12月25日12:00截止；寒假“共读一本书”志愿者招募12月25日截止。"
     ],
-    "generated_at": "2026-12-22 21:09:18"
+    "generated_at": "2026-12-23 21:08:24"
   },
   "event_types": {
     "lecture": {
@@ -9065,6 +9065,69 @@
       ]
     },
     {
+      "id": 350,
+      "title": "保险与经济前沿讲座：王庆伟教授",
+      "event_type": "lecture",
+      "summary": "复旦风保举办保险与经济前沿讲座，由王庆伟教授主讲，聚焦保险与经济领域前沿议题，面向师生开放参与。",
+      "highlights": [
+        "主讲人：王庆伟教授",
+        "主题：保险与经济前沿"
+      ],
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "",
+      "source_name": "复旦风保",
+      "source_category": "综合其他",
+      "article_url": "weread://MP_WXS_2399781876/MP_WXS_2399781876_Z~EsH33M3yMZ62K4CQ4fpA",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦风保",
+          "category": "综合其他",
+          "title": "保险与经济前沿讲座 | 王庆伟教授（12月23日）",
+          "url": "weread://MP_WXS_2399781876/MP_WXS_2399781876_Z~EsH33M3yMZ62K4CQ4fpA",
+          "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 345,
+      "title": "中国航空工业集团2027届职能类岗位校园招聘",
+      "event_type": "recruitment",
+      "summary": "中国航空工业集团面向复旦2027届毕业生招聘职能类岗位，26家用人单位提供纪检审计法律、财务会计、人力资源、党建文宣、综合管理5类岗位共90人，可通过各单位指定网址或邮箱投递简历。",
+      "highlights": [
+        "26家用人单位、5类职能岗位、计划招聘90人",
+        "覆盖北京、上海、成都、西安、珠海等多地",
+        "按各单位指定网址或邮箱投递简历"
+      ],
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "线上投递",
+      "campus": "线上",
+      "audience": "复旦2027届毕业生",
+      "source_name": "复旦就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247515081&idx=1&sn=8b660a764aaeb9237c7ee054ab6e63f8&chksm=cfcb6ffe176e81cc9c5cfbd05125432de4218c1641dfda64ac6b2a358af063bb822cfcb1e629#rd",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦就业",
+          "category": "就业校友",
+          "title": "中国航空工业集团2027届职能类岗位招聘",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247515081&idx=1&sn=8b660a764aaeb9237c7ee054ab6e63f8&chksm=cfcb6ffe176e81cc9c5cfbd05125432de4218c1641dfda64ac6b2a358af063bb822cfcb1e629#rd",
+          "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": 326,
       "title": "统一的基石：秦人崛起之路考古学阐释讲座",
       "event_type": "lecture",
@@ -9155,6 +9218,37 @@
           "title": "【直播预约】创二代“突围”：光环之外，他在硬科技赛道闯什么？| MBA熟人局×科创汇",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTQwNDM2MQ==&mid=2649553132&idx=1&sn=a75fd83eb355ba34f0c8e868b10f8d68&chksm=bed6fe356849cb7179e94795e066c343240a233fbfa325ffb340f6c458bc6d6d874a96060474#rd",
           "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 348,
+      "title": "翻译专业博士（DTI）2027年招生宣讲",
+      "event_type": "activity_start",
+      "summary": "复旦大学外文学院举办DTI项目招生宣讲，介绍项目概况、报考要求与申请流程，导师分享研究领域并设问答环节，线上腾讯会议参与。",
+      "highlights": [
+        "主讲人：郑咏滟、陈靓、陶友兰等外文学院教授",
+        "时间：12月23日20:00-21:00，腾讯会议407 236 086"
+      ],
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "deadline": "",
+      "location": "腾讯会议（会议号407 236 086，密码888187）",
+      "campus": "线上",
+      "audience": "意向报考考生",
+      "source_name": "复旦研招",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490092&idx=1&sn=4f3b40f93110ba8455ae29bf56db10f2&chksm=c3bed12eb6601a941e966cf3c76ba32d420c523b1b0f883c3653d0469404dc9e2b432f219564#rd",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦研招",
+          "category": "学校部门",
+          "title": "复旦大学外国语言文学学院翻译专业博士（DTI）研究生2027年招生宣讲",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490092&idx=1&sn=4f3b40f93110ba8455ae29bf56db10f2&chksm=c3bed12eb6601a941e966cf3c76ba32d420c523b1b0f883c3653d0469404dc9e2b432f219564#rd",
+          "published_at": "2026-12-23"
         }
       ]
     },
@@ -9477,6 +9571,37 @@
       ]
     },
     {
+      "id": 349,
+      "title": "DSW项目线上宣讲会",
+      "event_type": "activity_start",
+      "summary": "复旦大学社会发展与公共政策学院举办DSW项目线上宣讲，解读培养目标、课程体系、师资资源与申请指南，并设互动答疑环节。",
+      "highlights": [
+        "主讲人：顾东辉教授、付芳系主任",
+        "时间：12月26日10:00，腾讯会议130947914"
+      ],
+      "start_date": "2026-12-26",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "腾讯会议（会议号130947914，密码202612）",
+      "campus": "线上",
+      "audience": "意向报考学员",
+      "source_name": "复旦大学社会发展与公共政策学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3NzUxNzkzMQ==&mid=2247505383&idx=1&sn=fcc7a8430565cad8840a2f3d5de4cb78&chksm=fcd6360eea27651422114ccd2f528654f02cb3f6596cbfd1829480262b9d274431accbaf170d#rd",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦大学社会发展与公共政策学院",
+          "category": "院系研究",
+          "title": "活动预告 | 复旦大学DSW项目线上宣讲会预告",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3NzUxNzkzMQ==&mid=2247505383&idx=1&sn=fcc7a8430565cad8840a2f3d5de4cb78&chksm=fcd6360eea27651422114ccd2f528654f02cb3f6596cbfd1829480262b9d274431accbaf170d#rd",
+          "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": 330,
       "title": "2027年国际学生寒假归国返校宣讲招募",
       "event_type": "recruitment",
@@ -9662,6 +9787,37 @@
           "title": "关于开展2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动的通知",
           "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925907&idx=1&sn=3c8065fccb4112857e5b302a17c23e2d&chksm=81dd5570b553d4d17f6bb394e513e31b05dc16dce4b057f9b4a66a81a3dc8b8edb8b84a33905#rd",
           "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "title": "脑科学前沿讲座：从慢性疼痛到脑体互作",
+      "event_type": "lecture",
+      "summary": "复旦大学脑科学研究院主办，中山大学信文君教授主讲，聚焦慢性疼痛与脑体互作的神经机制及干预研究，面向师生开放，可现场聆听前沿进展。",
+      "highlights": [
+        "主讲人：中山大学信文君教授",
+        "时间地点：12月29日9:30-11:00，枫林校区科研2号楼CB3-030"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "09:30",
+      "end_time": "11:00",
+      "deadline": "",
+      "location": "枫林校区科研2号楼CB3-030会议室",
+      "campus": "枫林",
+      "audience": "全校师生",
+      "source_name": "复旦大学脑科学研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI5NDY1Njc4Mg==&mid=2247495716&idx=1&sn=2939b85ef2d1c133982f9fa897695b41&chksm=eddacc5de8a87d120b41c6272c2f68f9cac50a9c05da4f0da438265f9e10d19e91488648e628#rd",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦大学脑科学研究院",
+          "category": "院系研究",
+          "title": "【讲座】脑科学前沿学术讲座（12月29日）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI5NDY1Njc4Mg==&mid=2247495716&idx=1&sn=2939b85ef2d1c133982f9fa897695b41&chksm=eddacc5de8a87d120b41c6272c2f68f9cac50a9c05da4f0da438265f9e10d19e91488648e628#rd",
+          "published_at": "2026-12-23"
         }
       ]
     },
@@ -10287,6 +10443,38 @@
       ]
     },
     {
+      "id": 346,
+      "title": "复旦大学区块链应用操作员（三级）第一期考试",
+      "event_type": "activity_start",
+      "summary": "复旦大学主办、计算与智能创新学院承办的区块链应用操作员（三级）职业技能等级认定考试，面向在校学生和行业从业人员，考核通过可获复旦大学颁发的职业技能等级证书。",
+      "highlights": [
+        "考核时间1月中旬，具体日期另行通知",
+        "考核费550元/人，含理论知识100元、操作技能450元",
+        "证书编号由上海市人社局核发，可在随申办查询"
+      ],
+      "start_date": "2027-01-15",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "12:30",
+      "deadline": "",
+      "location": "复旦大学",
+      "campus": "邯郸",
+      "audience": "在校学生和行业从业人员",
+      "source_name": "复旦大学终身教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg2NTkzNTQyMg==&mid=2247494560&idx=1&sn=fa9234b33d51e5348d3de7b90bdfd157&chksm=cf32fa4bdb069bdc5cafb593801602392bd47bc4711d27345ba05fadf946d888e3e4c0439039#rd",
+      "published_at": "2026-12-23",
+      "sources": [
+        {
+          "name": "复旦大学终身教育",
+          "category": "学校部门",
+          "title": "热招丨2026年区块链应用操作员（三级）第一期考试通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NTkzNTQyMg==&mid=2247494560&idx=1&sn=fa9234b33d51e5348d3de7b90bdfd157&chksm=cf32fa4bdb069bdc5cafb593801602392bd47bc4711d27345ba05fadf946d888e3e4c0439039#rd",
+          "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": 219,
       "title": "第二十期繁星支教项目志愿者招募",
       "event_type": "recruitment",
@@ -10597,6 +10785,37 @@
           "title": "言育中国 · 寒假支教报名招募｜和我们一起再次来到炮龙翻腾的广西宾阳吧",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497615&idx=1&sn=0216d8209a82fa687fa1b100ea6b1d6d&chksm=c0801874b1e1e1a45f5ab251ed5fc99003ec308c3194220ba718fc9c4de8cf7f862a51b952c1#rd",
           "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "title": "复旦—麦考瑞大学博士联合培养奖学金项目申报",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学国际合作处与研究生院开放2027-2028学年复旦—麦考瑞大学KPS及博士联培奖学金项目申报，面向2025级全日制非在职学术学位博士生，资助赴澳联合培养。",
+      "highlights": [
+        "资助名额：KPS 1人、联培7人",
+        "2027年1月31日前发送意向信息，2月28日前提交申报材料"
+      ],
+      "start_date": "2027-02-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-02-28",
+      "location": "线上（邮箱 gongxuan@fudan.edu.cn）",
+      "campus": "线上",
+      "audience": "2025级全日制非在职学术学位博士生",
+      "source_name": "复旦大学国际合作交流",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498916&idx=1&sn=d562edea5526dcb337afb2d85eb3f75f&chksm=c52d81870a61e7b53840fa62acf6ac4909d2214330a2c4f967c5b2cfe7c00db882aae1c57d5e#rd",
+      "published_at": "2026-12-22",
+      "sources": [
+        {
+          "name": "复旦大学国际合作交流",
+          "category": "学校部门",
+          "title": "关于申报2027-2028学年“复旦大学—麦考瑞大学重点合作伙伴奖学金项目”及“复旦大学—麦考瑞大学博士研究生联合培养奖学金项目”的通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498916&idx=1&sn=d562edea5526dcb337afb2d85eb3f75f&chksm=c52d81870a61e7b53840fa62acf6ac4909d2214330a2c4f967c5b2cfe7c00db882aae1c57d5e#rd",
+          "published_at": "2026-12-22"
         }
       ]
     },
