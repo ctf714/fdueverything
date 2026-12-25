@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-24 21:08:38",
+  "generated_at": "2026-12-25 21:09:27",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，经济、新闻、法学、外文、国际文化交流、未来信息等院系集中发布简章，多数院系报名截止2027年1月20日17:00；同时寒假社会实践、校友走访、国际学生宣讲等招募密集启动，学生会部门负责人竞聘、寒假共读志愿者等将于12月25日截止，外语类保送生报名持续至2027年1月4日。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，各院系报名多集中在2027年1月10日至20日截止，同时外语类保送生报名于2027年1月4日截止。此外，12月25日至27日集中安排了新年音乐会、跨国法论坛、残健融合诗词共读、百丈岭徒步等校园活动，寒假志愿者与校友走访招募也进入收尾阶段。",
     "highlights": [
-      "2027年博士研究生招生报名全面启动：复旦研招及经济、新闻、法学、外文、国际文化交流、未来信息等院系均采用“申请-考核”制，报名费250元，多数院系截止2027年1月20日17:00，外文学院截止2027年1月10日。",
-      "12月25日多项活动集中：学生会2026-2027学年第二学期部门负责人竞聘12:00截止，寒假“共读一本书”志愿者招募同日截止，艺术工坊第77期生命叙事写作疗愈工作坊、跨国法论坛第108期国际法院司法活动、药学院2027级研究生招生在线宣讲会同日举行。",
-      "寒假实践与走访招募密集：2027年寒假社会实践项目申报12月24日17:00截止，校友走访活动12月27日24:00截止，国际学生寒假归国返校宣讲12月27日23:59截止，国务学院“比较治理”海外讲习班12月25日24:00截止。",
-      "即将截止提醒：青岛市2027年“青选计划”选聘12月24日18:00截止，计算机系统能力大赛操作系统设计赛12月24日23:59截止，2026年机关与公共服务机构考评基层评议12月31日24:00截止，2027年外语类保送生网上报名2027年1月4日截止。"
+      "12月25日，复旦跨国法论坛第108期聚焦2026年国际法院司法活动，由联合国国际法院协理法律干事李珍妮主讲；同日药学院举办2027级研究生招生在线宣讲会。",
+      "12月26日至27日，社会发展与公共政策学院DSW项目线上宣讲会、“在复旦读诗”残健融合经典诗词共读活动（配手语翻译）以及艺术馆2027新年音乐会相继举行。",
+      "2027年博士研究生招生报名持续进行，复旦研招及各院系（未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等）报名截止多在2027年1月10日至20日，报名费250元。",
+      "即将截止提醒：12月25日12:00学生会部门负责人竞聘、12月25日24:00国务学院“比较治理”海外讲习班报名、12月27日23:59国际学生寒假归国宣讲招募、12月27日24:00寒假校友走访报名；2027年1月4日外语类保送生网上报名截止。"
     ],
-    "generated_at": "2026-12-24 21:08:38"
+    "generated_at": "2026-12-25 21:09:27"
   },
   "event_types": {
     "lecture": {
@@ -9346,6 +9346,38 @@
       ]
     },
     {
+      "id": 361,
+      "title": "复旦大学2027年外语类保送生网上报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学2027年外语类保送生招生网上报名启动，考生需登录阳光高考网特殊类型招生信息服务平台填报志愿、个人陈述并上传签字盖章的申请表等材料，逾期不予受理。",
+      "highlights": [
+        "报名时间：2026年12月24日至2027年1月4日",
+        "最多填报1个专业类别、6个专业志愿，需上传《诚信考试承诺书》",
+        "报名结束后学校统一审核，材料将直接作为面试材料"
+      ],
+      "start_date": "2026-12-24",
+      "end_date": "2027-01-04",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-04",
+      "location": "阳光高考网特殊类型招生信息服务平台",
+      "campus": "线上",
+      "audience": "符合条件的外语类保送生考生",
+      "source_name": "复旦招生",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MzQwNzYyMA==&mid=2463295628&idx=1&sn=e0cf4c6d7870eb42a91e89f1db2893b5&chksm=b000b7e4a84d6cc74d8eec42453bdc3fa7779201750597ade967f8cc5fd3ee570eb205e4848b#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦招生",
+          "category": "学校部门",
+          "title": "攻略｜2027年复旦大学外语类保送生报考指南",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzQwNzYyMA==&mid=2463295628&idx=1&sn=e0cf4c6d7870eb42a91e89f1db2893b5&chksm=b000b7e4a84d6cc74d8eec42453bdc3fa7779201750597ade967f8cc5fd3ee570eb205e4848b#rd",
+          "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": 352,
       "title": "复旦2027年外语类保送生网上报名",
       "event_type": "signup_deadline",
@@ -9695,6 +9727,69 @@
       ]
     },
     {
+      "id": 360,
+      "title": "“在复旦读诗”残健融合经典诗词共读活动",
+      "event_type": "activity_start",
+      "summary": "复旦大学出版社等联合主办残健融合经典诗词共读活动，以“同一首诗，不同的抵达”为主题，设专家对谈、诗词诵读与读者分享，全程配备手语翻译，并同步线上直播。",
+      "highlights": [
+        "陈引驰、方笑一、沈刚、金心韵等专家对谈，倪兰主持",
+        "方舟与视障朗诵者王林合诵《沁园春·雪》，听障艺术家单仁冰手语诵读",
+        "现场参与或扫码预约线上直播，直播配手语翻译画面"
+      ],
+      "start_date": "2026-12-26",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "deadline": "",
+      "location": "复旦大学出版社相辉书房（杨浦区国权路579号）",
+      "campus": "校外",
+      "audience": "全校师生及社会公众",
+      "source_name": "复旦大学出版社",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3NzA4ODAyMA==&mid=2651085141&idx=1&sn=28e757203b90b8db5352b44f4a6cd5dd&chksm=854ad1b2825df6e68f6cc0e73d7b2aa887acd14ce31d257c68e7cf6b871993c1dd4348966526#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦大学出版社",
+          "category": "学术出版",
+          "title": "同一首诗，不同的抵达｜“在复旦读诗”残健融合经典诗词共读活动邀你共赴",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3NzA4ODAyMA==&mid=2651085141&idx=1&sn=28e757203b90b8db5352b44f4a6cd5dd&chksm=854ad1b2825df6e68f6cc0e73d7b2aa887acd14ce31d257c68e7cf6b871993c1dd4348966526#rd",
+          "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "title": "复旦大学艺术馆2027新年音乐会",
+      "event_type": "performance",
+      "summary": "刘健艺术教育集团、哲学学院与艺术研究院联合主办新年音乐会，魔指精灵少年钢琴家与乌克兰钢琴家扬琴科·维亚切斯拉夫登台演奏。",
+      "highlights": [
+        "12月27日艺术馆中庭大台阶举行",
+        "少年钢琴家与乌克兰钢琴家联袂演出"
+      ],
+      "start_date": "2026-12-27",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学艺术馆中庭大台阶",
+      "campus": "邯郸",
+      "audience": "捐赠人专场及师生",
+      "source_name": "复旦大学艺术研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495802&idx=1&sn=ab531393cc87833b02c07fb14cbbb742&chksm=c368d5c75e75daaa115a704f11d7583755e6ac7f059864731791534946eaf8957cd68902bc85#rd",
+      "published_at": "2026-12-24",
+      "sources": [
+        {
+          "name": "复旦大学艺术研究院",
+          "category": "院系研究",
+          "title": "活动预告｜复旦大学艺术馆2027新年音乐会暨魔指精灵钢琴联名捐赠人专场音乐会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTYxNzYwNQ==&mid=2247495802&idx=1&sn=ab531393cc87833b02c07fb14cbbb742&chksm=c368d5c75e75daaa115a704f11d7583755e6ac7f059864731791534946eaf8957cd68902bc85#rd",
+          "published_at": "2026-12-24"
+        }
+      ]
+    },
+    {
       "id": 330,
       "title": "2027年国际学生寒假归国返校宣讲招募",
       "event_type": "recruitment",
@@ -9785,6 +9880,37 @@
           "title": "选调公告｜广东省2027年度选调优秀大学毕业生公告",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247562828&idx=1&sn=4d6c644d9e2496f1600eb7523de1f86a&chksm=f8b33a5b0a74ed047dff08e743a3365b8688f07e92c0cf114cb554dc80176cc3be9de4191290#rd",
           "published_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "title": "上海市世界中国学研究会2026年学术年会",
+      "event_type": "lecture",
+      "summary": "上海市世界中国学研究会主办2026年学术年会，围绕中国研究新范式、自主知识体系建构与海外中国研究等议题展开主旨演讲和两场专题研讨，苏长和、孙宜学、周武等学者发言。",
+      "highlights": [
+        "主旨演讲与两场专题研讨，聚焦中国学主体性与研究范式转型",
+        "苏长和、孙宜学、周武、朱振武等学者发言"
+      ],
+      "start_date": "2026-12-27",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "复旦大学文科楼401会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦国务学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652452005&idx=1&sn=362d02b102f39a9cc11cb49592a7be86&chksm=81010e875791f40efb997557cd326849e1ef082908f66b6eda5992b9271e07ed5aa270cf071a#rd",
+      "published_at": "2026-12-24",
+      "sources": [
+        {
+          "name": "复旦国务学院",
+          "category": "院系研究",
+          "title": "议程 | 上海市世界中国学研究会2026年学术年会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652452005&idx=1&sn=362d02b102f39a9cc11cb49592a7be86&chksm=81010e875791f40efb997557cd326849e1ef082908f66b6eda5992b9271e07ed5aa270cf071a#rd",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -10004,6 +10130,37 @@
           "title": "美国中期选举后，中国企业出海与科创发展的“安全突围”机会 | 管理公开课报名",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkxNjUyNzk4Ng==&mid=2247537237&idx=1&sn=9f29cf3046908b59791174167ef26aa9&chksm=c016e9910ee3983c3e84108cef12bd6bbe6e04c50e24a9c14cf84af52b811e7493fcd5f16e78#rd",
           "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 364,
+      "title": "2027复旦大学中外学生新年联欢会",
+      "event_type": "performance",
+      "summary": "面向校内中外师生的新年联欢会，含歌舞表演与互动抽奖，需通过复旦文化校历小程序报名并领取门票，名额有限先到先得。",
+      "highlights": [
+        "12月30日光华楼13楼多功能厅举行",
+        "12月29日23:59报名截止，需领票入场"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "deadline": "2026-12-29 23:59",
+      "location": "光华楼13楼多功能厅",
+      "campus": "邯郸",
+      "audience": "校内中外师生",
+      "source_name": "留学复旦",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NDIzMjUwMA==&mid=2650310289&idx=1&sn=b636d37c6bb07d96d489d4f574bfcfb7&chksm=86d2ef7a32fce2c32057e31f3258848c22c73ed247537ead2686d83b002056a90da062ff1d03#rd",
+      "published_at": "2026-12-24",
+      "sources": [
+        {
+          "name": "留学复旦",
+          "category": "学校部门",
+          "title": "观众报名开启 | 2027复旦大学中外学生新年联欢会 2027 Fudan Students New Year Gala",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDIzMjUwMA==&mid=2650310289&idx=1&sn=b636d37c6bb07d96d489d4f574bfcfb7&chksm=86d2ef7a32fce2c32057e31f3258848c22c73ed247537ead2686d83b002056a90da062ff1d03#rd",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -11097,6 +11254,37 @@
           "title": "重构通往2030的资本、科技与绿色秩序：ICC 2027报名启动丨EMF",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707614&idx=1&sn=dad7ad4c685a21366ad496147054a1ef&chksm=ebfd6aab4d704284021baa21e7a52c62508f3880af0dd0aee9b0a938da31bb5879746cda1bde#rd",
           "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "title": "U21全球公民项目2027春季学期校内申请",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学国际合作交流处面向U21成员高校在读本科生及研究生（毕业班除外）开放2027春季学期U21全球公民在线项目申请，项目为期三周，围绕联合国可持续发展目标开展线上学习与实时工作坊，完成者可获数字微证书。",
+      "highlights": [
+        "项目时间2027年3月8日至26日，线上进行",
+        "校内申请截止2027年2月12日，通过eHall网申，名额有限择优提名"
+      ],
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-26",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-02-12",
+      "location": "线上",
+      "campus": "线上",
+      "audience": "U21成员高校在读本科生及研究生（毕业班除外）",
+      "source_name": "复旦大学国际合作交流",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498928&idx=1&sn=19b2b84909696f7bddf2d4a24fdbc562&chksm=c54370c9d2f28a675c3d3fbacea8c138785949571cb0541600f6d8790e747ceefbecb306bb9a#rd",
+      "published_at": "2026-12-24",
+      "sources": [
+        {
+          "name": "复旦大学国际合作交流",
+          "category": "学校部门",
+          "title": "U21全球公民项目通知-2027春季学期",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498928&idx=1&sn=19b2b84909696f7bddf2d4a24fdbc562&chksm=c54370c9d2f28a675c3d3fbacea8c138785949571cb0541600f6d8790e747ceefbecb306bb9a#rd",
+          "published_at": "2026-12-24"
         }
       ]
     },
