@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-25 21:09:27",
+  "generated_at": "2026-12-26 21:08:59",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，各院系报名多集中在2027年1月10日至20日截止，同时外语类保送生报名于2027年1月4日截止。此外，12月25日至27日集中安排了新年音乐会、跨国法论坛、残健融合诗词共读、百丈岭徒步等校园活动，寒假志愿者与校友走访招募也进入收尾阶段。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等多院系同步开放，多数院系报名截止2027年1月20日17:00，外文学院为1月10日；同时2027年外语类保送生网上报名（计划57名）将于2027年1月4日截止，寒假社会实践立项申报集中在12月28日24:00截止，机关与公共服务机构考评基层评议12月31日24:00截止。此外，12月26日至29日集中举办DSW项目宣讲、残健融合诗词共读、《伦理学术》创刊10周年研讨会、新年音乐会、世界中国学研究会年会及脑科学前沿讲座等活动。",
     "highlights": [
-      "12月25日，复旦跨国法论坛第108期聚焦2026年国际法院司法活动，由联合国国际法院协理法律干事李珍妮主讲；同日药学院举办2027级研究生招生在线宣讲会。",
-      "12月26日至27日，社会发展与公共政策学院DSW项目线上宣讲会、“在复旦读诗”残健融合经典诗词共读活动（配手语翻译）以及艺术馆2027新年音乐会相继举行。",
-      "2027年博士研究生招生报名持续进行，复旦研招及各院系（未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等）报名截止多在2027年1月10日至20日，报名费250元。",
-      "即将截止提醒：12月25日12:00学生会部门负责人竞聘、12月25日24:00国务学院“比较治理”海外讲习班报名、12月27日23:59国际学生寒假归国宣讲招募、12月27日24:00寒假校友走访报名；2027年1月4日外语类保送生网上报名截止。"
+      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招统一报名截止2027年1月20日17:00（报名费250元），未来信息创新学院、国际文化交流学院、法学院、新闻学院、经济学院等院系同步截止，外文学院提前至2027年1月10日，考生须在研究生报考服务系统完成报名并提交材料。",
+      "2027年外语类保送生网上报名（12月24日至2027年1月4日）：计划招生57名，面向具有保送资格的外国语中学应届高中毕业生，须登录阳光高考网特殊类型招生信息服务平台填报志愿并上传签字盖章的申请表等材料。",
+      "12月26日至29日校园文化活动密集：12月26日DSW项目线上宣讲会与“在复旦读诗”残健融合经典诗词共读（全程手语翻译）；12月27日《伦理学术》创刊10周年研讨会、复旦大学艺术馆2027新年音乐会、上海市世界中国学研究会2026年学术年会；12月29日脑科学前沿讲座“从慢性疼痛到脑体互作”。",
+      "即将截止提醒：2027年寒假社会实践立项申报（校团委及哲学学院等）12月28日24:00截止；2026年机关与公共服务机构考评基层评议12月31日24:00截止；2027年外语类保送生报名2027年1月4日截止；2027年博士研究生报名2027年1月20日17:00截止。"
     ],
-    "generated_at": "2026-12-25 21:09:27"
+    "generated_at": "2026-12-26 21:08:59"
   },
   "event_types": {
     "lecture": {
@@ -9346,6 +9346,37 @@
       ]
     },
     {
+      "id": 370,
+      "title": "2027年外语类保送生网上报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学发布2027年外语类保送生招生简章，计划招生57名，具备保送资格的外国语中学应届高中毕业生须在12月24日至1月4日完成网上报名。",
+      "highlights": [
+        "招生计划57名，含计算机双学位与英语复语班",
+        "报名截止2027年1月4日，1月8日左右查询审核结果"
+      ],
+      "start_date": "2026-12-24",
+      "end_date": "2027-01-04",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-04",
+      "location": "高校特殊类型招生信息服务平台（bm.chsi.com.cn）",
+      "campus": "线上",
+      "audience": "具有外语类保送资格的外国语中学应届高中毕业生",
+      "source_name": "复旦外文",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦外文",
+          "category": "综合其他",
+          "title": "权威发布 | 复旦大学2027年外语类保送生招生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+          "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": 361,
       "title": "复旦大学2027年外语类保送生网上报名",
       "event_type": "signup_deadline",
@@ -9506,6 +9537,37 @@
           "title": "活动预告｜云栖对话 X 复圕江湾思想汇 ：徐家汇藏书楼与近代中西交流",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkwMDc0NTc3Mw==&mid=2247492835&idx=1&sn=fae4f0261d1e3efb1d38a4ea5c40b78b&chksm=c1f368ac6beb971a371a0dc813cc4afe4ab4bdaf9f2ce08a4fd6fb585d9c3fd1914972db235b#rd",
           "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "title": "广东广播电视台2027年度招聘（136人）",
+      "event_type": "recruitment",
+      "summary": "广东广播电视台面向2027届及2026届离校未就业毕业生开展校园招聘，同时开放社会招聘，共136个岗位，涵盖内容创制、媒体运营、技术、综合职能等方向，不少岗位不限专业。",
+      "highlights": [
+        "招聘136人：内容创制82人、媒体运营20人、技术19人、综合职能15人",
+        "网申通道即日开启，每人限报1个岗位，关注公众号“GRT人”或邮箱grtzhaopin@126.com投递"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "线上",
+      "campus": "线上",
+      "audience": "2027届及2026届离校未就业毕业生、有相关工作经验的专业人才",
+      "source_name": "复旦就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247515103&idx=1&sn=252a49d1573d17c1cf525614bd503463&chksm=cf868f165fd14de8d33ae264ecbb17bb09f1389cc08c9a8c45d31f94b56272bbbd942b002f20#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦就业",
+          "category": "就业校友",
+          "title": "广东广播电视台2027年度招聘公告",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTA4NjA4MQ==&mid=2247515103&idx=1&sn=252a49d1573d17c1cf525614bd503463&chksm=cf868f165fd14de8d33ae264ecbb17bb09f1389cc08c9a8c45d31f94b56272bbbd942b002f20#rd",
+          "published_at": "2026-12-25"
         }
       ]
     },
@@ -9755,6 +9817,37 @@
           "title": "同一首诗，不同的抵达｜“在复旦读诗”残健融合经典诗词共读活动邀你共赴",
           "url": "https://mp.weixin.qq.com/s?__biz=MzA3NzA4ODAyMA==&mid=2651085141&idx=1&sn=28e757203b90b8db5352b44f4a6cd5dd&chksm=854ad1b2825df6e68f6cc0e73d7b2aa887acd14ce31d257c68e7cf6b871993c1dd4348966526#rd",
           "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "title": "《伦理学术》创刊10周年研讨会",
+      "event_type": "lecture",
+      "summary": "复旦大学哲学学院等主办《伦理学术》创刊10周年研讨会，聚焦伦理学基础研究的转型与未来，师生可前往光华楼参会交流。",
+      "highlights": [
+        "主题：重思伦理学术与伦理学基础研究转型",
+        "2026年12月27日于光华楼西主楼思源报告厅及2401"
+      ],
+      "start_date": "2026-12-27",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "光华楼西主楼思源报告厅、光华楼西主楼2401",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学哲学学院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597998&idx=1&sn=3febff5c0c6637a12a1655efe01118a2&chksm=85cd56743670891c6c849d90f259a6da7e3bbf7d2db31965e587952c80d8ad1f3630e1c2a510#rd",
+      "published_at": "2026-12-26",
+      "sources": [
+        {
+          "name": "复旦大学哲学学院",
+          "category": "院系研究",
+          "title": "会议议程｜重思“伦理学术”：伦理学基础研究的转型与未来——暨《伦理学术》创刊10周年研讨会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597998&idx=1&sn=3febff5c0c6637a12a1655efe01118a2&chksm=85cd56743670891c6c849d90f259a6da7e3bbf7d2db31965e587952c80d8ad1f3630e1c2a510#rd",
+          "published_at": "2026-12-26"
         }
       ]
     },
@@ -10041,6 +10134,37 @@
       ]
     },
     {
+      "id": 369,
+      "title": "2027年研究生公派留学经验分享会（第一场）",
+      "event_type": "lecture",
+      "summary": "研究生院举办2027年研究生公派留学项目经验分享系列活动首场，邀请六位赴哥大、牛津等校访学的同学分享联系留学单位、申请奖学金与海外联合培养经验。",
+      "highlights": [
+        "六位访学嘉宾分享申请与海外联培经验",
+        "12月29日14:00邯郸校区一教1217会议室"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "邯郸校区第一教学楼1217会议室",
+      "campus": "邯郸",
+      "audience": "有意申请2027年公派留学项目的研究生",
+      "source_name": "复旦大学研究生教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc3OTkyMQ==&mid=2247529407&idx=1&sn=16970c787bc5ff2ee679cc2d5a7a2af7&chksm=972e88d17a4476b4487e1486c462a1958431aaff1fb985b932a2a86f21556ef595369302430e#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦大学研究生教育",
+          "category": "学校部门",
+          "title": "宣讲 | 2027年复旦大学研究生公派留学项目经验分享系列活动（一）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc3OTkyMQ==&mid=2247529407&idx=1&sn=16970c787bc5ff2ee679cc2d5a7a2af7&chksm=972e88d17a4476b4487e1486c462a1958431aaff1fb985b932a2a86f21556ef595369302430e#rd",
+          "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": 338,
       "title": "日本研究的理论与方法系列讲座第16讲：日本政治动态与走向",
       "event_type": "lecture",
@@ -10099,6 +10223,37 @@
           "title": "小研创未来｜年末冲刺！12月赛讯速递",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTE0NTIwNA==&mid=2247592529&idx=1&sn=c3dea72bf7b00685f24bbe17690ef619&chksm=c37bd033b64b302096acf01373f6faf09c4c92429edec6704299fbc6380482f60f05f67a7c88#rd",
           "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "title": "泛谈第51期：全球经济变化中的巴西与中国",
+      "event_type": "lecture",
+      "summary": "复旦国金校友会“泛谈”系列沙龙第51期，邀请圣保罗商学院经济学教授Matheus Albergaria与复旦国金学院陈剑教授，探讨中巴增长轨迹、贸易金融联系及中国企业进入巴西的机遇与风险。",
+      "highlights": [
+        "主讲嘉宾：Matheus Albergaria（FGV EAESP经济学教授）、陈剑（复旦国金学院金融学教授）",
+        "12月30日13:30-15:00，FISF邯郸校区，需报名，具体教室邮件确认"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "",
+      "start_time": "13:30",
+      "end_time": "15:00",
+      "deadline": "",
+      "location": "FISF邯郸校区（具体教室邮件确认）",
+      "campus": "邯郸",
+      "audience": "校友及师生",
+      "source_name": "复旦国金校友会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510822&idx=1&sn=0e574c89808f8c2002815717350123da&chksm=ce2b60d827bb4ceb804483d7357c8a63cb270623260107413785e57a69bebc235f36588f1282#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦国金校友会",
+          "category": "就业校友",
+          "title": "泛谈预告 | 全球经济变化中的巴西与中国：增长、金融与新机遇",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510822&idx=1&sn=0e574c89808f8c2002815717350123da&chksm=ce2b60d827bb4ceb804483d7357c8a63cb270623260107413785e57a69bebc235f36588f1282#rd",
+          "published_at": "2026-12-25"
         }
       ]
     },
@@ -10748,6 +10903,37 @@
       ]
     },
     {
+      "id": 371,
+      "title": "2027年外语类保送生校测笔试",
+      "event_type": "activity_start",
+      "summary": "复旦大学2027年外语类保送生校测笔试于2027年1月14日举行，零起点班考英语能力与数理特长，高起点班考对应小语种能力、数学与数理特长。",
+      "highlights": [
+        "笔试时间2027年1月14日",
+        "按招生计划1.5倍划定面试入围线"
+      ],
+      "start_date": "2027-01-14",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学",
+      "campus": "邯郸",
+      "audience": "通过材料审核的保送生考生",
+      "source_name": "复旦外文",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦外文",
+          "category": "综合其他",
+          "title": "权威发布 | 复旦大学2027年外语类保送生招生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+          "published_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": 353,
       "title": "复旦外语类保送生校测笔试",
       "event_type": "activity_start",
@@ -10845,6 +11031,37 @@
           "title": "热招丨2026年区块链应用操作员（三级）第一期考试通知",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NTkzNTQyMg==&mid=2247494560&idx=1&sn=fa9234b33d51e5348d3de7b90bdfd157&chksm=cf32fa4bdb069bdc5cafb593801602392bd47bc4711d27345ba05fadf946d888e3e4c0439039#rd",
           "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "title": "2027年外语类保送生校测面试",
+      "event_type": "activity_start",
+      "summary": "复旦大学2027年外语类保送生校测面试于2027年1月17日举行，零起点班考核综合能力及英语能力，高起点班考核综合能力及理科思维能力。",
+      "highlights": [
+        "面试时间2027年1月17日",
+        "综合成绩由笔试、面试各占50%构成"
+      ],
+      "start_date": "2027-01-17",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学",
+      "campus": "邯郸",
+      "audience": "入围面试的保送生考生",
+      "source_name": "复旦外文",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+      "published_at": "2026-12-25",
+      "sources": [
+        {
+          "name": "复旦外文",
+          "category": "综合其他",
+          "title": "权威发布 | 复旦大学2027年外语类保送生招生简章",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650275134&idx=1&sn=6f2bf0611f6bd88b5c41a69d5dfcf9bf&chksm=86485f7d5cc889b30ffde3487d6bdf36350f7864b56dae8d9a185913104aba4fa423bf264017#rd",
+          "published_at": "2026-12-25"
         }
       ]
     },
