@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-26 21:08:59",
+  "generated_at": "2026-12-27 21:09:16",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等多院系同步开放，多数院系报名截止2027年1月20日17:00，外文学院为1月10日；同时2027年外语类保送生网上报名（计划57名）将于2027年1月4日截止，寒假社会实践立项申报集中在12月28日24:00截止，机关与公共服务机构考评基层评议12月31日24:00截止。此外，12月26日至29日集中举办DSW项目宣讲、残健融合诗词共读、《伦理学术》创刊10周年研讨会、新年音乐会、世界中国学研究会年会及脑科学前沿讲座等活动。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，经济、新闻、法学、外文、国际中文教育及未来信息创新学院等多个院系集中开放报名，多数截止于2027年1月20日；寒假社会实践立项申报、外语类保送生报名与校友走访招募同步推进。最紧迫的时间节点是12月27日24:00的校友走访报名、国际学生宣讲招募，以及12月28日24:00的寒假社会实践项目申报。",
     "highlights": [
-      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招统一报名截止2027年1月20日17:00（报名费250元），未来信息创新学院、国际文化交流学院、法学院、新闻学院、经济学院等院系同步截止，外文学院提前至2027年1月10日，考生须在研究生报考服务系统完成报名并提交材料。",
-      "2027年外语类保送生网上报名（12月24日至2027年1月4日）：计划招生57名，面向具有保送资格的外国语中学应届高中毕业生，须登录阳光高考网特殊类型招生信息服务平台填报志愿并上传签字盖章的申请表等材料。",
-      "12月26日至29日校园文化活动密集：12月26日DSW项目线上宣讲会与“在复旦读诗”残健融合经典诗词共读（全程手语翻译）；12月27日《伦理学术》创刊10周年研讨会、复旦大学艺术馆2027新年音乐会、上海市世界中国学研究会2026年学术年会；12月29日脑科学前沿讲座“从慢性疼痛到脑体互作”。",
-      "即将截止提醒：2027年寒假社会实践立项申报（校团委及哲学学院等）12月28日24:00截止；2026年机关与公共服务机构考评基层评议12月31日24:00截止；2027年外语类保送生报名2027年1月4日截止；2027年博士研究生报名2027年1月20日17:00截止。"
+      "12月27日，光华楼举办《伦理学术》创刊10周年研讨会，聚焦伦理学基础研究转型；同日上海市世界中国学研究会2026年学术年会由国务学院参与主办，围绕中国研究新范式与自主知识体系展开研讨。",
+      "12月27日，复旦大学艺术馆2027新年音乐会由刘健艺术教育集团、哲学学院与艺术研究院联合主办，魔指精灵少年钢琴家与乌克兰钢琴家扬琴科·维亚切斯拉夫登台演奏。",
+      "12月28日，历史学系“周言殷沐春伉俪中国近代史讲座”连开两场：香港科技大学常成副教授讲印度、瑞士与朝鲜停战，华东师范大学沈志华教授讲中朝关系历史脉络。",
+      "即将截止：12月27日24:00前，2027年寒假复旦校友走访活动报名、国际学生寒假归国返校宣讲招募截止；12月28日24:00前，校团委及哲学学院、新闻学院等2027年寒假社会实践项目立项申报截止；12月31日24:00前，2026年机关与公共服务机构考评基层评议截止。"
     ],
-    "generated_at": "2026-12-26 21:08:59"
+    "generated_at": "2026-12-27 21:09:16"
   },
   "event_types": {
     "lecture": {
@@ -10008,6 +10008,37 @@
       ]
     },
     {
+      "id": 379,
+      "title": "“经行天下”团队同步申报校级寒假实践",
+      "event_type": "signup_deadline",
+      "summary": "所有申报“经行天下”第二期社会实践的团队必须同步申报校级寒假社会实践项目，需在12月28日24:00前于ehall系统完成项目申报与材料提交。",
+      "highlights": [
+        "校级寒假社会实践同步申报要求",
+        "截止：12月28日24:00，ehall系统提交"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-28 24:00",
+      "location": "ehall系统",
+      "campus": "线上",
+      "audience": "经济学院实践团队",
+      "source_name": "经生经视",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552198&idx=1&sn=eeddb45c0ca0b61dd85ef43ae6e04030&chksm=86e1af656172408b680ae9c07f2fd8d098f7d1f7a59274e04b9c1bafdb9458beb56fa7c7046a#rd",
+      "published_at": "2026-12-26",
+      "sources": [
+        {
+          "name": "经生经视",
+          "category": "综合其他",
+          "title": "经济学院“经行天下”专项实践第二期正式启动",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552198&idx=1&sn=eeddb45c0ca0b61dd85ef43ae6e04030&chksm=86e1af656172408b680ae9c07f2fd8d098f7d1f7a59274e04b9c1bafdb9458beb56fa7c7046a#rd",
+          "published_at": "2026-12-26"
+        }
+      ]
+    },
+    {
       "id": 325,
       "title": "哲学学院2027年寒假社会实践项目申报",
       "event_type": "signup_deadline",
@@ -10103,6 +10134,68 @@
       ]
     },
     {
+      "id": 373,
+      "title": "常成讲座：印度、瑞士与朝鲜停战",
+      "event_type": "lecture",
+      "summary": "复旦大学历史学系主办周言殷沐春伉俪中国近代史讲座第一场，香港科技大学常成副教授主讲，探讨印度、瑞士等被遗忘的中立国在朝鲜停战中的作用，章可主持。",
+      "highlights": [
+        "主讲人：常成（香港科技大学人文学部副教授）",
+        "时间地点：12月28日10:00，智库楼106会议室"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学智库楼106会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+      "published_at": "2026-12-27",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.28-2027.1.3）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+          "published_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": 375,
+      "title": "沈志华讲座：中朝关系历史脉络",
+      "event_type": "lecture",
+      "summary": "华东师范大学终身教授沈志华主讲中朝关系历史脉络，梳理两国关系的历史演变，金光耀教授主持，属周言殷沐春伉俪中国近代史讲座。",
+      "highlights": [
+        "主讲人：沈志华（华东师范大学历史学系终身教授）",
+        "时间地点：12月28日15:00，智库楼106会议室"
+      ],
+      "start_date": "2026-12-28",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学智库楼106会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+      "published_at": "2026-12-27",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.28-2027.1.3）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+          "published_at": "2026-12-27"
+        }
+      ]
+    },
+    {
       "id": 347,
       "title": "脑科学前沿讲座：从慢性疼痛到脑体互作",
       "event_type": "lecture",
@@ -10130,6 +10223,37 @@
           "title": "【讲座】脑科学前沿学术讲座（12月29日）",
           "url": "https://mp.weixin.qq.com/s?__biz=MzI5NDY1Njc4Mg==&mid=2247495716&idx=1&sn=2939b85ef2d1c133982f9fa897695b41&chksm=eddacc5de8a87d120b41c6272c2f68f9cac50a9c05da4f0da438265f9e10d19e91488648e628#rd",
           "published_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "title": "沈志华讲座：改革开放与中韩建交",
+      "event_type": "lecture",
+      "summary": "沈志华教授主讲改革开放与中韩建交，解析中国改革开放背景下中韩建交的历史进程，常成副教授主持。",
+      "highlights": [
+        "主讲人：沈志华（华东师范大学历史学系终身教授）",
+        "时间地点：12月29日10:00，智库楼106会议室"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "10:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学智库楼106会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+      "published_at": "2026-12-27",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.28-2027.1.3）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+          "published_at": "2026-12-27"
         }
       ]
     },
@@ -10165,6 +10289,68 @@
       ]
     },
     {
+      "id": 377,
+      "title": "史可鉴讲座：清代海洋世界的生态与资源",
+      "event_type": "lecture",
+      "summary": "复旦大学文史研究院博士后史可鉴主讲“流动的珍珠：生态变迁、资源开发与清代海洋世界”，邓菲研究员主持，探讨清代海洋生态与资源开发。",
+      "highlights": [
+        "主讲人：史可鉴（复旦大学文史研究院博士后）",
+        "时间地点：12月29日15:00-17:00，光华楼西主楼2801报告厅"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "deadline": "",
+      "location": "复旦大学光华楼西主楼2801报告厅",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+      "published_at": "2026-12-27",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.28-2027.1.3）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+          "published_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "title": "常成讲座：盟军译员的抗战与冷战命运",
+      "event_type": "lecture",
+      "summary": "周言殷沐春伉俪中国近代史讲座第二场，常成副教授主讲，讲述盟军译员从战友到殊途的抗战经历与冷战命运，章可主持。",
+      "highlights": [
+        "主讲人：常成（香港科技大学人文学部副教授）",
+        "时间地点：12月29日15:00，智库楼106会议室"
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "复旦大学智库楼106会议室",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "史迹 FudanCHT",
+      "source_category": "学术出版",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+      "published_at": "2026-12-27",
+      "sources": [
+        {
+          "name": "史迹 FudanCHT",
+          "category": "学术出版",
+          "title": "历史学科每周学术推送（2026.12.28-2027.1.3）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3MDgxMzU5MA==&mid=2247534951&idx=1&sn=9aa3fb59377486b8ffb6ce2808ed8082&chksm=fd5f44bf7bb8d0e4937c798fc6b407116d292667e298576556f4d2a4950d2e7fd43f49ba0fe0#rd",
+          "published_at": "2026-12-27"
+        }
+      ]
+    },
+    {
       "id": 338,
       "title": "日本研究的理论与方法系列讲座第16讲：日本政治动态与走向",
       "event_type": "lecture",
@@ -10192,6 +10378,37 @@
           "title": "“日本研究的理论与方法”系列讲座 第16讲丨日本政治的当前动态与未来走向",
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2ODg4ODQ1NA==&mid=2247492160&idx=1&sn=7c64a99af866ecacd62343e7bd8fa913&chksm=fd0966c289f54b1d08616824d3dd9634b816283fa51b326878b5e60cf20a2e3e338afa0c999f#rd",
           "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "title": "经济学院“经行天下”第二期实践申报",
+      "event_type": "signup_deadline",
+      "summary": "经济学院“经行天下”专项社会实践第二期启动申报，下设薪传、阡陌、星野、立新、数治、寰宇六大计划，团队4-8人，重点团队可获3000-5000元资助，需在12月30日24:00前提交申报材料。",
+      "highlights": [
+        "六大实践计划，分级资助最高2万元",
+        "申报截止：12月30日24:00，邮件至jyftwsjb@163.com"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-30 24:00",
+      "location": "线上提交",
+      "campus": "线上",
+      "audience": "经济学院学生",
+      "source_name": "经生经视",
+      "source_category": "综合其他",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552198&idx=1&sn=eeddb45c0ca0b61dd85ef43ae6e04030&chksm=86e1af656172408b680ae9c07f2fd8d098f7d1f7a59274e04b9c1bafdb9458beb56fa7c7046a#rd",
+      "published_at": "2026-12-26",
+      "sources": [
+        {
+          "name": "经生经视",
+          "category": "综合其他",
+          "title": "经济学院“经行天下”专项实践第二期正式启动",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDU1OTYzNg==&mid=2649552198&idx=1&sn=eeddb45c0ca0b61dd85ef43ae6e04030&chksm=86e1af656172408b680ae9c07f2fd8d098f7d1f7a59274e04b9c1bafdb9458beb56fa7c7046a#rd",
+          "published_at": "2026-12-26"
         }
       ]
     },
@@ -11093,6 +11310,38 @@
           "title": "权威发布！复旦2027年外语类保送生招生简章",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651549664&idx=1&sn=64065de6911aa5c619c8a63fef66a3ed&chksm=bde8f65ece3fef493f2fbd61dbff1c17185dc032e7511783a72521da754171b4bebc4a8d930b#rd",
           "published_at": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "title": "2027年寒假“砺行计划”上海闵行区实习报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学基层就业服务协会组织2027年寒假“砺行计划”赴上海市闵行区实习，面向全日制在校生，含区级机关及镇街岗位，提供专题座谈、岗位实践与总结鉴定。",
+      "highlights": [
+        "实习时间2027年1月18日-2月19日，可协商调整",
+        "闵行户籍或生源优先，每人限报一个项目",
+        "报名截止2026年12月31日20:00，需提交盖章推荐表及简历"
+      ],
+      "start_date": "2027-01-18",
+      "end_date": "2027-02-19",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2026-12-31 20:00",
+      "location": "上海市闵行区",
+      "campus": "校外",
+      "audience": "全日制在校大学生（含研究生）",
+      "source_name": "复旦基层就业",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563134&idx=1&sn=0c9fac1f3c3aab06c4dbd2e5f3abf882&chksm=f889f1abb81f4541182b4ff3dbc36f8b31b6dd264cb53c16804bee4de73f75071e86767faf87#rd",
+      "published_at": "2026-12-26",
+      "sources": [
+        {
+          "name": "复旦基层就业",
+          "category": "就业校友",
+          "title": "2027年寒假“砺行计划”丨赴上海市闵行区实习报名通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxNzM4NTIyNg==&mid=2247563134&idx=1&sn=0c9fac1f3c3aab06c4dbd2e5f3abf882&chksm=f889f1abb81f4541182b4ff3dbc36f8b31b6dd264cb53c16804bee4de73f75071e86767faf87#rd",
+          "published_at": "2026-12-26"
         }
       ]
     },
