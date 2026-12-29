@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-28 21:08:32",
+  "generated_at": "2026-12-29 21:08:25",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，未来信息、国际中文教育、外文、法学、新闻、经济等院系集中开放，多数截止2027年1月20日17:00；同时2027年外语类保送生报名（1月4日截止）与寒假社会实践立项（12月28日24:00截止）进入最后阶段。12月28日至29日，中国近代史系列讲座、脑科学前沿讲座、迎新年春联笔会与研究生公派留学分享会密集举行，学术与迎新氛围浓厚。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等院系集中发布简章，多数报名于2027年1月20日17:00截止，外文学院为1月10日；同时2027年外语类保送生网上报名（计划57名）将于2027年1月4日截止。学术讲座与文化活动密集，12月29日至30日有脑科学前沿讲座、沈志华“改革开放与中韩建交”、日本政治动态讲座、中巴经济沙龙、中外学生新年联欢会等，另有经济学院“经行天下”实践申报与“中译国青杯”翻译大赛于12月30日截止，机关与公共服务机构考评基层评议于12月31日24:00截止。",
     "highlights": [
-      "2027年博士研究生“申请-考核”制招生报名全面启动，复旦研招及未来信息、国际中文教育、外文、法学、新闻、经济等院系陆续开放，报名费250元，多数院系截止2027年1月20日17:00，外文学院为1月10日。",
-      "2027年外语类保送生网上报名进行中，计划招生57名，面向具有保送资格的外国语中学应届高中毕业生，须于2027年1月4日前在阳光高考网特殊类型招生信息服务平台完成报名。",
-      "12月28日至29日，“周言殷沐春伉俪中国近代史讲座”连办四场，香港科技大学常成副教授与华东师范大学沈志华教授分别主讲朝鲜停战、中朝关系、中韩建交及盟军译员命运；同期还有脑科学前沿讲座、相辉雅集迎新年春联笔会与2027年研究生公派留学经验分享会首场。",
-      "即将截止提醒：2027年寒假社会实践项目申报（含“经行天下”团队同步申报校级项目）须于12月28日24:00前在eHall系统完成；2026年机关与公共服务机构考评基层评议12月31日24:00截止；外语类保送生报名2027年1月4日截止。"
+      "2027年博士研究生“申请-考核”制招生报名集中启动：复旦研招统一报名及未来信息创新学院、国际文化交流学院、法学院、新闻学院、经济学院等院系均于2027年1月20日17:00截止，外文学院为2027年1月10日，报名费250元。",
+      "2027年外语类保送生网上报名（计划招生57名）将于2027年1月4日截止，考生须在高校特殊类型招生信息服务平台完成填报。",
+      "12月29日至30日学术与文化活动密集：脑科学前沿讲座“从慢性疼痛到脑体互作”、沈志华“改革开放与中韩建交”、日本研究中心第16讲“日本政治动态与走向”、复旦国金“泛谈”第51期“全球经济变化中的巴西与中国”，以及2027复旦大学中外学生新年联欢会（需通过复旦文化校历小程序报名领票）。",
+      "即将截止提醒：经济学院“经行天下”第二期实践申报与“中译国青杯”国际组织文件翻译大赛均于2026年12月30日截止；2026年机关与公共服务机构考评基层评议于2026年12月31日24:00截止，师生可登录校内UIS匿名评价。"
     ],
-    "generated_at": "2026-12-28 21:08:32"
+    "generated_at": "2026-12-29 21:08:25"
   },
   "event_types": {
     "lecture": {
@@ -1794,6 +1794,13 @@
           "title": "全球征集！复旦科创大赛2026正式启动，下一个科技未来由你定义！",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTUwMzIyNw==&mid=2247485590&idx=1&sn=05e765ab948ddef0429c95441c9b5426&chksm=c591b1974bf85463a5e4dbda123434334d3c94976ab9e42a45f8c701e0996994efc3454afa11#rd",
           "published_at": "2026-12-05"
+        },
+        {
+          "name": "复旦大学校友总会",
+          "category": "就业校友",
+          "title": "全球征集！复旦科创大赛2026正式启动，下一个科技未来由你定义！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDMzNDQzMg==&mid=2654567221&idx=1&sn=1c32267de0979ec6aa62899b5c00a146&chksm=bc79ecce6a0245aa5019c42d953b200177cfd4c514dbcfc0843bb1bbe6e63e5ef15bc21260e3#rd",
+          "published_at": "2026-12-28"
         }
       ]
     },
@@ -9541,6 +9548,37 @@
       ]
     },
     {
+      "id": 385,
+      "title": "“窑火见初心”陶艺学生作品展",
+      "event_type": "exhibition",
+      "summary": "复旦大学艺术教育中心主办《陶艺与雕塑》《艺术与创造力（陶艺）》课程教学成果展，展出38位同学的陶艺作品，欢迎师生前往观展。",
+      "highlights": [
+        "展出38位同学的课程作品",
+        "北区艺术教育中心室外陈列区"
+      ],
+      "start_date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "北区艺术教育中心室外陈列区",
+      "campus": "邯郸",
+      "audience": "全校师生",
+      "source_name": "复旦大学艺术教育中心",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk5OTgyMg==&mid=2247484094&idx=1&sn=16c4c569a0ba7fe714ad86d19c524d76&chksm=c3925da6d87d9af03abdff7b1c2089b0d0a351c679da00d9fbbd6d30c02574c11f7a33f6d2a8#rd",
+      "published_at": "2026-12-28",
+      "sources": [
+        {
+          "name": "复旦大学艺术教育中心",
+          "category": "学校部门",
+          "title": "窑火见初心|复旦大学美育课程《陶艺与雕塑》《艺术与创造力（陶艺）》学生作品展览开幕",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk5OTgyMg==&mid=2247484094&idx=1&sn=16c4c569a0ba7fe714ad86d19c524d76&chksm=c3925da6d87d9af03abdff7b1c2089b0d0a351c679da00d9fbbd6d30c02574c11f7a33f6d2a8#rd",
+          "published_at": "2026-12-28"
+        }
+      ]
+    },
+    {
       "id": 367,
       "title": "广东广播电视台2027年度招聘（136人）",
       "event_type": "recruitment",
@@ -10568,6 +10606,37 @@
       ]
     },
     {
+      "id": 387,
+      "title": "元旦金曲夜外场票开票",
+      "event_type": "activity_start",
+      "summary": "团团在复旦发布元旦金曲夜外场票开票信息，并附跨年创新集市玩法介绍，师生可关注开票并参与跨年夜活动。",
+      "highlights": [
+        "元旦金曲夜外场票正式开票",
+        "附跨年创新集市玩法介绍"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "",
+      "location": "",
+      "campus": "",
+      "audience": "全校师生",
+      "source_name": "团团在复旦",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651926967&idx=1&sn=f107ed3ef9834bb98fdae0132866f120&chksm=819fe3a0861802ca9f9461c4593eec14aa5e434d5ac07b8bd6d8a529e32749f1293799e6e60b#rd",
+      "published_at": "2026-12-28",
+      "sources": [
+        {
+          "name": "团团在复旦",
+          "category": "学校部门",
+          "title": "元旦金曲夜｜外场票开票！一起点亮宇宙！（附跨年创新集市玩法）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651926967&idx=1&sn=f107ed3ef9834bb98fdae0132866f120&chksm=819fe3a0861802ca9f9461c4593eec14aa5e434d5ac07b8bd6d8a529e32749f1293799e6e60b#rd",
+          "published_at": "2026-12-28"
+        }
+      ]
+    },
+    {
       "id": 208,
       "title": "元旦河南嵩山老君山轻装徒步跨年线",
       "event_type": "activity_start",
@@ -10719,6 +10788,68 @@
           "title": "12.31-1.3重装千八｜新的一年继续拉练！",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf8af83911f4338b81ad3d65bf47c13ba3f5c349a1d132e27c476db3d1cb99b2e7bf940e4e77#rd",
           "published_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 386,
+      "title": "跨年创新集市·元旦金曲夜",
+      "event_type": "performance",
+      "summary": "复旦文创主办的跨年创新集市核心活动“元旦金曲夜”，于跨年夜在正大体育馆举行，校内师生可通过文化校历预约报名，留学生扫码登记参与。",
+      "highlights": [
+        "跨年夜21:00至次日00:30在正大体育馆举行",
+        "校内师生上文化校历预约，留学生扫码登记"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-01",
+      "start_time": "21:00",
+      "end_time": "00:30",
+      "deadline": "",
+      "location": "正大体育馆",
+      "campus": "邯郸",
+      "audience": "复旦校内师生及留学生",
+      "source_name": "复旦文创",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzk0Mzg2OTY0Nw==&mid=2247487260&idx=1&sn=2b58dba5cc44899a8dfde9a8315cded2&chksm=c2cac5204990fd4957073cc4c2594918ef84543d5e38749a7f18d993ac40f7e1426d96a0c377#rd",
+      "published_at": "2026-12-28",
+      "sources": [
+        {
+          "name": "复旦文创",
+          "category": "学校部门",
+          "title": "跨年创新集市丨跨年夜，好好玩！",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0Mzg2OTY0Nw==&mid=2247487260&idx=1&sn=2b58dba5cc44899a8dfde9a8315cded2&chksm=c2cac5204990fd4957073cc4c2594918ef84543d5e38749a7f18d993ac40f7e1426d96a0c377#rd",
+          "published_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "title": "元旦金曲夜外场票预约",
+      "event_type": "activity_start",
+      "summary": "复旦大学团委学生艺术团举办元旦金曲夜，跨年夜在正大体育馆举行，外场报名正式开启，校内师生可通过文化校历预约，留学生扫码登记。",
+      "highlights": [
+        "活动时间2026.12.31 21:00至2027.01.01 00:30",
+        "校内师生上文化校历预约，留学生扫码登记"
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-01",
+      "start_time": "21:00",
+      "end_time": "00:30",
+      "deadline": "",
+      "location": "正大体育馆",
+      "campus": "邯郸",
+      "audience": "复旦校内师生及留学生",
+      "source_name": "复旦大学团委学生艺术团",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MzUwOTEwMQ==&mid=2650756793&idx=1&sn=3bba21e62065af44712008972ec2d37a&chksm=bffc6b8834c7d1a515e7e590ed0a43e80cafb2d4f6c12615e164978ce7ecdffdd6130b7a4dc1#rd",
+      "published_at": "2026-12-28",
+      "sources": [
+        {
+          "name": "复旦大学团委学生艺术团",
+          "category": "学校部门",
+          "title": "跨年创新集市丨跨年夜，好好玩！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzUwOTEwMQ==&mid=2650756793&idx=1&sn=3bba21e62065af44712008972ec2d37a&chksm=bffc6b8834c7d1a515e7e590ed0a43e80cafb2d4f6c12615e164978ce7ecdffdd6130b7a4dc1#rd",
+          "published_at": "2026-12-28"
         }
       ]
     },
@@ -10961,6 +11092,69 @@
           "title": "复旦大学2027年面向香港、澳门、台湾地区招收研究生简章",
           "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjY1NzY0Mg==&mid=2247490082&idx=1&sn=0d51a4106df88f0ef714e08caf9ecfc4&chksm=c3b732343e9ff88c4e9616a6162f423b9fd5a67e187b8aa586eebea97f21b6279a1ece8fe193#rd",
           "published_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "title": "2027年寒假“千企百巷”专项科创实践项目招募",
+      "event_type": "recruitment",
+      "summary": "复旦大学校团委实践部面向全体在读本科生、硕士和博士研究生招募2027年寒假“千企百巷”专项科创实践团队，围绕企业技术攻关与基层治理等100余项真实需求开展实践，立项团队可获重点项目经费支持。",
+      "highlights": [
+        "两大方向：深耕千企（企业技术攻关、数字化转型等）与扎根百巷（基层治理、乡村振兴等）",
+        "个人报名与自由组队均可，鼓励跨院系、跨专业、跨学段组队",
+        "立项团队按“重点项目”标准获实践经费支持，优秀项目可纳入“知行杯”“挑战杯”培育体系"
+      ],
+      "start_date": "2027-01-05",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-05 20:00",
+      "location": "线上报名（问卷链接/二维码）",
+      "campus": "线上",
+      "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
+      "source_name": "复旦大学团委实践部",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6&chksm=8ad852d339bdd170c5df0cca529a76b728ee5fe75b8a0394f31c6437b5519b39426438c17644#rd",
+      "published_at": "2026-12-29",
+      "sources": [
+        {
+          "name": "复旦大学团委实践部",
+          "category": "学校部门",
+          "title": "实践招募丨复旦大学2027年寒假 “千企百巷”专项科创实践项目招募启动",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6&chksm=8ad852d339bdd170c5df0cca529a76b728ee5fe75b8a0394f31c6437b5519b39426438c17644#rd",
+          "published_at": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": 382,
+      "title": "2027年研究生公派留学经验分享会（理工医专场）",
+      "event_type": "lecture",
+      "summary": "复旦大学研究生院举办2027年研究生公派留学项目经验分享系列活动第二场理工医专场，邀请数学、物理、信息、医学等院系四位同学分享联系留学单位、申请奖学金与海外联合培养经验。",
+      "highlights": [
+        "四位分享嘉宾来自数学、现代物理、未来信息、华山医院",
+        "腾讯会议线上举行，需使用校内SSO登录参会"
+      ],
+      "start_date": "2027-01-05",
+      "end_date": "",
+      "start_time": "18:00",
+      "end_time": "",
+      "deadline": "",
+      "location": "腾讯会议（会议号365 419 140，密码270105）",
+      "campus": "线上",
+      "audience": "有意申请2027年研究生公派留学项目的研究生",
+      "source_name": "复旦大学研究生教育",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc3OTkyMQ==&mid=2247529439&idx=1&sn=160997bf05e053ba5c3f2c19663982c3&chksm=973f7972891e2bc2c42e01666301ca272af743c6901ef0d870903e8d097caa8c3892974538f9#rd",
+      "published_at": "2026-12-29",
+      "sources": [
+        {
+          "name": "复旦大学研究生教育",
+          "category": "学校部门",
+          "title": "宣讲 | 2027年复旦大学研究生公派留学项目经验分享系列活动（二）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc3OTkyMQ==&mid=2247529439&idx=1&sn=160997bf05e053ba5c3f2c19663982c3&chksm=973f7972891e2bc2c42e01666301ca272af743c6901ef0d870903e8d097caa8c3892974538f9#rd",
+          "published_at": "2026-12-29"
         }
       ]
     },
