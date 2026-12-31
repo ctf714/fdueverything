@@ -1,16 +1,16 @@
 {
   "schema_version": "2.1.1",
-  "generated_at": "2026-12-30 21:08:14",
+  "generated_at": "2026-12-31 21:08:46",
   "start_date": "2026-11-20",
   "digest": {
-    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为绝对主线，研招及各院系集中发布报名须知，多数截止2027年1月20日17:00；同时外语类保送生报名（1月4日截止）、机关考评基层评议（12月31日截止）等节点临近。跨年活动密集，中外学生新年联欢会、元旦金曲夜、登协多条徒步线及AI冬令营早鸟优惠构成岁末热点。",
+    "overview": "近期复旦校园动态以2027年博士研究生“申请-考核”制招生报名为主线，研招及各院系报名多集中于2027年1月10日至20日截止；同时跨年活动密集，元旦金曲夜、中外学生联欢会、登协多条徒步线路与国金迎新跑集中登场。此外，外语类保送生报名将于2027年1月4日截止，机关考评基层评议与AI冬令营早鸟优惠均于今日（12月31日）24:00截止，需及时关注。",
     "highlights": [
-      "2027年博士研究生“申请-考核”制招生报名全面启动：复旦研招及未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等陆续发布须知，多数院系报名截止2027年1月20日17:00，外文学院为1月10日，报名费250元，考生须通过研究生报考服务系统提交材料。",
-      "2027年外语类保送生网上报名进行中：计划招生57名，面向具备保送资格的外国语中学应届高中毕业生，报名截止2027年1月4日，须在阳光高考网特殊类型招生信息服务平台完成填报。",
-      "跨年校园活动集中：2027复旦大学中外学生新年联欢会（12月30日报名领票、12月31日举行）、元旦金曲夜外场票开票及跨年创新集市，以及复旦登协嵩山老君山、西双版纳、千八穿越等多条徒步跨年线，营造浓厚岁末氛围。",
-      "即将截止提醒：2026年机关与公共服务机构考评基层评议12月31日24:00截止（UIS匿名评价）；文史研究院青年教师招聘12月31日截止；AI+新工科冬令营早鸟优惠12月31日24:00截止；经济学院“经行天下”第二期实践申报与“中译国青杯”翻译大赛均于12月30日24:00前截止。"
+      "【跨年活动】12月31日跨年夜，正大体育馆举行“跨年创新集市·元旦金曲夜”，校内师生可通过文化校历预约，留学生扫码登记；同期“留学复旦”中外学生联欢会倒计时1天，促进跨文化交流。",
+      "【博士招生】复旦研招及各院系（未来信息创新学院、国际文化交流学院、外文学院、法学院、新闻学院、经济学院等）2027年博士“申请-考核”制网上报名陆续启动，多数截止2027年1月20日17:00，外文学院为1月10日，报名费250元。",
+      "【户外跨年】复旦登协推出多条跨年线路：河南嵩山老君山轻装徒步（12.31-1.3，999元/人）、西双版纳轻装长线（12.31-1.5，2500元）、浙江千八重装穿越（12.31-1.3，约45公里、爬升超3000米），需小程序报名；国金校友会2027元旦迎新跑设10/5公里及3公里亲子跑。",
+      "【即将截止】2026年机关与公共服务机构考评基层评议（今日24:00）、AI+新工科冬令营早鸟优惠4500元（今日24:00）、文史研究院青年教师招聘（今日）、2027年外语类保送生网上报名（2027年1月4日，计划57名）、2027校园生活服务心愿征集（2027年1月10日）均临近截止。"
     ],
-    "generated_at": "2026-12-30 21:08:14"
+    "generated_at": "2026-12-31 21:08:46"
   },
   "event_types": {
     "lecture": {
@@ -10451,6 +10451,37 @@
       ]
     },
     {
+      "id": 391,
+      "title": "2027校园生活服务心愿征集",
+      "event_type": "signup_deadline",
+      "summary": "复旦总务面向全校师生征集2027年校园生活服务心愿，涵盖医食住行、绿色校园、劳动育人等方向，扫码填写问卷即可参与，建议被采纳可获总务文创等礼品。",
+      "highlights": [
+        "征集时间即日起至2027年1月10日",
+        "扫码填问卷，建议采纳送总务文创好礼"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-10",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-01-10",
+      "location": "线上问卷",
+      "campus": "线上",
+      "audience": "全校师生",
+      "source_name": "复旦总务",
+      "source_category": "学校部门",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MjM5MTg1MjgyOA==&mid=2451850454&idx=1&sn=4015c69362aeb64e97669078175aba89&chksm=b08af6321889e2047d98e4fe4a27fa6b7dd8bdd14c6f2e995b5ac55d17164716851eaa0c65ed#rd",
+      "published_at": "2026-12-30",
+      "sources": [
+        {
+          "name": "复旦总务",
+          "category": "学校部门",
+          "title": "旦愿听见你，2027校园生活服务心愿征集来啦！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTg1MjgyOA==&mid=2451850454&idx=1&sn=4015c69362aeb64e97669078175aba89&chksm=b08af6321889e2047d98e4fe4a27fa6b7dd8bdd14c6f2e995b5ac55d17164716851eaa0c65ed#rd",
+          "published_at": "2026-12-30"
+        }
+      ]
+    },
+    {
       "id": 378,
       "title": "经济学院“经行天下”第二期实践申报",
       "event_type": "signup_deadline",
@@ -10885,38 +10916,6 @@
       ]
     },
     {
-      "id": 313,
-      "title": "复旦国金2027元旦迎新跑报名",
-      "event_type": "signup_deadline",
-      "summary": "复旦国金校友会主办的2027元旦迎新跑面向师生校友及家属开放，设10公里、5公里个人赛和3公里家庭亲子跑，报名截止12月21日晚20:59。",
-      "highlights": [
-        "2027年1月1日上午9:00黄浦滨江老码头开跑",
-        "含定制T恤、完赛奖牌、补给及保险",
-        "报名截止12月21日20:59"
-      ],
-      "start_date": "2027-01-01",
-      "end_date": "",
-      "start_time": "09:00",
-      "end_time": "11:00",
-      "deadline": "2026-12-21 20:59",
-      "location": "黄浦滨江老码头",
-      "campus": "校外",
-      "audience": "复旦国金师生校友及家属",
-      "source_name": "复旦国金校友会",
-      "source_category": "就业校友",
-      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
-      "published_at": "2026-12-19",
-      "sources": [
-        {
-          "name": "复旦国金校友会",
-          "category": "就业校友",
-          "title": "报名倒计时！祥肇新元  势起滨江——复旦国金2027元旦迎新跑",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
-          "published_at": "2026-12-19"
-        }
-      ]
-    },
-    {
       "id": 143,
       "title": "复旦国金2027元旦迎新跑",
       "event_type": "sports",
@@ -10928,12 +10927,12 @@
       ],
       "start_date": "2027-01-01",
       "end_date": "",
-      "start_time": "09:00",
+      "start_time": "07:30",
       "end_time": "11:00",
       "deadline": "2026-12-21 20:59",
-      "location": "黄浦滨江老码头",
+      "location": "南外滩滨江（老码头）中山南路505号",
       "campus": "校外",
-      "audience": "复旦国金师生校友及家属",
+      "audience": "复旦国金校友及家属",
       "source_name": "复旦国金校友会",
       "source_category": "就业校友",
       "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510702&idx=1&sn=7f60a13a118334cc9f1b3b90d12e6f6b&chksm=ce45cc421b9f558cda1dbb24e2dec0a0c3335c648120afc83a939b15b3155822acc66175f066#rd",
@@ -10960,6 +10959,45 @@
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510745&idx=1&sn=ea045b3f65098c96c3f166be205721d0&chksm=ce56b11898d33e8a33892bff3ac0af7d59378345a605b9b4a589351e0d9d538d9298d0167eba#rd",
           "published_at": "2026-12-15"
         },
+        {
+          "name": "复旦国金校友会",
+          "category": "就业校友",
+          "title": "报名倒计时！祥肇新元  势起滨江——复旦国金2027元旦迎新跑",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
+          "published_at": "2026-12-19"
+        },
+        {
+          "name": "复旦国金校友会",
+          "category": "就业校友",
+          "title": "赛前提醒！“祥肇新元  势起滨江”——复旦国金2027元旦迎新跑",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510928&idx=1&sn=5659d65ced0861c3ec954e4837f4fe20&chksm=cecf6b6d83276e07e442ed4c3fd16b1ebf6a965406405899500c6618238701f82917cb8be7f6#rd",
+          "published_at": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "title": "复旦国金2027元旦迎新跑报名",
+      "event_type": "signup_deadline",
+      "summary": "复旦国金校友会主办的2027元旦迎新跑面向师生校友及家属开放，设10公里、5公里个人赛和3公里家庭亲子跑，报名截止12月21日晚20:59。",
+      "highlights": [
+        "2027年1月1日上午9:00黄浦滨江老码头开跑",
+        "含定制T恤、完赛奖牌、补给及保险",
+        "报名截止12月21日20:59"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "deadline": "2026-12-21 20:59",
+      "location": "黄浦滨江老码头",
+      "campus": "校外",
+      "audience": "复旦国金师生校友及家属",
+      "source_name": "复旦国金校友会",
+      "source_category": "就业校友",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=Mzg4Njg0MTk2Mg==&mid=2247510766&idx=1&sn=b259dfb3d9a1c7181e3b225172bba2f4&chksm=ce3665e08cac825988b1673937688fd9fec6a087af94979930bb3b3484aed9af6147c55685ef#rd",
+      "published_at": "2026-12-19",
+      "sources": [
         {
           "name": "复旦国金校友会",
           "category": "就业校友",
@@ -11217,6 +11255,37 @@
           "title": "1.5-9轻装海南｜一起去拥抱冬天的风吧",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cfc940c45bff8263ea67d786dfb86cad9c5f12dbdafe7cd6b3b0e4b0c6aaeaa6d05972d11bd5#rd",
           "published_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": 390,
+      "title": "Tom Johnson讲座：以渔筑堂——沿海村庄的堂区共同体",
+      "event_type": "lecture",
+      "summary": "复旦大学历史学系世界史教研室与世界文明史研究中心主办，牛津大学奥利尔学院中世纪史副教授Tom Johnson主讲，考察1380—1520年英格兰萨福克郡渔村沃尔伯斯威克的堂区共同体与教堂营建。",
+      "highlights": [
+        "主讲人：牛津大学奥利尔学院Tom Johnson",
+        "时间：2027年1月6日16:30-18:00，腾讯会议40172500384（密码270106）"
+      ],
+      "start_date": "2027-01-06",
+      "end_date": "",
+      "start_time": "16:30",
+      "end_time": "18:00",
+      "deadline": "",
+      "location": "腾讯会议40172500384（密码270106）",
+      "campus": "线上",
+      "audience": "全校师生",
+      "source_name": "复旦大学历史学系",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzI3Nzc0MjU1OQ==&mid=2247492823&idx=1&sn=ecc333c65f5237a4ffe228908bf5a85e&chksm=ea0a913c36b89decd0d3a21279240b3c4828d20fce169a75b061788d8e2076d2fe5d6a689d2e#rd",
+      "published_at": "2026-12-31",
+      "sources": [
+        {
+          "name": "复旦大学历史学系",
+          "category": "院系研究",
+          "title": "讲座丨Tom Johnson：以渔筑堂——1380—1520年沿海村庄的堂区共同体",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3Nzc0MjU1OQ==&mid=2247492823&idx=1&sn=ecc333c65f5237a4ffe228908bf5a85e&chksm=ea0a913c36b89decd0d3a21279240b3c4828d20fce169a75b061788d8e2076d2fe5d6a689d2e#rd",
+          "published_at": "2026-12-31"
         }
       ]
     },
@@ -11943,6 +12012,37 @@
           "title": "关于申报2027-2028学年“复旦大学—麦考瑞大学重点合作伙伴奖学金项目”及“复旦大学—麦考瑞大学博士研究生联合培养奖学金项目”的通知",
           "url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498916&idx=1&sn=d562edea5526dcb337afb2d85eb3f75f&chksm=c52d81870a61e7b53840fa62acf6ac4909d2214330a2c4f967c5b2cfe7c00db882aae1c57d5e#rd",
           "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": 389,
+      "title": "复旦MPA 2027年外国留学生招生申请",
+      "event_type": "signup_deadline",
+      "summary": "复旦大学全球公共政策研究院面向外国留学生招收2027年公共管理硕士（MPA），全英文授课、学制两年，优秀生源可获中国政府来华留学卓越奖学金等资助，需通过复旦留学生申请系统提交材料。",
+      "highlights": [
+        "申请时间：2027年3月1日至3月31日（第二阶段）",
+        "全英文授课，学费24万元，可申请多项奖学金"
+      ],
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-31",
+      "start_time": "",
+      "end_time": "",
+      "deadline": "2027-03-31",
+      "location": "复旦大学外国留学生申请系统（线上）",
+      "campus": "线上",
+      "audience": "外国留学生",
+      "source_name": "复旦全球公共政策研究院",
+      "source_category": "院系研究",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzU3NTA0NjY0Ng==&mid=2247500900&idx=1&sn=79a7ce9cafcdfab63968ac459c76c4de&chksm=fc3dbd77fa9a03dac71621137def285efe6838757707912e7afac04e031e667241cc298d17e7#rd",
+      "published_at": "2026-12-31",
+      "sources": [
+        {
+          "name": "复旦全球公共政策研究院",
+          "category": "院系研究",
+          "title": "招生信息｜复旦大学公共管理硕士（MPA）2027年面向外国留学生招生通知",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU3NTA0NjY0Ng==&mid=2247500900&idx=1&sn=79a7ce9cafcdfab63968ac459c76c4de&chksm=fc3dbd77fa9a03dac71621137def285efe6838757707912e7afac04e031e667241cc298d17e7#rd",
+          "published_at": "2026-12-31"
         }
       ]
     },
